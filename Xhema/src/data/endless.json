@@ -1,0 +1,43 @@
+{
+  "speedStart": 0.8,
+  "speedEnd": 2.4,
+  "rampSeconds": 360,
+  "reversals": [
+    [8, 14],
+    [9, 15],
+    [8, 14],
+    [9, 15]
+  ],
+  "capacity": 18,
+  "capacityEnd": 4,
+  "capacityRampSeconds": 900,
+  "shields": 3,
+  "typeSchedule": [
+    {
+      "at": 0,
+      "types": 4
+    },
+    {
+      "at": 120,
+      "types": 5
+    },
+    {
+      "at": 240,
+      "types": 6
+    }
+  ],
+  "shapeWeights": {
+    "end": 0,
+    "straight": 1,
+    "elbow": 2,
+    "tee": 3,
+    "cross": 2
+  },
+  "specials": {
+    "bomb": 0.02,
+    "multiplier": 0.02,
+    "wildcard": 0.01,
+    "blocker": 0.02
+  },
+  "startPattern": ["111011", "110111", "011110", "111101"]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "1-7",
+  "chapter": 1,
+  "timeLimit": 75,
+  "speedStart": 0.5,
+  "speedEnd": 0.65,
+  "reversals": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "spawn": {
+    "types": 3,
+    "shapeWeights": {
+      "end": 0,
+      "straight": 2,
+      "elbow": 3,
+      "tee": 2,
+      "cross": 0
+    }
+  },
+  "layout": [
+    "03 2a 2a 05 25 0a",
+    "0a 07 25 26 0b .",
+    ". 15 2a . 05 29",
+    "29 23 09 2a 0c 0c"
+  ],
+  "capacity": 24,
+  "goals": [
+    {
+      "kind": "combos",
+      "count": 4,
+      "type": 0
+    }
+  ],
+  "stars": [
+    2024,
+    2787
+  ],
+  "tutorial": "Each combination turns its belts around."
+}

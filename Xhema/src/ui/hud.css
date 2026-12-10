@@ -1,0 +1,199 @@
+/* HUD and overlays: glossy Aero glass panels over the sky. */
+
+.hud {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  padding: 8px 6px 4px;
+  color: #0d3550;
+  pointer-events: none;
+}
+
+.hud-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hud-box {
+  flex: 1;
+  text-align: center;
+  padding: 6px 4px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(210, 240, 255, 0.6));
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 2px 8px rgba(13, 53, 80, 0.18);
+}
+
+.hud-label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.hud-value {
+  display: block;
+  font-size: 22px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-value.low {
+  color: #d62839;
+}
+
+.hud-goals {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.goal-chip {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(13, 53, 80, 0.15);
+}
+
+.goal-chip.done {
+  background: linear-gradient(180deg, #c8f5a8, #7ed957);
+}
+
+.hud-meter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.meter-track {
+  flex: 1;
+  height: 12px;
+  border-radius: 6px;
+  background: rgba(13, 53, 80, 0.15);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.meter-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #9be7ff, #1fa2e8);
+  transition: width 0.2s;
+}
+
+.meter-fill.danger {
+  background: linear-gradient(180deg, #ffb4a8, #e5383b);
+}
+
+.round-button {
+  pointer-events: auto;
+  min-width: 48px;
+  min-height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  background: linear-gradient(180deg, #ffffff, #bfe6fb);
+  box-shadow: 0 2px 8px rgba(13, 53, 80, 0.25);
+  color: #0d3550;
+  font-size: 20px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* Overlays (pause, results, title) */
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(13, 53, 80, 0.35);
+  backdrop-filter: blur(3px);
+  pointer-events: auto;
+  z-index: 10;
+}
+
+.panel {
+  min-width: 260px;
+  max-width: min(92vw, 380px);
+  padding: 22px 20px;
+  border-radius: 24px;
+  text-align: center;
+  color: #0d3550;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.97), rgba(214, 240, 255, 0.95));
+  border: 1px solid #ffffff;
+  box-shadow: 0 10px 30px rgba(13, 53, 80, 0.35);
+}
+
+.panel h2 {
+  margin: 0 0 14px;
+  font-size: 26px;
+}
+
+.panel-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.pill-button {
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  background: linear-gradient(180deg, #8ee86a, #4fae2f);
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 800;
+  text-shadow: 0 1px 2px rgba(0, 60, 0, 0.45);
+  box-shadow: 0 3px 10px rgba(30, 90, 20, 0.35);
+  cursor: pointer;
+}
+
+.pill-button.secondary {
+  background: linear-gradient(180deg, #ffffff, #c4e7fb);
+  color: #0d3550;
+  text-shadow: none;
+  box-shadow: 0 3px 10px rgba(13, 53, 80, 0.2);
+}
+
+.pill-button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* Sound settings in the pause overlay and the title mute button */
+.slider-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 8px 0;
+}
+
+.slider-row label {
+  min-width: 64px;
+  text-align: left;
+  font-weight: 700;
+}
+
+.slider-row input[type="range"] {
+  flex: 1;
+  min-height: 32px;
+}
+
+.title-mute {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}

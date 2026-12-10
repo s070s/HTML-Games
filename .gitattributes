@@ -1,3 +1,5 @@
 * text=auto
 Mizamon/build/build-report.json -diff merge=binary eol=lf
 Mizamon/data/audio/** binary
+# Xhema's Prettier and .editorconfig expect LF in the working copy
+Xhema/** text=auto eol=lf

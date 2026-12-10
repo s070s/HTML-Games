@@ -1,0 +1,41 @@
+{
+  "id": "1-8",
+  "chapter": 1,
+  "timeLimit": 65,
+  "speedStart": 0.5,
+  "speedEnd": 0.7,
+  "reversals": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "spawn": {
+    "types": 3,
+    "shapeWeights": {
+      "end": 0,
+      "straight": 2,
+      "elbow": 3,
+      "tee": 2,
+      "cross": 0
+    }
+  },
+  "layout": [
+    "0a 1e 07 19 0a 1c",
+    "1b 29 0e 1c 2c 15",
+    "16 2a 07 23 1b 09",
+    "0a 0b 2b 0b 29 1a"
+  ],
+  "capacity": 24,
+  "goals": [
+    {
+      "kind": "combos",
+      "count": 12
+    }
+  ],
+  "stars": [
+    2871,
+    4131
+  ],
+  "tutorial": "Link 4 or more parts for a bigger score."
+}
