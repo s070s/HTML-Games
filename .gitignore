@@ -28,13 +28,6 @@ Finger Lickin Music/FingerLickinMusic.online.html
 # Breakpoint: the Owner's local revengin folder (not part of the game)
 Beat Em Up/revengin/
 
-# Mizamon: the Owner's study ROM (not part of the game, never committed)
-Mizamon/revengin/
-
-# Mizamon build output (tools/build.mjs): only the report is committed, on main (reference section 13.5)
-Mizamon/build/*
-!Mizamon/build/build-report.json
-
 # Xhema test build and Playwright output (dist/ and node_modules/ are covered above)
 Xhema/dist-e2e/
 Xhema/test-results/
