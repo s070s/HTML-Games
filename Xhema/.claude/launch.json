@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "xhema-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 5180
+    },
+    {
+      "name": "xhema-docs",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8781", "--bind", "127.0.0.1", "--directory", "C:/Users/GS/Desktop/handoffs/Xhema/docs"],
+      "port": 8781
+    }
+  ]
+}

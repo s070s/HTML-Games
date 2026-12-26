@@ -1,0 +1,41 @@
+{
+  "id": "1-10",
+  "chapter": 1,
+  "timeLimit": 80,
+  "speedStart": 0.55,
+  "speedEnd": 0.75,
+  "reversals": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "spawn": {
+    "types": 3,
+    "shapeWeights": {
+      "end": 0,
+      "straight": 2,
+      "elbow": 3,
+      "tee": 2,
+      "cross": 0
+    }
+  },
+  "layout": [
+    "1d 23 16 2c 03 09",
+    "16 03 2d 0d . 2a",
+    "26 0e 0a 1d 0c 2b",
+    "2e 0c 29 0c 1a 25"
+  ],
+  "capacity": 24,
+  "goals": [
+    {
+      "kind": "combos",
+      "count": 9
+    }
+  ],
+  "stars": [
+    2376,
+    3766
+  ],
+  "tutorial": "Put it all together!"
+}

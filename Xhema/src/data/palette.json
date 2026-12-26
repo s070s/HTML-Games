@@ -1,0 +1,17 @@
+{
+  "types": [
+    { "name": "aqua", "light": "#a8e6ff", "base": "#1fa2e8", "dark": "#0a5a8c", "emblem": "circle" },
+    { "name": "lime", "light": "#d2f7a6", "base": "#5dbb3a", "dark": "#2f6e1a", "emblem": "triangle" },
+    { "name": "sun", "light": "#ffeaa8", "base": "#f2b230", "dark": "#93650a", "emblem": "square" },
+    { "name": "coral", "light": "#ffc0b8", "base": "#ee5a4e", "dark": "#8e2a22", "emblem": "diamond" },
+    { "name": "violet", "light": "#dccbff", "base": "#8e62db", "dark": "#4b2a8a", "emblem": "star" },
+    { "name": "orchid", "light": "#ffc8e8", "base": "#e058a8", "dark": "#8a2366", "emblem": "hexagon" }
+  ],
+  "blocker": { "light": "#e4e9ee", "base": "#9aa6b2", "dark": "#4d5864" },
+  "wildcard": ["#ff6b6b", "#ffd166", "#7ed957", "#4cc9f0", "#b388ff"],
+  "sky": { "top": "#dff5ff", "bottom": "#5ab8ea" },
+  "belt": { "light": "#eef6fb", "base": "#b8cad6", "dark": "#5d7384", "tread": "#7f97a8" },
+  "accent": "#7ed957",
+  "warning": "#ffb703",
+  "ink": "#0d3550"
+}

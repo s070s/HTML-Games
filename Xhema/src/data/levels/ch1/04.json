@@ -1,0 +1,41 @@
+{
+  "id": "1-4",
+  "chapter": 1,
+  "timeLimit": 60,
+  "speedStart": 0.45,
+  "speedEnd": 0.6,
+  "reversals": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "spawn": {
+    "types": 3,
+    "shapeWeights": {
+      "end": 0,
+      "straight": 2,
+      "elbow": 3,
+      "tee": 2,
+      "cross": 0
+    }
+  },
+  "layout": [
+    ". 0a . 03 26 2d",
+    "27 0a 07 27 2c 1b",
+    "0a 1a 0a 05 1a 1a",
+    "0a 25 19 2d 0c 29"
+  ],
+  "capacity": 24,
+  "goals": [
+    {
+      "kind": "combos",
+      "count": 9
+    }
+  ],
+  "stars": [
+    2137,
+    2884
+  ],
+  "tutorial": "Combinations rise into the layer above the belts."
+}

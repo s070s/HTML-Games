@@ -1,0 +1,44 @@
+{
+  "id": "1-15",
+  "chapter": 1,
+  "timeLimit": 65,
+  "speedStart": 0.6,
+  "speedEnd": 0.8,
+  "reversals": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "spawn": {
+    "types": 3,
+    "shapeWeights": {
+      "end": 0,
+      "straight": 2,
+      "elbow": 3,
+      "tee": 2,
+      "cross": 0
+    }
+  },
+  "layout": [
+    "1d . 0e 17 2b 0a",
+    "13 2d 13 25 0a 27",
+    ". . 19 15 0c 2a",
+    "1a 23 26 . 15 15"
+  ],
+  "capacity": 18,
+  "goals": [
+    {
+      "kind": "combos",
+      "count": 4,
+      "type": 1
+    }
+  ],
+  "stars": [
+    2136,
+    3253
+  ],
+  "boosters": [
+    "hint"
+  ]
+}

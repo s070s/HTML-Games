@@ -1,0 +1,41 @@
+{
+  "id": "1-9",
+  "chapter": 1,
+  "timeLimit": 65,
+  "speedStart": 0.5,
+  "speedEnd": 0.7,
+  "reversals": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "spawn": {
+    "types": 3,
+    "shapeWeights": {
+      "end": 0,
+      "straight": 2,
+      "elbow": 3,
+      "tee": 2,
+      "cross": 0
+    }
+  },
+  "layout": [
+    "2b 26 1a 03 05 16",
+    "0c . 1d 2a 27 2e",
+    "19 1a 1c 13 06 .",
+    "05 0b 05 . . 03"
+  ],
+  "capacity": 24,
+  "goals": [
+    {
+      "kind": "combos",
+      "count": 8
+    }
+  ],
+  "stars": [
+    1584,
+    2706
+  ],
+  "tutorial": "Combine again within 2 seconds to grow a streak."
+}

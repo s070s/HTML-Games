@@ -1,0 +1,41 @@
+{
+  "id": "1-1",
+  "chapter": 1,
+  "timeLimit": 60,
+  "speedStart": 0.25,
+  "speedEnd": 0.35,
+  "reversals": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "spawn": {
+    "types": 2,
+    "shapeWeights": {
+      "end": 0,
+      "straight": 2,
+      "elbow": 3,
+      "tee": 1,
+      "cross": 0
+    }
+  },
+  "layout": [
+    "02 0a 04 1c 1c 1a",
+    "07 03 15 03 . 19",
+    "15 03 07 09 0b 07",
+    "1a 09 1a 15 1c 1c"
+  ],
+  "capacity": 24,
+  "goals": [
+    {
+      "kind": "combos",
+      "count": 10
+    }
+  ],
+  "stars": [
+    2084,
+    2346
+  ],
+  "tutorial": "Tap a tile to turn it and close the pipe."
+}

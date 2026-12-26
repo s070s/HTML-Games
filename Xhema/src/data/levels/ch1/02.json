@@ -1,0 +1,41 @@
+{
+  "id": "1-2",
+  "chapter": 1,
+  "timeLimit": 60,
+  "speedStart": 0.4,
+  "speedEnd": 0.5,
+  "reversals": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "spawn": {
+    "types": 2,
+    "shapeWeights": {
+      "end": 0,
+      "straight": 2,
+      "elbow": 3,
+      "tee": 1,
+      "cross": 0
+    }
+  },
+  "layout": [
+    "12 15 12 0a 1d .",
+    "0d 1d 15 15 17 16",
+    ". . 1d . . 0c",
+    "09 . . . . 0e"
+  ],
+  "capacity": 24,
+  "goals": [
+    {
+      "kind": "combos",
+      "count": 7
+    }
+  ],
+  "stars": [
+    1340,
+    1597
+  ],
+  "tutorial": "Some tiles need two or three taps to face the right way."
+}

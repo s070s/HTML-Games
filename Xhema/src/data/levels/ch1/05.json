@@ -1,0 +1,41 @@
+{
+  "id": "1-5",
+  "chapter": 1,
+  "timeLimit": 60,
+  "speedStart": 0.45,
+  "speedEnd": 0.6,
+  "reversals": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "spawn": {
+    "types": 3,
+    "shapeWeights": {
+      "end": 0,
+      "straight": 2,
+      "elbow": 3,
+      "tee": 2,
+      "cross": 0
+    }
+  },
+  "layout": [
+    "2c 29 0a 1c 16 15",
+    "1e 1e 03 0d 2c 15",
+    "2d 0b 2b 0a . 09",
+    "06 2c 0a 15 26 2c"
+  ],
+  "capacity": 24,
+  "goals": [
+    {
+      "kind": "combos",
+      "count": 10
+    }
+  ],
+  "stars": [
+    2226,
+    2468
+  ],
+  "tutorial": "Parts that touch a raised piece's open pipe chain into it."
+}
