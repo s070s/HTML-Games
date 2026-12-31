@@ -1,6 +1,6 @@
 # Xhema
 
-Tasks, spec and resume point: C:\Users\GS\Desktop\handoffs\Xhema\ (TASKS.md, SPEC.md, HANDOFF.md). Move the resume point with: node C:\Users\GS\Desktop\handoffs\tools\tasks.mjs set Xhema <task_id> <status> --commit <sha>.
+Tasks, spec and resume point (paths from the repo root, one level up): `.claude/project/Xhema/` (TASKS.md, SPEC.md, HANDOFF.md); how it works: `.claude/project/README.md`. Move the resume point with: `node .claude/project/tools/tasks.mjs set Xhema <task_id> <status> --commit <sha>`
 
 - Git: this folder is part of the HTML Games repo (s070s/HTML-Games). Work on main, commit by path (`Xhema/...`) as s070s; messages `Xhema: <plain words>` for code, `Xhema docs: <plain words>` for documents only; no AI attribution; push only after the owner's go (owner rule 2026-12-10).
 - Commands below run in this folder (`C:\Users\GS\Desktop\Dev\HTML Games\Xhema`).

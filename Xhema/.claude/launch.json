@@ -10,7 +10,7 @@
     {
       "name": "xhema-docs",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8781", "--bind", "127.0.0.1", "--directory", "C:/Users/GS/Desktop/handoffs/Xhema/docs"],
+      "runtimeArgs": ["-m", "http.server", "8781", "--bind", "127.0.0.1", "--directory", "../.claude/project/Xhema/docs"],
       "port": 8781
     }
   ]

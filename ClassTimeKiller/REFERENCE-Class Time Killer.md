@@ -1,6 +1,6 @@
 ﻿# Class Time Killer - Reference (owner decisions, coverage map, decision log, audit findings)
 
-Kept from the retired `TASKLIST-Class Time Killer.md` (its lines 16-25 and 207-1708). The tasks are in `handoffs/ClassTimeKiller/TASKS.md`. Append new decisions to Appendix C and new findings to Appendix D. Weapon, gadget, item and ability counts in old entries are historic (46 weapons before P3-04, 38 now).
+Kept from the retired `TASKLIST-Class Time Killer.md` (its lines 16-25 and 207-1708). The tasks are in `.claude/project/ClassTimeKiller/TASKS.md`. Append new decisions to Appendix C and new findings to Appendix D. Weapon, gadget, item and ability counts in old entries are historic (46 weapons before P3-04, 38 now).
 
 ## 1. Owner decisions (fact, from the planning questions)
 

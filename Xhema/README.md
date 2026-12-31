@@ -2,7 +2,7 @@
 
 Abstract conveyor combination puzzle for phones: four belts carry pipe tiles; tap to turn them, link three or more, raise them into the fixed layer, and chain belt tiles into raised pieces. Built as a TypeScript web game (Vite) and wrapped for Android and iOS with Capacitor.
 
-Spec, tasks and resume point live outside this folder: `C:\Users\GS\Desktop\handoffs\Xhema\` (`SPEC.md`, `TASKS.md`, `HANDOFF.md`).
+Spec, tasks and resume point live outside this folder, from the repo root: `.claude\project\Xhema\` (`SPEC.md`, `TASKS.md`, `HANDOFF.md`).
 
 ## Setup
 - Node 26 (mise), npm.

@@ -1,6 +1,6 @@
 ﻿# Iron Horizon - Reference
 
-Kept from the former `TASKLIST-iron horizon.md` (lines 16-48: owner decisions, current state at the P0 baseline, global rules; lines 281-1844: Appendix A coverage map, original ideas text and owner feedback, Appendix B research log, Appendix C decision log, Appendix D audit findings). New decisions are appended to Appendix C; new findings to Appendix D. The task list itself lives in `C:\Users\GS\Desktop\handoffs\IronHorizon\TASKS.md`.
+Kept from the former `TASKLIST-iron horizon.md` (lines 16-48: owner decisions, current state at the P0 baseline, global rules; lines 281-1844: Appendix A coverage map, original ideas text and owner feedback, Appendix B research log, Appendix C decision log, Appendix D audit findings). New decisions are appended to Appendix C; new findings to Appendix D. The task list itself lives in `.claude\project\IronHorizon\TASKS.md`.
 
 ## 1. Owner decisions (fact, from the planning questions)
 

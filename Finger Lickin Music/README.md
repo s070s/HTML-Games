@@ -7,7 +7,7 @@ multiplayer. Plain JavaScript, Web Audio, WebGL, no libraries, no network reques
 Status: the game is being built from the implementation plan (version 1.0.0). Phases 01 to 03 are
 finished; Phase 04 (audio engine) is built and its performance gate is open. FingerLickinMusic.html
 builds and runs but is not finished. Cross-part plan follow-ups: docs/plan-work/OPEN-ISSUES-stage1.md.
-Work order and state: the handoffs task list (C:\Users\GS\Desktop\handoffs\FingerLickinMusic\TASKS.md),
+Work order and state: the task list (.claude\project\FingerLickinMusic\TASKS.md),
 docs/LEDGER.md and docs/STATUS.md.
 
 - docs/IMPLEMENTATION-PLAN.md is the complete design and the executable roadmap (Phases 0-16),
