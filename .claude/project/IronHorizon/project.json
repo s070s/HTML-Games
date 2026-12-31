@@ -1,0 +1,52 @@
+{
+  "project_id": "IronHorizon",
+  "prefix": "IH",
+  "title": "IRON HORIZON",
+  "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games",
+  "target_projects": ["Mech Flight Sim"],
+  "target_frameworks": ["Browser game: one self-contained HTML file with an inline JavaScript script, WebGL rendering, WebRTC co-op; no framework, no build step"],
+  "sdk_version": null,
+  "background": "IRON HORIZON is a single-file WebGL combat game (Mech Flight Sim/IronHorizon.html, about 43,800 lines) with procedural models, 13 maps, 18 missions, skirmish, training and WebRTC co-op. The Living World program (18 features) and phases 0 to 7 of the Iron Horizon tasklist are done: spawns, pathfinding, fauna, radar detection, base defences, loadout visuals, craters, and up to four teams with alliances, colours and a skirmish setup. The remaining work is P7-04 to P7-08, the super hero platform, a single campaign, the owner's playtest feedback (Phase 11, including three new factions) and the final audit. The game has its own self-test (__IH.selfTest(), about 3665 checks) and every phase must keep it green and keep the low-spec speed targets. Decisions and measurements are kept in Appendix C of Mech Flight Sim/REFERENCE-iron horizon.md and findings in its Appendix D.",
+  "technical": [
+    "Output stays ONE HTML file, Mech Flight Sim/IronHorizon.html, with no external dependencies, assets or new files in the shipped game (owner size rule 2026-11-02: as small as possible; split into an itch.io zip only when optimizing is exhausted). Measure the size cost before adding anything big.",
+    "The working copy of IronHorizon.html is UTF-8 with BOM and CRLF (git stores LF through .gitattributes text=auto). Edit it with the Edit tool or node scripts that keep the line endings; never sed -i on it. Search it by name (rg), not by line number: it has about 43,800 lines.",
+    "Every feature must work on touch, gamepad and keyboard / mouse, and in online co-op.",
+    "Bump SAVE_VERSION (now 1) and migrate saves whenever saved data changes shape; additive keys read with defaults keep it at 1. Bump NET_VERSION (now 22) and add a line to its version comment whenever the wire format changes.",
+    "D6: traffic, flights, ships, society and fauna are local scenery; nothing local may change host-authoritative state in co-op (police, P7-08, are the one decided exception). D45: objectives fall only to weapons. D58: first spawns of m1 to m8 are not changed and every respawn steps out of hostile sight. D63: m12's pond is a known exception.",
+    "Keep things balanced (owner): every new weapon, defence, unit or rule is measured against the existing ones (hit rates, time to kill, cost) before its task is ticked, and the numbers go into Appendix C.",
+    "Gate per phase: no console errors, the self-test is green, every scene p95 <= 8.33 ms and max <= 33 ms, and the low-spec P0-02 check holds (640x360, CPU throttle 4, low preset, JS p95 <= 16 ms, loop interval median <= 34 ms and p95 <= 51 ms, at most 15 percent worse than baseline).",
+    "Use seeded randomness for new world logic so that self-tests and balance runs are reproducible; new tests go into the existing SelfTest block list in IronHorizon.html and must fail on the old code.",
+    "Self-test method: run it in a visible Playwright page at 1280x720 or larger (a hidden pane has a 0x0 viewport and fails 4 'iphone' touch checks), start the suite from a setTimeout, store the result in window.__st and poll it. The full suite takes about 3 minutes."
+  ],
+  "additional": [
+    "Owner device checks come last: when a task is finished in code with its self-tests, tick it and add what the owner must try on a real phone, gamepad or browser to IH-P10-03; never keep a task open only for a device check.",
+    "Push only after the owner's go for that job (a push deploys nothing: no CI, no Pages). Push command: git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin main. Work on main, no extra branches.",
+    "Never stage or commit the owner's untracked Handoff.txt at the repo root. No AI attribution in commits. Stage by path.",
+    "Test browsers stay unmuted (game music may play). Never kill processes by image name (taskkill /IM, pkill, Stop-Process -Name); stop only your own PIDs. Do not write wait loops that poll tasklist for node.",
+    "Owner weekly-usage stop (2026-11-04 16:18): stop cleanly before 75% of weekly usage (resets 2026-11-07 12:00 local); check usage between batches.",
+    "Batch routine: a Sonnet implementer (effort high), then an Opus reviewer (effort high); findings go back to the implementer; re-review until PASS; then your own browser self-test; then tick, commit by path.",
+    "After a review, grep the added lines for code hidden behind a // on the same line.",
+    "Record every DECIDE result in Appendix C of Mech Flight Sim/REFERENCE-iron horizon.md and every audit finding in Appendix D."
+  ],
+  "allowed_packages": [],
+  "forbidden_packages": ["any external script, font, image or library (the game must stay one file with no dependencies)"],
+  "restricted_paths": [
+    "Handoff.txt (owner's untracked file at the repo root: never stage or commit)",
+    "Beat Em Up/",
+    "ClassTimeKiller/",
+    "Finger Lickin Music/",
+    "Mech Flight Sim/TASKLIST-iron horizon.md (retired: its tasks live in .claude/project/IronHorizon/TASKS.md; do not recreate it)"
+  ],
+  "validation_commands": [
+    {
+      "command": "node -e \"const fs=require('fs');const h=fs.readFileSync('Mech Flight Sim/IronHorizon.html','utf8');const m=h.match(/<script>([\\s\\S]*)<\\/script>/);new Function(m[1]);console.log('syntax ok')\"",
+      "purpose": "Syntax gate: parse the inline script of the game (run from the repo root); must print 'syntax ok' (this is the gated-ship chain of the repo)",
+      "required": true
+    },
+    {
+      "command": "await __IH.selfTest()",
+      "purpose": "Full built-in self-test in the browser console of a visible Playwright page (preview server 'games', port 8765, page /Mech%20Flight%20Sim/IronHorizon.html, wait 3 s after load); start it from a setTimeout and read window.__st; expect failed = 0 (3665 of 3665 at the last run, about 3 minutes). Not a shell command.",
+      "required": true
+    }
+  ]
+}

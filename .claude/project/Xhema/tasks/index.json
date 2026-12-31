@@ -1,0 +1,1888 @@
+{
+  "resume_task_id": "XH-P3-CHECKIN",
+  "resume_label": "waiting on owner",
+  "tasks": [
+    {
+      "task_id": "XH-REQ-01",
+      "execution_order": 10,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Get the Xhema brief and clarify every requirement with the owner"
+    },
+    {
+      "task_id": "XH-REQ-02",
+      "execution_order": 20,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-REQ-01"
+      ],
+      "title": "Write the locked SPEC.md and the full development tasklist"
+    },
+    {
+      "task_id": "XH-P0-01",
+      "execution_order": 100,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-REQ-02"
+      ],
+      "title": "Scaffold the Vite + TypeScript project"
+    },
+    {
+      "task_id": "XH-P0-02",
+      "execution_order": 110,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P0-01"
+      ],
+      "title": "Set up Vitest with a pinned time zone"
+    },
+    {
+      "task_id": "XH-P0-03",
+      "execution_order": 120,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P0-02"
+      ],
+      "title": "Repo README and preview launch config"
+    },
+    {
+      "task_id": "XH-P1-01",
+      "execution_order": 200,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P0-02"
+      ],
+      "title": "Seeded random number generator"
+    },
+    {
+      "task_id": "XH-P1-02",
+      "execution_order": 210,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-01"
+      ],
+      "title": "Part model: types, edges, mirroring, specials"
+    },
+    {
+      "task_id": "XH-P1-03",
+      "execution_order": 220,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-02"
+      ],
+      "title": "Belt: slots, stepping, wrap, speed ramp, hold and freeze"
+    },
+    {
+      "task_id": "XH-P1-04",
+      "execution_order": 230,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-03"
+      ],
+      "title": "Reversal scheduler with 1 s telegraph"
+    },
+    {
+      "task_id": "XH-P1-05",
+      "execution_order": 240,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-04"
+      ],
+      "title": "Board: 3 belts, cells, covering and spawning"
+    },
+    {
+      "task_id": "XH-P1-06",
+      "execution_order": 250,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-05"
+      ],
+      "title": "Links and combination finding"
+    },
+    {
+      "task_id": "XH-P1-07",
+      "execution_order": 260,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-06"
+      ],
+      "title": "Fixed layer: raise, cover, capacity"
+    },
+    {
+      "task_id": "XH-P1-08",
+      "execution_order": 270,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-07"
+      ],
+      "title": "Chaining with raised pieces"
+    },
+    {
+      "task_id": "XH-P1-09",
+      "execution_order": 280,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-08"
+      ],
+      "title": "Special parts: bomb, blocker clearing, multiplier"
+    },
+    {
+      "task_id": "XH-P1-10",
+      "execution_order": 290,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-09"
+      ],
+      "title": "Scoring: size, chain multiplier, streak"
+    },
+    {
+      "task_id": "XH-P1-11",
+      "execution_order": 300,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-10"
+      ],
+      "title": "Level data schema, validation, goals and stars"
+    },
+    {
+      "task_id": "XH-P1-12",
+      "execution_order": 310,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-11"
+      ],
+      "title": "Simulation loop: fixed step, commands, events"
+    },
+    {
+      "task_id": "XH-P1-13",
+      "execution_order": 320,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-12"
+      ],
+      "title": "Endless mode rules"
+    },
+    {
+      "task_id": "XH-P1-14",
+      "execution_order": 330,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-13"
+      ],
+      "title": "Snapshots, Undo and Hint"
+    },
+    {
+      "task_id": "XH-P1-15",
+      "execution_order": 340,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-14"
+      ],
+      "title": "Boosters: Slow belts, Freeze belt, Wildcard part, Mega flip"
+    },
+    {
+      "task_id": "XH-P1-16",
+      "execution_order": 350,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-15"
+      ],
+      "title": "Belt twists: speed pads and portals"
+    },
+    {
+      "task_id": "XH-P2-01",
+      "execution_order": 500,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P1-16"
+      ],
+      "title": "Render loop, canvas sizing and portrait layout"
+    },
+    {
+      "task_id": "XH-P2-02",
+      "execution_order": 510,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P2-01"
+      ],
+      "title": "Tile sprites drawn in code"
+    },
+    {
+      "task_id": "XH-P2-03",
+      "execution_order": 520,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P2-02"
+      ],
+      "title": "Belt and fixed-layer drawing"
+    },
+    {
+      "task_id": "XH-P2-04",
+      "execution_order": 530,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P2-03"
+      ],
+      "title": "Gestures: swipe to mirror, hold to pause"
+    },
+    {
+      "task_id": "XH-P2-05",
+      "execution_order": 540,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P2-04"
+      ],
+      "title": "Animations for flip, raise, chain and clear"
+    },
+    {
+      "task_id": "XH-P2-06",
+      "execution_order": 550,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P2-05"
+      ],
+      "title": "HUD and pause overlay"
+    },
+    {
+      "task_id": "XH-P2-07",
+      "execution_order": 560,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P2-06"
+      ],
+      "title": "Dev sandbox level and frame-time overlay"
+    },
+    {
+      "task_id": "XH-P3-01",
+      "execution_order": 700,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P2-07"
+      ],
+      "title": "Game flow: title, level, results"
+    },
+    {
+      "task_id": "XH-P3-02",
+      "execution_order": 710,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P3-01"
+      ],
+      "title": "Level checker: automated player and CLI"
+    },
+    {
+      "task_id": "XH-P3-03",
+      "execution_order": 720,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P3-02"
+      ],
+      "title": "Chapter 1 levels 1-10 (tutorial)"
+    },
+    {
+      "task_id": "XH-P3-04",
+      "execution_order": 730,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P3-03"
+      ],
+      "title": "Chapter 1 levels 11-20"
+    },
+    {
+      "task_id": "XH-P3-05",
+      "execution_order": 740,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P3-04"
+      ],
+      "title": "Results screen and minimal local save"
+    },
+    {
+      "task_id": "XH-P3-06",
+      "execution_order": 750,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P3-05"
+      ],
+      "title": "Endless mode playable"
+    },
+    {
+      "task_id": "XH-P3-07",
+      "execution_order": 760,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P3-06"
+      ],
+      "title": "Playwright e2e setup and smoke test"
+    },
+    {
+      "task_id": "XH-P3-08",
+      "execution_order": 770,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P3-07"
+      ],
+      "title": "First playable web build for play-testing"
+    },
+    {
+      "task_id": "XH-P3-CHECKIN",
+      "execution_order": 790,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P3-08"
+      ],
+      "title": "Owner plays the first playable and approves"
+    },
+    {
+      "task_id": "XH-P4-01",
+      "execution_order": 1000,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P3-CHECKIN"
+      ],
+      "title": "Web Audio synth engine"
+    },
+    {
+      "task_id": "XH-P4-02",
+      "execution_order": 1010,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P4-01"
+      ],
+      "title": "Ambient music generator in a major key"
+    },
+    {
+      "task_id": "XH-P4-03",
+      "execution_order": 1020,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P4-01"
+      ],
+      "title": "Sound effects with pitch rising along chains"
+    },
+    {
+      "task_id": "XH-P4-04",
+      "execution_order": 1030,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P4-02",
+        "XH-P4-03"
+      ],
+      "title": "Audio settings, mute and lifecycle pause"
+    },
+    {
+      "task_id": "XH-P4-05",
+      "execution_order": 1040,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P3-CHECKIN"
+      ],
+      "title": "Haptics bridge with web no-op"
+    },
+    {
+      "task_id": "XH-P4-06",
+      "execution_order": 1050,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P3-CHECKIN"
+      ],
+      "title": "Particle system with pooling and a cap"
+    },
+    {
+      "task_id": "XH-P4-07",
+      "execution_order": 1060,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P4-06"
+      ],
+      "title": "Screen shake and slow motion on long chains"
+    },
+    {
+      "task_id": "XH-P4-08",
+      "execution_order": 1070,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P3-CHECKIN"
+      ],
+      "title": "Five chapter palettes"
+    },
+    {
+      "task_id": "XH-P4-09",
+      "execution_order": 1080,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P4-08"
+      ],
+      "title": "Glossy aqua-glass tile sprites"
+    },
+    {
+      "task_id": "XH-P4-10",
+      "execution_order": 1090,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P4-09"
+      ],
+      "title": "Chrome rollers and belt look"
+    },
+    {
+      "task_id": "XH-P4-11",
+      "execution_order": 1100,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P4-10"
+      ],
+      "title": "Sky-blue backgrounds and soft green UI accents"
+    },
+    {
+      "task_id": "XH-P4-12",
+      "execution_order": 1110,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P4-07",
+        "XH-P4-11"
+      ],
+      "title": "Frame-time budget check for 2 GB phones"
+    },
+    {
+      "task_id": "XH-P4-CHECKIN",
+      "execution_order": 1190,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P4-04",
+        "XH-P4-05",
+        "XH-P4-07",
+        "XH-P4-11",
+        "XH-P4-12"
+      ],
+      "title": "Owner check-in: play the web build, approve audio, haptics, effects and look"
+    },
+    {
+      "task_id": "XH-P5-01",
+      "execution_order": 1200,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P4-CHECKIN"
+      ],
+      "title": "Injected clock with tamper guard"
+    },
+    {
+      "task_id": "XH-P5-02",
+      "execution_order": 1210,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P4-CHECKIN"
+      ],
+      "title": "Storage bridge: Capacitor Preferences and localStorage"
+    },
+    {
+      "task_id": "XH-P5-03",
+      "execution_order": 1220,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-01",
+        "XH-P5-02"
+      ],
+      "title": "Versioned save with migrations and backup copy"
+    },
+    {
+      "task_id": "XH-P5-04",
+      "execution_order": 1230,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-03",
+        "XH-P3-05"
+      ],
+      "title": "Replace the P3 local save with save.ts and migrate its data"
+    },
+    {
+      "task_id": "XH-P5-05",
+      "execution_order": 1240,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-03"
+      ],
+      "title": "Rewards and wallet in the save"
+    },
+    {
+      "task_id": "XH-P5-06",
+      "execution_order": 1250,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-04"
+      ],
+      "title": "Progression rules: stars and unlocks"
+    },
+    {
+      "task_id": "XH-P5-07",
+      "execution_order": 1260,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-06"
+      ],
+      "title": "Map data and map view model"
+    },
+    {
+      "task_id": "XH-P5-08",
+      "execution_order": 1270,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-07",
+        "XH-P4-11"
+      ],
+      "title": "World map screen"
+    },
+    {
+      "task_id": "XH-P5-09",
+      "execution_order": 1280,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-05",
+        "XH-P5-06"
+      ],
+      "title": "XP, player levels and level-up rewards"
+    },
+    {
+      "task_id": "XH-P5-10",
+      "execution_order": 1290,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-09",
+        "XH-P5-08"
+      ],
+      "title": "XP bar and level-up popup"
+    },
+    {
+      "task_id": "XH-P5-11",
+      "execution_order": 1300,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-06",
+        "XH-P5-05"
+      ],
+      "title": "Star chests logic"
+    },
+    {
+      "task_id": "XH-P5-12",
+      "execution_order": 1310,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-11",
+        "XH-P5-08"
+      ],
+      "title": "Star chest UI"
+    },
+    {
+      "task_id": "XH-P5-13",
+      "execution_order": 1320,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-01",
+        "XH-P5-05"
+      ],
+      "title": "Daily streak with weekly grace day"
+    },
+    {
+      "task_id": "XH-P5-14",
+      "execution_order": 1330,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-13",
+        "XH-P5-08"
+      ],
+      "title": "Daily streak popup"
+    },
+    {
+      "task_id": "XH-P5-15",
+      "execution_order": 1340,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-01",
+        "XH-P5-05"
+      ],
+      "title": "Missions logic and pool"
+    },
+    {
+      "task_id": "XH-P5-16",
+      "execution_order": 1350,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-15",
+        "XH-P5-08"
+      ],
+      "title": "Missions screen and event wiring"
+    },
+    {
+      "task_id": "XH-P5-17",
+      "execution_order": 1360,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-05",
+        "XH-P5-09"
+      ],
+      "title": "Collection: skins, shards, sets and frames"
+    },
+    {
+      "task_id": "XH-P5-18",
+      "execution_order": 1370,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-17",
+        "XH-P5-08",
+        "XH-P4-09"
+      ],
+      "title": "Album screen and applying skins"
+    },
+    {
+      "task_id": "XH-P5-19",
+      "execution_order": 1380,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-01",
+        "XH-P5-09",
+        "XH-P5-17"
+      ],
+      "title": "Seasons: 28-day cycle and tracks"
+    },
+    {
+      "task_id": "XH-P5-20",
+      "execution_order": 1390,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-19",
+        "XH-P5-08"
+      ],
+      "title": "Season screen"
+    },
+    {
+      "task_id": "XH-P5-21",
+      "execution_order": 1400,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-01",
+        "XH-P5-05",
+        "XH-P5-17"
+      ],
+      "title": "Weekly events: schedule and tiers"
+    },
+    {
+      "task_id": "XH-P5-22",
+      "execution_order": 1410,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-21",
+        "XH-P1-14"
+      ],
+      "title": "Event twists applied to a short Endless run"
+    },
+    {
+      "task_id": "XH-P5-23",
+      "execution_order": 1420,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-22",
+        "XH-P5-08"
+      ],
+      "title": "Weekly event screen and run flow"
+    },
+    {
+      "task_id": "XH-P5-24",
+      "execution_order": 1430,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-13",
+        "XH-P5-19",
+        "XH-P5-21"
+      ],
+      "title": "Notification planner (max 1 per day)"
+    },
+    {
+      "task_id": "XH-P5-25",
+      "execution_order": 1440,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-24",
+        "XH-P5-04"
+      ],
+      "title": "Local notifications bridge and opt-in"
+    },
+    {
+      "task_id": "XH-P5-CHECKIN",
+      "execution_order": 1490,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P5-10",
+        "XH-P5-12",
+        "XH-P5-14",
+        "XH-P5-16",
+        "XH-P5-18",
+        "XH-P5-20",
+        "XH-P5-23",
+        "XH-P5-25"
+      ],
+      "title": "Owner check-in: play the web build, approve the meta progression"
+    },
+    {
+      "task_id": "XH-P6-01",
+      "execution_order": 1500,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P5-CHECKIN"
+      ],
+      "title": "Economy module and economy.json"
+    },
+    {
+      "task_id": "XH-P6-02",
+      "execution_order": 1510,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-01",
+        "XH-P1-14",
+        "XH-P1-15"
+      ],
+      "title": "Booster inventory"
+    },
+    {
+      "task_id": "XH-P6-03",
+      "execution_order": 1520,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-02",
+        "XH-P2-07"
+      ],
+      "title": "In-level booster bar"
+    },
+    {
+      "task_id": "XH-P6-04",
+      "execution_order": 1530,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-03"
+      ],
+      "title": "Targeted booster selection"
+    },
+    {
+      "task_id": "XH-P6-05",
+      "execution_order": 1540,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-02",
+        "XH-P6-04"
+      ],
+      "title": "Pre-level booster selection"
+    },
+    {
+      "task_id": "XH-P6-06",
+      "execution_order": 1550,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-01"
+      ],
+      "title": "Continue offer rules and rewarded-ad stub"
+    },
+    {
+      "task_id": "XH-P6-07",
+      "execution_order": 1560,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-06"
+      ],
+      "title": "Continue effects in the core"
+    },
+    {
+      "task_id": "XH-P6-08",
+      "execution_order": 1570,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-06",
+        "XH-P6-07"
+      ],
+      "title": "Continue offer UI on the fail screen"
+    },
+    {
+      "task_id": "XH-P6-09",
+      "execution_order": 1580,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-01",
+        "XH-P5-17",
+        "XH-P5-01"
+      ],
+      "title": "Daily cosmetic shop rotation (seeded by date)"
+    },
+    {
+      "task_id": "XH-P6-10",
+      "execution_order": 1590,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-09",
+        "XH-P6-02",
+        "XH-P5-08"
+      ],
+      "title": "Shop screen: daily offers, boosters and coin pack"
+    },
+    {
+      "task_id": "XH-P6-11",
+      "execution_order": 1600,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-01",
+        "XH-P5-10"
+      ],
+      "title": "Results screen coin rewards"
+    },
+    {
+      "task_id": "XH-P6-12",
+      "execution_order": 1610,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-01",
+        "XH-P6-02",
+        "XH-P5-11",
+        "XH-P5-15",
+        "XH-P5-13"
+      ],
+      "title": "Balance check script: coin flow over 100 levels"
+    },
+    {
+      "task_id": "XH-P6-CHECKIN",
+      "execution_order": 1690,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P6-03",
+        "XH-P6-04",
+        "XH-P6-05",
+        "XH-P6-08",
+        "XH-P6-10",
+        "XH-P6-11",
+        "XH-P6-12"
+      ],
+      "title": "Owner check-in: play the web build, approve economy and boosters"
+    },
+    {
+      "task_id": "XH-P7-01",
+      "execution_order": 1700,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-CHECKIN"
+      ],
+      "title": "IAP catalog and store interface"
+    },
+    {
+      "task_id": "XH-P7-02",
+      "execution_order": 1710,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-01"
+      ],
+      "title": "Mock store with scripted outcomes"
+    },
+    {
+      "task_id": "XH-P7-03",
+      "execution_order": 1720,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-02"
+      ],
+      "title": "Crash-safe purchase flow"
+    },
+    {
+      "task_id": "XH-P7-04",
+      "execution_order": 1730,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-03"
+      ],
+      "title": "Restore purchases and entitlement refresh on start"
+    },
+    {
+      "task_id": "XH-P7-05",
+      "execution_order": 1740,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-01",
+        "XH-P7-04"
+      ],
+      "title": "cordova-plugin-purchase adapter for Google Play"
+    },
+    {
+      "task_id": "XH-P7-06",
+      "execution_order": 1750,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P6-CHECKIN"
+      ],
+      "title": "Owner: Google Play developer account and app record"
+    },
+    {
+      "task_id": "XH-P7-07",
+      "execution_order": 1760,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P7-06",
+        "XH-P7-01"
+      ],
+      "title": "Owner: create the 8 in-app products in Play Console"
+    },
+    {
+      "task_id": "XH-P7-08",
+      "execution_order": 1770,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-04",
+        "XH-P7-05"
+      ],
+      "title": "Shop screen: IAP section"
+    },
+    {
+      "task_id": "XH-P7-09",
+      "execution_order": 1780,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-08"
+      ],
+      "title": "Offer rules: one popup per session, never in a level"
+    },
+    {
+      "task_id": "XH-P7-10",
+      "execution_order": 1790,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-09",
+        "XH-P7-03"
+      ],
+      "title": "Starter pack offer"
+    },
+    {
+      "task_id": "XH-P7-11",
+      "execution_order": 1800,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-09",
+        "XH-P7-03"
+      ],
+      "title": "Season pass purchase wiring"
+    },
+    {
+      "task_id": "XH-P7-12",
+      "execution_order": 1810,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-08",
+        "XH-P7-03"
+      ],
+      "title": "Optional monthly spending reminder"
+    },
+    {
+      "task_id": "XH-P7-13",
+      "execution_order": 1820,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P6-CHECKIN"
+      ],
+      "title": "Rewarded ads interface, mock and config"
+    },
+    {
+      "task_id": "XH-P7-14",
+      "execution_order": 1830,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-13"
+      ],
+      "title": "UMP consent logic for the EU"
+    },
+    {
+      "task_id": "XH-P7-15",
+      "execution_order": 1840,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-13",
+        "XH-P7-14"
+      ],
+      "title": "AdMob adapter with UMP and ads factory"
+    },
+    {
+      "task_id": "XH-P7-16",
+      "execution_order": 1850,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P7-06"
+      ],
+      "title": "Owner: AdMob account and ad unit ids"
+    },
+    {
+      "task_id": "XH-P7-17",
+      "execution_order": 1860,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-04",
+        "XH-P7-09",
+        "XH-P7-14",
+        "XH-P7-13"
+      ],
+      "title": "No-ads pass behaviour and its offer"
+    },
+    {
+      "task_id": "XH-P7-18",
+      "execution_order": 1870,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-17"
+      ],
+      "title": "Rewarded placement: continue once per attempt"
+    },
+    {
+      "task_id": "XH-P7-19",
+      "execution_order": 1880,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-17"
+      ],
+      "title": "Rewarded placement: double coins on results"
+    },
+    {
+      "task_id": "XH-P7-20",
+      "execution_order": 1890,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-17"
+      ],
+      "title": "Rewarded placement: daily free chest key"
+    },
+    {
+      "task_id": "XH-P7-21",
+      "execution_order": 1900,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-10",
+        "XH-P7-11",
+        "XH-P7-12",
+        "XH-P7-18",
+        "XH-P7-19",
+        "XH-P7-20"
+      ],
+      "title": "Web demo build flag: no purchases, no ads"
+    },
+    {
+      "task_id": "XH-P7-22",
+      "execution_order": 1910,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P7-06",
+        "XH-P7-07",
+        "XH-P7-16"
+      ],
+      "title": "Owner: license testers and AdMob test devices"
+    },
+    {
+      "task_id": "XH-P7-CHECKIN",
+      "execution_order": 1990,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P7-01",
+        "XH-P7-02",
+        "XH-P7-03",
+        "XH-P7-04",
+        "XH-P7-05",
+        "XH-P7-08",
+        "XH-P7-09",
+        "XH-P7-10",
+        "XH-P7-11",
+        "XH-P7-12",
+        "XH-P7-13",
+        "XH-P7-14",
+        "XH-P7-15",
+        "XH-P7-17",
+        "XH-P7-18",
+        "XH-P7-19",
+        "XH-P7-20",
+        "XH-P7-21"
+      ],
+      "title": "Check-in P7: owner plays the purchase and ad flows on the web build"
+    },
+    {
+      "task_id": "XH-P8-01",
+      "execution_order": 2000,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P7-CHECKIN",
+        "XH-P3-02"
+      ],
+      "title": "Levels 21-30 (chapter 2, part 1)"
+    },
+    {
+      "task_id": "XH-P8-02",
+      "execution_order": 2020,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P8-01"
+      ],
+      "title": "Levels 31-40 (chapter 2, part 2)"
+    },
+    {
+      "task_id": "XH-P8-03",
+      "execution_order": 2040,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P8-02"
+      ],
+      "title": "Levels 41-50 (chapter 3, part 1)"
+    },
+    {
+      "task_id": "XH-P8-04",
+      "execution_order": 2060,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P8-03"
+      ],
+      "title": "Levels 51-60 (chapter 3, part 2)"
+    },
+    {
+      "task_id": "XH-P8-05",
+      "execution_order": 2080,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P8-04"
+      ],
+      "title": "Levels 61-70 (chapter 4, part 1)"
+    },
+    {
+      "task_id": "XH-P8-06",
+      "execution_order": 2100,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P8-05"
+      ],
+      "title": "Levels 71-80 (chapter 4, part 2)"
+    },
+    {
+      "task_id": "XH-P8-07",
+      "execution_order": 2120,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P8-06"
+      ],
+      "title": "Levels 81-90 (chapter 5, part 1)"
+    },
+    {
+      "task_id": "XH-P8-08",
+      "execution_order": 2140,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P8-07"
+      ],
+      "title": "Levels 91-100 (chapter 5, part 2)"
+    },
+    {
+      "task_id": "XH-P8-09",
+      "execution_order": 2160,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P8-08"
+      ],
+      "title": "Endless tuning: type growth 4 to 6 and ramp"
+    },
+    {
+      "task_id": "XH-P8-10",
+      "execution_order": 2180,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P8-09"
+      ],
+      "title": "Weekly event rule sets check"
+    },
+    {
+      "task_id": "XH-P8-CHECKIN",
+      "execution_order": 2290,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P8-01",
+        "XH-P8-02",
+        "XH-P8-03",
+        "XH-P8-04",
+        "XH-P8-05",
+        "XH-P8-06",
+        "XH-P8-07",
+        "XH-P8-08",
+        "XH-P8-09",
+        "XH-P8-10"
+      ],
+      "title": "Check-in P8: owner plays levels 21-100 and Endless"
+    },
+    {
+      "task_id": "XH-P9-01",
+      "execution_order": 2300,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P8-CHECKIN"
+      ],
+      "title": "English strings file and lookup"
+    },
+    {
+      "task_id": "XH-P9-02",
+      "execution_order": 2310,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P9-01"
+      ],
+      "title": "Move gameplay screen text to the strings file"
+    },
+    {
+      "task_id": "XH-P9-03",
+      "execution_order": 2320,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P9-02"
+      ],
+      "title": "Move meta screen and message text to the strings file"
+    },
+    {
+      "task_id": "XH-P9-04",
+      "execution_order": 2330,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P9-03"
+      ],
+      "title": "Settings screen: audio, haptics, speed assist"
+    },
+    {
+      "task_id": "XH-P9-05",
+      "execution_order": 2340,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P9-04"
+      ],
+      "title": "Settings: notifications, spending reminder, restore, privacy"
+    },
+    {
+      "task_id": "XH-P9-06",
+      "execution_order": 2350,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P9-04"
+      ],
+      "title": "Settings: reduced motion, text size, left-handed layout"
+    },
+    {
+      "task_id": "XH-P9-07",
+      "execution_order": 2360,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P9-06"
+      ],
+      "title": "Colour-blind emblem audit"
+    },
+    {
+      "task_id": "XH-P9-08",
+      "execution_order": 2370,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P9-05"
+      ],
+      "title": "Android back button and app lifecycle"
+    },
+    {
+      "task_id": "XH-P9-09",
+      "execution_order": 2380,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P9-08"
+      ],
+      "title": "Save corruption recovery from the backup copy"
+    },
+    {
+      "task_id": "XH-P9-10",
+      "execution_order": 2390,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P9-09"
+      ],
+      "title": "Storage full and quota errors"
+    },
+    {
+      "task_id": "XH-P9-11",
+      "execution_order": 2400,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P9-02",
+        "XH-P9-03",
+        "XH-P9-05",
+        "XH-P9-06",
+        "XH-P9-07",
+        "XH-P9-10"
+      ],
+      "title": "Full regression pass with Playwright e2e"
+    },
+    {
+      "task_id": "XH-P9-CHECKIN",
+      "execution_order": 2490,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P9-01",
+        "XH-P9-02",
+        "XH-P9-03",
+        "XH-P9-04",
+        "XH-P9-05",
+        "XH-P9-06",
+        "XH-P9-07",
+        "XH-P9-08",
+        "XH-P9-09",
+        "XH-P9-10",
+        "XH-P9-11"
+      ],
+      "title": "Check-in P9: owner tries settings, accessibility and recovery"
+    },
+    {
+      "task_id": "XH-P10-01",
+      "execution_order": 2500,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P9-CHECKIN"
+      ],
+      "title": "Install JDK, Android Studio and Android SDK"
+    },
+    {
+      "task_id": "XH-P10-02",
+      "execution_order": 2510,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P9-CHECKIN"
+      ],
+      "title": "Owner: choose the permanent application id and app name"
+    },
+    {
+      "task_id": "XH-P10-03",
+      "execution_order": 2520,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P10-01",
+        "XH-P10-02"
+      ],
+      "title": "Add Capacitor and generate the Android project"
+    },
+    {
+      "task_id": "XH-P10-04",
+      "execution_order": 2530,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P9-CHECKIN"
+      ],
+      "title": "Icon and splash export tool"
+    },
+    {
+      "task_id": "XH-P10-05",
+      "execution_order": 2540,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P10-03",
+        "XH-P10-04"
+      ],
+      "title": "Apply icons and splash to the Android project"
+    },
+    {
+      "task_id": "XH-P10-06",
+      "execution_order": 2550,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P10-03"
+      ],
+      "title": "Portrait lock, safe areas and display cutouts"
+    },
+    {
+      "task_id": "XH-P10-07",
+      "execution_order": 2560,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P10-03",
+        "XH-P9-10"
+      ],
+      "title": "Capacitor plugin adapters for platform bridges"
+    },
+    {
+      "task_id": "XH-P10-08",
+      "execution_order": 2570,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P10-03",
+        "XH-P7-16",
+        "XH-P7-15"
+      ],
+      "title": "Real ids, AdMob manifest entry and release/debug config"
+    },
+    {
+      "task_id": "XH-P10-09",
+      "execution_order": 2580,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P10-05",
+        "XH-P10-06",
+        "XH-P10-07",
+        "XH-P10-08"
+      ],
+      "title": "Debug APK builds and installs"
+    },
+    {
+      "task_id": "XH-P10-10",
+      "execution_order": 2590,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P10-09"
+      ],
+      "title": "Owner: provide a real 2 GB Android phone"
+    },
+    {
+      "task_id": "XH-P10-11",
+      "execution_order": 2600,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P10-10"
+      ],
+      "title": "Performance pass on the 2 GB phone (60 fps target)"
+    },
+    {
+      "task_id": "XH-P10-12",
+      "execution_order": 2610,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P10-09"
+      ],
+      "title": "Owner: create the release signing key"
+    },
+    {
+      "task_id": "XH-P10-13",
+      "execution_order": 2620,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P10-12",
+        "XH-P10-08",
+        "XH-P10-11"
+      ],
+      "title": "Release signing config and signed AAB"
+    },
+    {
+      "task_id": "XH-P10-14",
+      "execution_order": 2630,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P10-13",
+        "XH-P7-06"
+      ],
+      "title": "Owner: upload the AAB to Play internal testing"
+    },
+    {
+      "task_id": "XH-P10-15",
+      "execution_order": 2640,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P10-14",
+        "XH-P7-07",
+        "XH-P7-16",
+        "XH-P7-22"
+      ],
+      "title": "Purchase and ad tests with license testers (owner and agent)"
+    },
+    {
+      "task_id": "XH-P10-CHECKIN",
+      "execution_order": 2690,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P10-01",
+        "XH-P10-03",
+        "XH-P10-05",
+        "XH-P10-06",
+        "XH-P10-07",
+        "XH-P10-08",
+        "XH-P10-11",
+        "XH-P10-13",
+        "XH-P10-14",
+        "XH-P10-15"
+      ],
+      "title": "Check-in P10: owner plays the Play internal test build"
+    },
+    {
+      "task_id": "XH-P11-01",
+      "execution_order": 2700,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P10-CHECKIN"
+      ],
+      "title": "Privacy policy text"
+    },
+    {
+      "task_id": "XH-P11-02",
+      "execution_order": 2710,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P10-CHECKIN"
+      ],
+      "title": "itch.io web demo build"
+    },
+    {
+      "task_id": "XH-P11-03",
+      "execution_order": 2720,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P11-01",
+        "XH-P11-02"
+      ],
+      "title": "itch.io page text"
+    },
+    {
+      "task_id": "XH-P11-04",
+      "execution_order": 2730,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P11-01",
+        "XH-P11-02",
+        "XH-P11-03"
+      ],
+      "title": "Owner: publish the demo and the privacy policy page"
+    },
+    {
+      "task_id": "XH-P11-05",
+      "execution_order": 2740,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P11-04"
+      ],
+      "title": "Set the privacy policy URL in the app"
+    },
+    {
+      "task_id": "XH-P11-06",
+      "execution_order": 2750,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P11-01"
+      ],
+      "title": "Google Play store listing texts"
+    },
+    {
+      "task_id": "XH-P11-07",
+      "execution_order": 2760,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P11-02"
+      ],
+      "title": "Store screenshots at phone sizes"
+    },
+    {
+      "task_id": "XH-P11-08",
+      "execution_order": 2770,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P11-07",
+        "XH-P10-04"
+      ],
+      "title": "Feature graphic 1024x500"
+    },
+    {
+      "task_id": "XH-P11-09",
+      "execution_order": 2780,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P11-01"
+      ],
+      "title": "Content rating, target audience and data safety answers"
+    },
+    {
+      "task_id": "XH-P11-10",
+      "execution_order": 2790,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P11-05",
+        "XH-P11-06",
+        "XH-P11-07",
+        "XH-P11-08",
+        "XH-P11-09"
+      ],
+      "title": "Owner: fill in Play Console listing and forms"
+    },
+    {
+      "task_id": "XH-P11-11",
+      "execution_order": 2800,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P11-10"
+      ],
+      "title": "Owner: soft launch in one country"
+    },
+    {
+      "task_id": "XH-P11-12",
+      "execution_order": 2810,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P11-11"
+      ],
+      "title": "Owner: worldwide release"
+    },
+    {
+      "task_id": "XH-P11-CHECKIN",
+      "execution_order": 2890,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P11-04",
+        "XH-P11-12"
+      ],
+      "title": "Check-in P11: store listing, demo and launch"
+    },
+    {
+      "task_id": "XH-P12-01",
+      "execution_order": 2900,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P11-CHECKIN"
+      ],
+      "title": "Owner: Mac or cloud Mac and Apple developer program"
+    },
+    {
+      "task_id": "XH-P12-02",
+      "execution_order": 2910,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P11-CHECKIN",
+        "XH-P12-01"
+      ],
+      "title": "Capacitor iOS platform"
+    },
+    {
+      "task_id": "XH-P12-03",
+      "execution_order": 2920,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P12-01"
+      ],
+      "title": "Owner: App Store Connect app record and in-app products"
+    },
+    {
+      "task_id": "XH-P12-04",
+      "execution_order": 2930,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P12-01",
+        "XH-P7-16"
+      ],
+      "title": "Owner: AdMob iOS app and ad units"
+    },
+    {
+      "task_id": "XH-P12-05",
+      "execution_order": 2940,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P12-02",
+        "XH-P12-03"
+      ],
+      "title": "StoreKit products and restore on iOS"
+    },
+    {
+      "task_id": "XH-P12-06",
+      "execution_order": 2950,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P12-02",
+        "XH-P12-04"
+      ],
+      "title": "AdMob iOS and the App Tracking Transparency prompt"
+    },
+    {
+      "task_id": "XH-P12-07",
+      "execution_order": 2960,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "XH-P12-02"
+      ],
+      "title": "App Store listing texts and screenshots"
+    },
+    {
+      "task_id": "XH-P12-08",
+      "execution_order": 2970,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P12-05",
+        "XH-P12-06"
+      ],
+      "title": "Owner: TestFlight build"
+    },
+    {
+      "task_id": "XH-P12-09",
+      "execution_order": 2980,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "XH-P12-07",
+        "XH-P12-08"
+      ],
+      "title": "Owner: App Store listing and submission"
+    }
+  ]
+}

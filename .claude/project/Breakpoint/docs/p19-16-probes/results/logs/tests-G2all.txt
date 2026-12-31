@@ -1,0 +1,46 @@
+[BP] Render scale lowered to 0.90
+[BP] Render scale lowered to 0.80
+listeners before/after: 40 / 40
+PASS 874 / 901 in 1409 s; 18 known headless limits, 9 other failures
+FAIL Combos end for every move style's own strings (the P3-10 five in full, the P5-02 styles for the rows that differ from the default), standing, guarding and juggled  -> capoeira KKP vs guard: locked 184 dmg 62 windows 6 juggle 0; taekwondo KKP vs guard: locked 184 dmg 62 windows 6 juggle 0
+FAIL N fighters: three seeded 1v1 matches keep the exact event log and result they had before the team / target generalisation  -> got 76:yz6vvb 89:1w9cmgc 155:wnw0wx want 73:1sl77bi 89:1w9cmgc 89:l9wfji
+FAIL Accessibility (P18-27): with the assists Off, or in a match of CPUs only, the three recorded 1v1 fights keep their exact event log and result  -> seed 1 assist 0: 76:yz6vvb not 73:1sl77bi; seed 1 assist 3: 76:yz6vvb not 73:1sl77bi; seed 3 assist 0: 155:wnw0wx not 89:l9wfji
+FAIL Levels: the engine of P8 changes no 1v1 result - the three recorded seeded matches replay to the same hashes on the pre-P8 arena layouts (the real arenas differ on purpose)  -> got 76:yz6vvb 88:hld9e9 155:wnw0wx want 73:1sl77bi 88:hld9e9 129:lhs59t
+FAIL Balance (P9): three seeded 1v1 matches with the ring, hazards and items on (Rooftop, Garage, Construction) keep the event log and result they had at P9-02  -> got 59:1ocm8a7 112:x2lynm 121:591inn want 119:wo082g 66:1kn1vec 75:1pifewr
+FAIL Effect settings (P13-03): Flashes, Controller rumble and Strike trails join Camera shake and Reduced motion, are saved, an old save keeps its look, Reduced motion sets them once, each does what it says, and a fight does not change  -> a fight changed with the effects off: 59:1ocm8a7 not 119:wo082g
+FAIL Stamina (P18-33): the stamina numbers are the decided ones (the edge of the human side by difficulty, the plain regeneration and its delays, the attack tokens, grant gaps and rests of the CPU group)  -> numbers [24,40,{"regen":1,"delay":1,"attackShare":0,"perfect":6},{"easy":{"regen":1.3,"delay":0.85,"attackShare":0.1,"perfect":8},"normal":{"regen":1.15,"delay":0.9,"attackShare":0.1,"perfect":7},"hard":{"regen":1,"delay":1,"attackShare":0,"perfect":6},"expert":{"regen":1,"delay":1,"attackShare":0,"
+FAIL Stamina (P18-52): the refill - the share of every state, the waits (24 after an attack, 40 after a blocked hit, 24 after a sway, 20 after a run, 40 after a throw, 30 after a clinch strike), KAI at 28 a second at Hard and the refill factor of each band  -> at 20 % the refill is 0.8000 of the rate, not 0.85; at 5 % the refill is 0.6500 of the rate, not 0.75; at 0 % the refill is 0.6500 of the rate, not 0.75
+FAIL Stamina (P18-52): the bands at 60, 40, 20, 5 and 0 % of the tank - damage, startup and recovery, walk speed are the table's, an unpaid move does at most x 0.35 and starts 4 ticks later, a tank emptied by an attack cannot run or sidestep for 50 ticks  -> 20 %: hits at x 0.5400, not 0.6480; 20 %: the jab does not follow the band; 20 %: speed x 1.5210, not 1.4196; 20 %: startup 12 and recovery 20, not 11 and 18; 5 %: hits at x 0.3240, not 0.4320; 5 %: the jab does not follow the band
+slowest: 267769 ms Styles (P17-10): the CPU plays its signature moves on every  | 233130 ms Timing (P18-03): every legal free-chain pair follows the mod | 115848 ms Hazards (P8-03): a CPU that baits toward a hazard takes the  | 58986 ms Brawl camera: in every arena, with the player walked behind  | 47075 ms Combos end for every move style's own strings (the P3-10 fiv
+[BP] Illegal transition KO -> IDLE (KAI)
+[BP] Rejected game-state transition MENU -> FIGHT
+[BP] Could not save to localStorage: QuotaExceededError
+[BP] Ignoring corrupted data for breakpoint.v1.custom
+[BP] Dropped invalid custom fighter in slot 1: Attributes exceed the 44-point budget
+[BP] Ignoring oversized custom fighter data
+[BP] Custom fighter data has another version: loading its valid fighters
+[BP] Dropped invalid custom fighter in slot 5: Attributes exceed the 44-point budget
+[BP] Custom fighter data has another version: loading its valid fighters
+[BP] Dropped invalid custom fighter in slot 5: Attributes exceed the 44-point budget
+[BP] Custom fighter data has another version: loading its valid fighters
+[BP] Dropped invalid custom fighter in slot 5: Attributes exceed the 44-point budget
+[BP] Custom fighter data has another version: loading its valid fighters
+[BP] Dropped invalid custom fighter in slot 5: Attributes exceed the 44-point budget
+[BP] Custom fighter data has another version: loading its valid fighters
+[BP] Dropped invalid custom fighter in slot 5: Attributes exceed the 44-point budget
+[BP] Custom fighter data has another version: loading its valid fighters
+[BP] Dropped invalid custom fighter in slot 5: Attributes exceed the 44-point budget
+[BP] Custom fighter data has another version: loading its valid fighters
+[BP] Dropped invalid custom fighter in slot 5: Attributes exceed the 44-point budget
+[BP] Ignoring corrupted data for breakpoint.v1.custom
+[BP] Could not keep a copy of the custom fighter data that was not fully readable
+[BP] Dropped invalid custom fighter in slot 2: Attributes exceed the 44-point budget
+[BP] Dropped invalid custom fighter in slot 3: Not a fighter
+[BP] Dropped invalid custom fighter in slot 4: Not a fighter
+[BP] Ignoring corrupted data for breakpoint.v1.progress
+[BP] Ignoring corrupted data for breakpoint.v1.progress
+[BP] Tournament: a match failed, the work was stopped: boom
+[BP] Ignoring corrupted data for breakpoint.v1.setups
+[BP] Ignoring corrupted data for breakpoint.v1.setups
+[BP] Online start: broken build
+[BP] Sound bake failed, the synthesis plays: no offline audio here

@@ -1,0 +1,7 @@
+[
+ {"title":"kickboxer K K(Round Kick 11) held 60","script":"if (t===1) it.kick=true; if (t===1) it.kickHeld=true; if (t>=2 && t<7) it.kickHeld=false; if (t===7) { it.kick=true; } if (t>=7 && t<80) it.kickHeld=true;","ticks":160},
+ {"title":"kickboxer K K tap","script":"if (t===1) it.kick=true; if (t===7) { it.kick=true; } if (t>=7 && t<12) it.kickHeld=true;","ticks":100},
+ {"title":"kickboxer P P(Cross 8) held: no charge","script":"if (t===1) it.punch=true; if (t===7) { it.punch=true; } if (t>=7 && t<60) it.punchHeld=true;","ticks":100},
+ {"title":"kickboxer K held (Teep 9): no charge","script":"if (t===1) it.kick=true; if (t>=1 && t<50) it.kickHeld=true;","ticks":100},
+ {"title":"kickboxer K K K held at step 2 then 3 (string)","script":"if (t===1) it.kick=true; if (t===7) it.kick=true; if (t>=7 && t<30) it.kickHeld=true; if (t===60) it.kick=true; if (t>=60 && t<100) it.kickHeld=true;","ticks":200}
+]

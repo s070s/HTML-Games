@@ -1,0 +1,50 @@
+{
+  "project_id": "Breakpoint",
+  "prefix": "BP",
+  "title": "Breakpoint",
+  "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games",
+  "target_projects": ["Beat Em Up/breakpoint.html", "Beat Em Up/breakpoint-tests.js"],
+  "target_frameworks": ["Single-file HTML5 game: vanilla JavaScript, WebGL (instanced meshes), Web Audio, no libraries, no build step"],
+  "sdk_version": null,
+  "background": "Breakpoint is a Modern Urban 3D fighting and brawler game in one HTML file (Beat Em Up/breakpoint.html, about 1.17 MB), played on touch, gamepad and keyboard. It has Arcade story, Survival, Training, Free Fight, Versus, Tournament and (planned) online modes, 32 preset fighters with distinct martial arts styles, a character creator and 8 levels. The simulation is a fixed 60 Hz tick with a seeded RNG so fights are replayable and, later, online-deterministic. 110 of 172 tasks are done; the open tasks follow the old tasklist's Path of 19 stages. The repo is the shared HTML Games repo (other games live in sibling folders and are not part of this project).",
+  "technical": [
+    "Keep the game one single HTML file, as small as possible. Size budget 4,000,000 bytes (owner 2026-11-07; was 1,200,000) counted with LF line endings and the BOM; the file was 1,169,704 on 2026-11-05. Only when optimizing hits a wall may it split into several files under an itch.io zip (owner rule 2026-11-02).",
+    "Edit Beat Em Up/breakpoint.html (CRLF + BOM) and Beat Em Up/breakpoint-tests.js (CRLF, no BOM) only with the Edit tool or node scripts that keep \\r\\n with an exact-count replace. Never run sed -i on them.",
+    "No external dependencies, no build step. Plain ASCII in code, data and text where possible.",
+    "Fixed 60 Hz simulation (FIXED_DT = 1/60), seeded RNG (makeRng); no Math.random and no viewer setting inside the simulation (online determinism).",
+    "Theme: Modern Urban; no sci-fi, fantasy, magic or supernatural content.",
+    "Mobile first: every feature must work on touch, gamepad and keyboard, with no new on-screen buttons unless a DECIDE approves them. Phone width checks at 390x844 and 844x390.",
+    "Tips and tutorials show once only and are saved in Progress.",
+    "Self-tests live in breakpoint-tests.js; the game hands them internals through testApi(). A changed behaviour needs its self-test. Never skip, weaken or delete a test to pass.",
+    "Measure balance with BREAKPOINT.simulate (P0-06 runner) against the P14-01 targets; performance with BREAKPOINT.benchmark (P0-04 method: viewport 640x360, CPU throttle 4, quality low).",
+    "Never kill processes by image name (taskkill /IM, pkill node); stop only PIDs this session started. Do not write wait loops that poll tasklist for node."
+  ],
+  "additional": [
+    "Per batch: a Sonnet implementer agent (effort high), then an Opus reviewer (effort high); findings go back to the implementer; re-review until PASS; then a browser self-test (Chrome, Playwright), then tick, commit by path, push.",
+    "Owner rule: keep things balanced. Test browsers stay unmuted and are closed right after the check.",
+    "Owner device checks come last: a task finished in code with its self-tests is ticked, and what the owner must try on a phone, gamepad or browser is added to the P16-03 list (BP-P16-03), never left as a reason to keep a task open.",
+    "Usage stop (owner, 2026-11-04 16:18): stop cleanly before 75% of weekly usage (all models); it read 53% then and resets 2026-11-07 12:00 local. Check get_usage between batches.",
+    "Commits: no AI attribution; grep added lines for code hidden after // ; push with git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -q origin main only after the owner's go for the job (standing go after each checked batch was given by the owner on this program).",
+    "Never commit the owner's untracked Handoff.txt at the repo root."
+  ],
+  "allowed_packages": [],
+  "forbidden_packages": ["any npm, CDN or external script or library in the game file"],
+  "restricted_paths": ["Handoff.txt (repo root, owner's own, untracked: never commit or touch)", ".env*", "ClassTimeKiller/", "Mech Flight Sim/", "Finger Lickin Music/"],
+  "validation_commands": [
+    {
+      "command": "cd /c/Users/GS/AppData/Local/Temp/claude/bp6 && node extract.js \"C:/Users/GS/Desktop/Dev/HTML Games/Beat Em Up/breakpoint.html\" /tmp/claude/bpXX/x-out.js && BP_FILTER=\"<regex>\" timeout 900 node harness.js /tmp/claude/bpXX/x-out.js",
+      "purpose": "Fast headless self-test run (temp harness; if the folder is gone, recreate it: extract.js pulls the inline script, harness.js stubs the DOM and runs SelfTest, or use the browser run below). BP_FILTER is a regex without parentheses. A full run expects exactly 17 failures (16 'needs the main menu', 1 'blank faces').",
+      "required": false
+    },
+    {
+      "command": "preview_start {name:\"games\"} then Playwright: viewport 1280x720, goto http://localhost:8765/Beat%20Em%20Up/breakpoint.html?nocache=<new value>, wait 2500 ms, await window.BREAKPOINT.selfTest()",
+      "purpose": "Full browser self-test from the main menu; last run 497/497 passed, 0 skipped. Check the test count grew after adding tests (route breakpoint.html and breakpoint-tests.js with page.route if a stale cache shows). Close the browser and stop the preview server afterwards.",
+      "required": true
+    },
+    {
+      "command": "node -e \"const b=require('fs').readFileSync('C:/Users/GS/Desktop/Dev/HTML Games/Beat Em Up/breakpoint.html');console.log(Buffer.byteLength(b.toString('utf8').replace(/\\r\\n/g,'\\n')))\"",
+      "purpose": "Size in LF bytes with the BOM counted; must stay at or below 4000000.",
+      "required": true
+    }
+  ]
+}

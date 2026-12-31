@@ -1,0 +1,41 @@
+STYLES=boxer,kickboxer HOLDS=1,2,3,4,5,6,7,8 node tap1919c.js basem.js singm.js > out/tap-single-boxer.txt
+STYLES=karateka,wrestler HOLDS=1,2,3,4,5,6,7,8 node tap1919c.js basem.js singm.js > out/tap-single-karateka.txt
+STYLES=judoka,brawler HOLDS=1,2,3,4,5,6,7,8 node tap1919c.js basem.js singm.js > out/tap-single-judoka.txt
+STYLES=capoeira,wingchun HOLDS=1,2,3,4,5,6,7,8 node tap1919c.js basem.js singm.js > out/tap-single-capoeira.txt
+STYLES=muaythai,taekwondo HOLDS=1,2,3,4,5,6,7,8 node tap1919c.js basem.js singm.js > out/tap-single-muaythai.txt
+STYLES=sambo,bjj HOLDS=1,2,3,4,5,6,7,8 node tap1919c.js basem.js singm.js > out/tap-single-sambo.txt
+STYLES=hapkido,kali HOLDS=1,2,3,4,5,6,7,8 node tap1919c.js basem.js singm.js > out/tap-single-hapkido.txt
+STYLES=kravmaga,mma HOLDS=1,2,3,4,5,6,7,8 node tap1919c.js basem.js singm.js > out/tap-single-kravmaga.txt
+FOE=brutus node grid.js foe-brutus-pun2m~holdall-hard-0-1 pun2m.js 200 holdall:hard:0:1
+FOE=brutus node grid.js foe-brutus-pun2m~holdall1-hard-0-1 pun2m.js 200 holdall1:hard:0:1
+FOE=brutus node grid.js foe-brutus-pun2m~smartall-hard-0-1 pun2m.js 200 smartall:hard:0:1
+FOE=brutus node grid.js foe-brutus-pun2m~smartall1-hard-0-1 pun2m.js 200 smartall1:hard:0:1
+FOE=brutus node grid.js foe-brutus-pun2m~holdall-expert-0-1 pun2m.js 200 holdall:expert:0:1
+FOE=brutus node grid.js foe-brutus-pun2m~holdall1-expert-0-1 pun2m.js 200 holdall1:expert:0:1
+FOE=brutus node grid.js foe-brutus-pun2m~smartall-expert-0-1 pun2m.js 200 smartall:expert:0:1
+FOE=brutus node grid.js foe-brutus-pun2m~smartall1-expert-0-1 pun2m.js 200 smartall1:expert:0:1
+FOE=zero node grid.js foe-zero-pun2m~holdall-hard-0-1 pun2m.js 200 holdall:hard:0:1
+FOE=zero node grid.js foe-zero-pun2m~holdall1-hard-0-1 pun2m.js 200 holdall1:hard:0:1
+FOE=zero node grid.js foe-zero-pun2m~smartall-hard-0-1 pun2m.js 200 smartall:hard:0:1
+FOE=zero node grid.js foe-zero-pun2m~smartall1-hard-0-1 pun2m.js 200 smartall1:hard:0:1
+FOE=zero node grid.js foe-zero-pun2m~holdall-expert-0-1 pun2m.js 200 holdall:expert:0:1
+FOE=zero node grid.js foe-zero-pun2m~holdall1-expert-0-1 pun2m.js 200 holdall1:expert:0:1
+FOE=zero node grid.js foe-zero-pun2m~smartall-expert-0-1 pun2m.js 200 smartall:expert:0:1
+FOE=zero node grid.js foe-zero-pun2m~smartall1-expert-0-1 pun2m.js 200 smartall1:expert:0:1
+FOE=dmitri node grid.js foe-dmitri-pun2m~holdall-hard-0-1 pun2m.js 200 holdall:hard:0:1
+FOE=dmitri node grid.js foe-dmitri-pun2m~holdall1-hard-0-1 pun2m.js 200 holdall1:hard:0:1
+FOE=dmitri node grid.js foe-dmitri-pun2m~smartall-hard-0-1 pun2m.js 200 smartall:hard:0:1
+FOE=dmitri node grid.js foe-dmitri-pun2m~smartall1-hard-0-1 pun2m.js 200 smartall1:hard:0:1
+FOE=dmitri node grid.js foe-dmitri-pun2m~holdall-expert-0-1 pun2m.js 200 holdall:expert:0:1
+FOE=dmitri node grid.js foe-dmitri-pun2m~holdall1-expert-0-1 pun2m.js 200 holdall1:expert:0:1
+FOE=dmitri node grid.js foe-dmitri-pun2m~smartall-expert-0-1 pun2m.js 200 smartall:expert:0:1
+FOE=dmitri node grid.js foe-dmitri-pun2m~smartall1-expert-0-1 pun2m.js 200 smartall1:expert:0:1
+FOE=mara node grid.js foe-mara-pun2m~holdall-hard-0-1 pun2m.js 200 holdall:hard:0:1
+FOE=mara node grid.js foe-mara-pun2m~holdall1-hard-0-1 pun2m.js 200 holdall1:hard:0:1
+FOE=mara node grid.js foe-mara-pun2m~smartall-hard-0-1 pun2m.js 200 smartall:hard:0:1
+FOE=mara node grid.js foe-mara-pun2m~smartall1-hard-0-1 pun2m.js 200 smartall1:hard:0:1
+FOE=mara node grid.js foe-mara-pun2m~holdall-expert-0-1 pun2m.js 200 holdall:expert:0:1
+FOE=mara node grid.js foe-mara-pun2m~holdall1-expert-0-1 pun2m.js 200 holdall1:expert:0:1
+FOE=mara node grid.js foe-mara-pun2m~smartall-expert-0-1 pun2m.js 200 smartall:expert:0:1
+FOE=mara node grid.js foe-mara-pun2m~smartall1-expert-0-1 pun2m.js 200 smartall1:expert:0:1
+node grid.js pun2m-duel~ai-hard-0-1 pun2m.js 200 ai:hard:0:1

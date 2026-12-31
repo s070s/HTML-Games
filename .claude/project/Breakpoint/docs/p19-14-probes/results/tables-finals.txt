@@ -1,0 +1,67 @@
+**Table 1: win %** of the script, damage dealt : taken in brackets (Hard, 200 seeds a cell, seeds 1 to 200; today > candidate; for Charge and Pause, today plays the same presses as the plain String and Pause)
+
+| Fight | Script | Hard |
+|---|---|---|
+| F0 | Press | 54 > 54 (1.01 > 1.01) |
+| F0 | Mash | 0 > 0 (0.53 > 0.53) |
+| F0 | CPU (KAI as the CPU) | 53 > 53 (1.08 > 1.08) |
+| F0 | Charge (String, last press held to level 2) | 27 > 1 (0.88 > 0.51) |
+| F0 | Pause (P, wait 30, K) | 23 > 27 (0.75 > 0.78) |
+| F1 | Press | 35 > 35 (0.92 > 0.92) |
+| F1 | Mash | 0 > 0 (0.40 > 0.40) |
+| F1 | CPU (KAI as the CPU) | 10 > 10 (0.79 > 0.79) |
+| F1 | Charge (String, last press held to level 2) | 8 > 0 (0.71 > 0.50) |
+| F1 | Pause (P, wait 30, K) | 60 > 68 (1.06 > 1.12) |
+| A3 | Press | 61 > 61 (1.78 > 1.78) |
+| A3 | Mash | 2 > 2 (0.74 > 0.74) |
+| A3 | CPU (KAI as the CPU) | 31 > 31 (1.29 > 1.29) |
+
+**Table 2: damage a second** dealt by the script, damage taken a second, fight length in seconds (same cells; today > candidate)
+
+| Fight | Script | dps | taken/s | fight s |
+|---|---|---|---|---|
+| F0 | Press | 4.28 > 4.28 | 4.23 > 4.23 | 56.2 > 56.2 |
+| F0 | Mash | 4.13 > 4.13 | 7.72 > 7.72 | 31.1 > 31.1 |
+| F0 | CPU (KAI as the CPU) | 5.76 > 5.76 | 5.35 > 5.35 | 40.4 > 40.4 |
+| F0 | Charge (String, last press held to level 2) | 3.78 > 2.71 | 4.32 > 5.32 | 58.7 > 44.7 |
+| F0 | Pause (P, wait 30, K) | 2.39 > 2.40 | 3.18 > 3.10 | 80.0 > 84.6 |
+| F1 | Press | 3.30 > 3.30 | 3.57 > 3.57 | 140.4 > 140.4 |
+| F1 | Mash | 2.17 > 2.17 | 5.36 > 5.37 | 86.9 > 86.8 |
+| F1 | CPU (KAI as the CPU) | 3.70 > 3.70 | 4.66 > 4.66 | 101.8 > 101.7 |
+| F1 | Charge (String, last press held to level 2) | 2.87 > 2.30 | 4.04 > 4.58 | 113.5 > 96.1 |
+| F1 | Pause (P, wait 30, K) | 2.47 > 2.60 | 2.33 > 2.33 | 164.2 > 165.2 |
+| A3 | Press | 3.63 > 3.63 | 2.04 > 2.04 | 36.0 > 36.0 |
+| A3 | Mash | 1.25 > 1.25 | 1.69 > 1.69 | 65.4 > 65.4 |
+| A3 | CPU (KAI as the CPU) | 3.08 > 3.08 | 2.40 > 2.39 | 38.9 > 39.0 |
+
+**Table 3: the new moves in those fights** (candidate only; the first number of a pair is fighter 0 = the script or KAI, the second every foe; "released" counts the charges that reached level 1 and level 2, the rest were hit or let go early)
+
+| Fight | Script | set 0 / 1 | released L1 L2 (0) | released L1 L2 (foe) | delayed 0 / 1 | charged hits 0 / 1 | delayed hits 0 / 1 | cancels |
+|---|---|---|---|---|---|---|---|---|
+| F0 | Press | 0 / 0 | 0 0 | 0 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| F0 | Mash | 0 / 0 | 0 0 | 0 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| F0 | CPU (KAI as the CPU) | 0 / 0 | 0 0 | 0 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| F0 | Charge (String, last press held to level 2) | 945 / 0 | 0 73 | 0 0 | 0 / 0 | 25 / 0 | 0 / 0 | 0 / 0 |
+| F0 | Pause (P, wait 30, K) | 0 / 0 | 0 0 | 0 0 | 488 / 0 | 0 / 0 | 256 / 0 | 0 / 0 |
+| F1 | Press | 0 / 0 | 0 0 | 0 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| F1 | Mash | 0 / 0 | 0 0 | 0 0 | 0 / 1 | 0 / 0 | 0 / 0 | 0 / 0 |
+| F1 | CPU (KAI as the CPU) | 0 / 0 | 0 0 | 0 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| F1 | Charge (String, last press held to level 2) | 1464 / 0 | 2 246 | 0 0 | 0 / 0 | 126 / 0 | 0 / 0 | 0 / 0 |
+| F1 | Pause (P, wait 30, K) | 0 / 0 | 0 0 | 0 0 | 1798 / 0 | 0 / 0 | 926 / 0 | 0 / 0 |
+| A3 | Press | 0 / 0 | 0 0 | 0 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| A3 | Mash | 0 / 0 | 0 0 | 0 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| A3 | CPU (KAI as the CPU) | 0 / 0 | 0 0 | 0 0 | 1 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+
+**Table 4: the Mash script at every level** (win %, damage a second dealt and taken, fight length; today > candidate)
+
+| Fight | Level | win % | dps | taken/s | fight s |
+|---|---|---|---|---|---|
+| F0 | easy | 75 > 75 | 3.62 > 3.62 | 2.88 > 2.88 | 71.9 > 71.9 |
+| F0 | normal | 16 > 19 | 3.86 > 3.88 | 4.38 > 4.37 | 58.9 > 60.0 |
+| F0 | hard | 0 > 0 | 4.13 > 4.13 | 7.72 > 7.72 | 31.1 > 31.1 |
+| F1 | easy | 16 > 16 | 2.49 > 2.49 | 3.10 > 3.10 | 150.1 > 150.1 |
+| F1 | normal | 0 > 0 | 2.66 > 2.66 | 4.56 > 4.58 | 102.9 > 102.4 |
+| F1 | hard | 0 > 0 | 2.17 > 2.17 | 5.36 > 5.37 | 86.9 > 86.8 |
+| A3 | easy | 98 > 98 | 2.57 > 2.57 | 1.14 > 1.14 | 53.4 > 53.4 |
+| A3 | normal | 21 > 22 | 2.70 > 2.70 | 2.46 > 2.45 | 44.3 > 44.3 |
+| A3 | hard | 2 > 2 | 1.25 > 1.25 | 1.69 > 1.69 | 65.4 > 65.4 |

@@ -1,0 +1,16 @@
+zgrid sd0.5 100 seeds 5753 ms
+-- Health x0.5, decay scaled by full health
+{"roundsWithEffectPct":29.7,"roundsPerFight":2.46,"victimWinShareBaseSameSeeds":28.9,"winnerFlippedInOneSided":2,"victimWinShare":28.9,"oneSidedFights":45,"tag":"sd0.5","n":100,"fightsWithEffect":59,"headFights":34,"bodyFights":31,"legsFights":0,"effectsPerFight":0.79,"fightersHit":36.5,"seat0Win":42,"seat1Win":58,"meanSec":16.0
+zgrid sd1 100 seeds 9946 ms
+-- Health x1, decay scaled by full health
+{"roundsWithEffectPct":14.2,"roundsPerFight":2.47,"victimWinShareBaseSameSeeds":20.7,"winnerFlippedInOneSided":4,"victimWinShare":13.8,"oneSidedFights":29,"tag":"sd1","n":100,"fightsWithEffect":32,"headFights":15,"bodyFights":20,"legsFights":0,"effectsPerFight":0.37,"fightersHit":17.5,"seat0Win":42,"seat1Win":58,"meanSec":37.02,
+zgrid sd1.5 100 seeds 18190 ms
+zgrid hr1.5 100 seeds 16083 ms
+-- Health x1.5, decay scaled by full health
+{"roundsWithEffectPct":1.2,"roundsPerFight":2.58,"victimWinShareBaseSameSeeds":66.7,"winnerFlippedInOneSided":2,"victimWinShare":0,"oneSidedFights":3,"tag":"sd1.5","n":100,"fightsWithEffect":3,"headFights":1,"bodyFights":2,"legsFights":0,"effectsPerFight":0.03,"fightersHit":1.5,"seat0Win":49,"seat1Win":51,"meanSec":75.23,"medSec
+zgrid sd2 100 seeds 22521 ms
+-- Health x2, decay scaled by full health
+{"roundsWithEffectPct":0.8,"roundsPerFight":2.5,"victimWinShareBaseSameSeeds":0,"winnerFlippedInOneSided":0,"victimWinShare":0,"oneSidedFights":2,"tag":"sd2","n":100,"fightsWithEffect":2,"headFights":0,"bodyFights":2,"legsFights":0,"effectsPerFight":0.02,"fightersHit":1,"seat0Win":43,"seat1Win":57,"meanSec":108.67,"medSec":107,"
+-- Health x1.5, decided
+{"roundsWithEffectPct":0.8,"roundsPerFight":2.59,"victimWinShareBaseSameSeeds":100,"winnerFlippedInOneSided":2,"victimWinShare":0,"oneSidedFights":2,"tag":"hr1.5","n":100,"fightsWithEffect":2,"headFights":0,"bodyFights":2,"legsFights":0,"effectsPerFight":0.02,"fightersHit":1,"seat0Win":49,"seat1Win":51,"meanSec":75.25,"medSec":7
+HPDONE

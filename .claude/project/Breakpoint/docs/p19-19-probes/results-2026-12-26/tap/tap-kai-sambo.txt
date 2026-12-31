@@ -1,0 +1,40 @@
+MISMATCH sambo PPP hold 14 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8,a17:0:cross,s17:109.5600,h26:0:cross:7.6,a33:0:hook,s33:101.2800,h46:0:hook:13|120.00 
+  cand a1:0:jab,s1:116.5000,h7:0:jab:4.8,a17:0:cross,s17:109.5600,h26:0:cross:7.6,a33:0:hook,s33:101.2800,C46:PPP,h47:0:hook:13|120.00
+MISMATCH sambo PPP hold 14 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8,a17:0:cross,s17:109.5600,h26:0:cross:7.6,a33:0:hook,s33:101.2800,h46:0:hook:13|120.00 
+  cand a1:0:jab,s1:116.5000,h7:0:jab:4.8,a17:0:cross,s17:109.5600,h26:0:cross:7.6,a33:0:hook,s33:101.2800,C46:PPP,h47:0:hook:13|120.00
+MISMATCH sambo KPP hold 12 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a15:0:jab,s15:113.7000,h21:0:jab:4.8,a29:0:gut_punch,s29:99.3000,h40:0:gut_punch:8.8|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a15:0:jab,s15:113.7000,h21:0:jab:4.8,a29:0:gut_punch,s29:99.3000,C40:KPP,h41:0:gut_punch:8.8|120.00
+MISMATCH sambo KPP hold 12 foe 1 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a15:0:jab,s15:113.7000,h21:0:jab:4.8,a29:0:gut_punch,s29:99.3000,h40:0:gut_punch:8.8|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a15:0:jab,s15:113.7000,h21:0:jab:4.8,a29:0:gut_punch,s29:99.3000,C40:KPP,h41:0:gut_punch:8.8|120.00
+MISMATCH sambo KPP hold 13 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:jab,s16:113.7000,h22:0:jab:4.8,a31:0:gut_punch,s31:99.3000,h42:0:gut_punch:8.8|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:jab,s16:113.7000,h22:0:jab:4.8,a31:0:gut_punch,s31:99.3000,C42:KPP,h44:0:gut_punch:8.8|120.00
+MISMATCH sambo KPP hold 13 foe 1 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:jab,s16:113.7000,h22:0:jab:4.8,a31:0:gut_punch,s31:99.3000,h42:0:gut_punch:8.8|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:jab,s16:113.7000,h22:0:jab:4.8,a31:0:gut_punch,s31:99.3000,C42:KPP,h44:0:gut_punch:8.8|120.00
+MISMATCH sambo KPP hold 14 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:jab,s17:113.7000,h23:0:jab:4.8,a33:0:gut_punch,s33:99.3000,h44:0:gut_punch:8.8|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:jab,s17:113.7000,h23:0:jab:4.8,a33:0:gut_punch,s33:99.3000,C44:KPP,h47:0:gut_punch:8.8|120.00
+MISMATCH sambo KPP hold 14 foe 1 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:jab,s17:113.7000,h23:0:jab:4.8,a33:0:gut_punch,s33:99.3000,h44:0:gut_punch:8.8|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:jab,s17:113.7000,h23:0:jab:4.8,a33:0:gut_punch,s33:99.3000,C44:KPP,h47:0:gut_punch:8.8|120.00
+MISMATCH sambo KKP hold 14 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:foot_sweep,s17:111.7200,h25:0:foot_sweep:5.7,a33:0:hook,s33:101.2800,h46:0:hook:13|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:foot_sweep,s17:111.7200,h25:0:foot_sweep:5.7,a33:0:hook,s33:101.2800,C46:KKP,h47:0:hook:13|120.00
+MISMATCH sambo KKP hold 14 foe 1 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:foot_sweep,s17:111.7200,h25:0:foot_sweep:5.7,a33:0:hook,s33:101.2800,h46:0:hook:13|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:foot_sweep,s17:111.7200,h25:0:foot_sweep:5.7,a33:0:hook,s33:101.2800,C46:KKP,h47:0:hook:13|120.00
+MISMATCH sambo KKK hold 13 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:foot_sweep,s16:111.7200,h24:0:foot_sweep:5.7,a31:0:sweep,s31:99.3000,h43:0:sweep:9.7|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:foot_sweep,s16:111.7200,h24:0:foot_sweep:5.7,a31:0:sweep,s31:99.3000,C43:KKK,h44:0:sweep:9.7|120.00
+MISMATCH sambo KKK hold 13 foe 1 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:foot_sweep,s16:111.7200,h24:0:foot_sweep:5.7,a31:0:sweep,s31:99.3000,h43:0:sweep:9.7|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:foot_sweep,s16:111.7200,h24:0:foot_sweep:5.7,a31:0:sweep,s31:99.3000,C43:KKK,h44:0:sweep:9.7|120.00
+per hold (ticks): runs / differ from base / charged in cand / charged in base {"1":[36,0,0,0],"2":[36,0,0,0],"3":[36,0,0,0],"4":[36,0,0,0],"5":[36,0,0,0],"6":[36,0,0,0],"7":[36,0,0,0],"8":[36,0,0,0],"9":[36,0,0,0],"10":[36,0,0,0],"11":[36,0,0,0],"12":[36,2,2,0],"13":[36,6,6,0],"14":[36,12,12,0]}
+earliest hold that differs, by position: {"12":["sambo KPP"],"13":["sambo KKK","bjj KK"],"14":["sambo PPP","sambo KKP","bjj PP"]}
+tap check: 504 runs, mismatches 20 runs that charged 20
+runs where a step before the last press charged: 0 

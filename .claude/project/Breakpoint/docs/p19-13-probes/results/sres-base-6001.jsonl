@@ -1,0 +1,4 @@
+{"tag":"base-6001","a":"kai","b":"kai","diff":"hard","from":6001,"seeds":200,"seat0":87,"seat1":113,"draws":0,"meanSeconds":37.5}
+{"tag":"base-6001","a":"kai","b":"kai_sway","diff":"hard","from":6001,"seeds":200,"seat0":62,"seat1":138,"draws":0,"meanSeconds":31.8}
+{"tag":"base-6001","a":"kai_sway","b":"kai","diff":"hard","from":6001,"seeds":200,"seat0":142,"seat1":58,"draws":0,"meanSeconds":32.4}
+{"tag":"base-6001","a":"kai_sway","b":"kai_sway","diff":"hard","from":6001,"seeds":200,"seat0":78,"seat1":122,"draws":0,"meanSeconds":30}

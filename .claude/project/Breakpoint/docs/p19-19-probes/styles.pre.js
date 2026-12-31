@@ -1,0 +1,1 @@
+for (const s of MOVE_STYLE_IDS) ROSTER_BY_ID['st_' + s] = Object.assign({}, ROSTER_BY_ID.kai, { id: 'st_' + s, name: 'T', moveStyle: s, defense: undefined }); // KAI's body with each of the 16 styles and that style's own default defence

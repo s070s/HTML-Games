@@ -1,0 +1,670 @@
+{
+  "resume_task_id": "IH-P7-04",
+  "resume_label": "next task",
+  "tasks": [
+    {
+      "task_id": "IH-P0-01",
+      "execution_order": 10,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Record the baseline (commit, size, frame times)"
+    },
+    {
+      "task_id": "IH-P0-02",
+      "execution_order": 20,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Define the low-spec mobile test method"
+    },
+    {
+      "task_id": "IH-P1-01",
+      "execution_order": 30,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Spawn audit for every platform kind, map and context"
+    },
+    {
+      "task_id": "IH-P1-02",
+      "execution_order": 40,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Naval stuck audit (shallow water, banks)"
+    },
+    {
+      "task_id": "IH-P1-03",
+      "execution_order": 50,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "General audit of the areas the tasklist touches"
+    },
+    {
+      "task_id": "IH-P1-04",
+      "execution_order": 60,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Fauna not visible: find the cause"
+    },
+    {
+      "task_id": "IH-P1-05",
+      "execution_order": 70,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Check what a loadout changes on each model"
+    },
+    {
+      "task_id": "IH-P1-06",
+      "execution_order": 80,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Ground route audit (cut-off spawns, river banks)"
+    },
+    {
+      "task_id": "IH-P1-07",
+      "execution_order": 90,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Missile audit (hit rates, persistence)"
+    },
+    {
+      "task_id": "IH-P2-01",
+      "execution_order": 100,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Decide spawn rules per platform kind"
+    },
+    {
+      "task_id": "IH-P2-02",
+      "execution_order": 110,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement the spawn rules everywhere"
+    },
+    {
+      "task_id": "IH-P2-03",
+      "execution_order": 120,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Navigable water per draft and shallow-water behaviour"
+    },
+    {
+      "task_id": "IH-P2-04",
+      "execution_order": 130,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Recovery fallback: reposition action"
+    },
+    {
+      "task_id": "IH-P2-05",
+      "execution_order": 140,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Ground pathfinding around rivers and lakes"
+    },
+    {
+      "task_id": "IH-P2-06",
+      "execution_order": 150,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Land spawn connectivity"
+    },
+    {
+      "task_id": "IH-P2-07",
+      "execution_order": 160,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Change platform in a fight and between objectives"
+    },
+    {
+      "task_id": "IH-P3-01",
+      "execution_order": 170,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Make animals visible in normal play"
+    },
+    {
+      "task_id": "IH-P3-02",
+      "execution_order": 180,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Fauna placement and density against where the player plays"
+    },
+    {
+      "task_id": "IH-P3-03",
+      "execution_order": 190,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Radar contacts for fauna and civilians"
+    },
+    {
+      "task_id": "IH-P4-01",
+      "execution_order": 200,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Deformable terrain: feasibility and decision"
+    },
+    {
+      "task_id": "IH-P5-01",
+      "execution_order": 210,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Build the role matrix"
+    },
+    {
+      "task_id": "IH-P5-02",
+      "execution_order": 220,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Decide new weapons, utilities and items"
+    },
+    {
+      "task_id": "IH-P5-03",
+      "execution_order": 230,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement the new items"
+    },
+    {
+      "task_id": "IH-P5-04",
+      "execution_order": 240,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Lock-on to objective structures"
+    },
+    {
+      "task_id": "IH-P5-05",
+      "execution_order": 250,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Radar detection and detection module"
+    },
+    {
+      "task_id": "IH-P5-06",
+      "execution_order": 260,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Missile balance"
+    },
+    {
+      "task_id": "IH-P5-07",
+      "execution_order": 270,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Shoot down missiles and rockets in flight"
+    },
+    {
+      "task_id": "IH-P5-08",
+      "execution_order": 280,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Decide base defences"
+    },
+    {
+      "task_id": "IH-P5-09",
+      "execution_order": 290,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement base defences"
+    },
+    {
+      "task_id": "IH-P6-01",
+      "execution_order": 300,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Decide the loadout visual rules"
+    },
+    {
+      "task_id": "IH-P7-01",
+      "execution_order": 310,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Up to four teams with an alliance table"
+    },
+    {
+      "task_id": "IH-P7-02",
+      "execution_order": 320,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Bases and starts for 2 to 4 teams"
+    },
+    {
+      "task_id": "IH-P7-03",
+      "execution_order": 330,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Team colour selection"
+    },
+    {
+      "task_id": "IH-P7-04",
+      "execution_order": 340,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Skirmish setup for 2 to 4 teams: re-measure the 4-team seat bias and tick"
+    },
+    {
+      "task_id": "IH-P7-05",
+      "execution_order": 350,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P7-04"
+      ],
+      "title": "Online co-op: players join any team"
+    },
+    {
+      "task_id": "IH-P7-06",
+      "execution_order": 360,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P7-04"
+      ],
+      "title": "Save migration for team data in skirmish records and settings"
+    },
+    {
+      "task_id": "IH-P7-07",
+      "execution_order": 370,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P7-04"
+      ],
+      "title": "Allied AI offence when the headquarters is secure"
+    },
+    {
+      "task_id": "IH-P7-08",
+      "execution_order": 380,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Police respond to harm done to civilians"
+    },
+    {
+      "task_id": "IH-P8-01",
+      "execution_order": 390,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Decide the super hero platform design"
+    },
+    {
+      "task_id": "IH-P8-02",
+      "execution_order": 400,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P8-01"
+      ],
+      "title": "Unlock the super hero platform through a setting"
+    },
+    {
+      "task_id": "IH-P8-03",
+      "execution_order": 410,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P8-01",
+        "IH-P8-02"
+      ],
+      "title": "Implement the super hero platform"
+    },
+    {
+      "task_id": "IH-P8-04",
+      "execution_order": 420,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P8-03"
+      ],
+      "title": "Super hero co-op rules"
+    },
+    {
+      "task_id": "IH-P9-01",
+      "execution_order": 430,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Review the 18 missions"
+    },
+    {
+      "task_id": "IH-P9-02",
+      "execution_order": 440,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P9-01"
+      ],
+      "title": "Decide the campaign story"
+    },
+    {
+      "task_id": "IH-P9-03",
+      "execution_order": 450,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P9-02"
+      ],
+      "title": "Decide the campaign structure"
+    },
+    {
+      "task_id": "IH-P9-04",
+      "execution_order": 460,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P9-03"
+      ],
+      "title": "Implement the campaign"
+    },
+    {
+      "task_id": "IH-P9-05",
+      "execution_order": 470,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P9-04"
+      ],
+      "title": "Migrate mission progress and unlocks to the campaign"
+    },
+    {
+      "task_id": "IH-P9-06",
+      "execution_order": 480,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P9-04",
+        "IH-P7-05"
+      ],
+      "title": "Co-op campaign"
+    },
+    {
+      "task_id": "IH-P11-01",
+      "execution_order": 490,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P9-06"
+      ],
+      "title": "Audit the whole game for the owner's playtest issues"
+    },
+    {
+      "task_id": "IH-P11-02",
+      "execution_order": 500,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Skirmish: Forces control for our team, drop Friendly Support"
+    },
+    {
+      "task_id": "IH-P11-03",
+      "execution_order": 510,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Destroyed civilian vehicles make a visual-only explosion"
+    },
+    {
+      "task_id": "IH-P11-04",
+      "execution_order": 520,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Skirmish base defences: one dropdown of configurations"
+    },
+    {
+      "task_id": "IH-P11-05",
+      "execution_order": 530,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P7-05"
+      ],
+      "title": "Skirmish objective / mission types"
+    },
+    {
+      "task_id": "IH-P11-06",
+      "execution_order": 540,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Decide 50 new skirmish modifiers"
+    },
+    {
+      "task_id": "IH-P11-07",
+      "execution_order": 550,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P11-06",
+        "IH-P7-05"
+      ],
+      "title": "Implement the modifiers and a battle seed field"
+    },
+    {
+      "task_id": "IH-P11-08",
+      "execution_order": 560,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P11-02",
+        "IH-P11-04",
+        "IH-P11-05",
+        "IH-P11-07"
+      ],
+      "title": "Remove design and developer notes from player-facing text"
+    },
+    {
+      "task_id": "IH-P11-09",
+      "execution_order": 570,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Tree hit volumes match trunk and crown"
+    },
+    {
+      "task_id": "IH-P11-10",
+      "execution_order": 580,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Lower building durability; medium mechs smash pieces"
+    },
+    {
+      "task_id": "IH-P11-11",
+      "execution_order": 590,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Keep the platform choice after death; change while waiting to respawn"
+    },
+    {
+      "task_id": "IH-P11-12",
+      "execution_order": 600,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Research and decide view culling (frustum / occlusion)"
+    },
+    {
+      "task_id": "IH-P11-13",
+      "execution_order": 610,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Specter HV-1 can fly with its jet"
+    },
+    {
+      "task_id": "IH-P11-14",
+      "execution_order": 620,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Items for climbing and descending very steep slopes"
+    },
+    {
+      "task_id": "IH-P11-15",
+      "execution_order": 630,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Decide three new factions"
+    },
+    {
+      "task_id": "IH-P11-16",
+      "execution_order": 640,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P11-15"
+      ],
+      "title": "Implement faction 1: machines"
+    },
+    {
+      "task_id": "IH-P11-17",
+      "execution_order": 650,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P11-15",
+        "IH-P11-16"
+      ],
+      "title": "Implement faction 2: sentient aliens"
+    },
+    {
+      "task_id": "IH-P11-18",
+      "execution_order": 660,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P11-15",
+        "IH-P11-17"
+      ],
+      "title": "Implement faction 3: hive-mind aliens"
+    },
+    {
+      "task_id": "IH-P11-19",
+      "execution_order": 670,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P11-16",
+        "IH-P11-17",
+        "IH-P11-18",
+        "IH-P9-03"
+      ],
+      "title": "Faction choice per team; faction data in saves"
+    },
+    {
+      "task_id": "IH-P11-20",
+      "execution_order": 680,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P11-19"
+      ],
+      "title": "Audit and add immersion and emergence"
+    },
+    {
+      "task_id": "IH-P10-01",
+      "execution_order": 690,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P11-20",
+        "IH-P9-06",
+        "IH-P8-04"
+      ],
+      "title": "Final general audit on the final build"
+    },
+    {
+      "task_id": "IH-P10-02",
+      "execution_order": 700,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P10-01"
+      ],
+      "title": "Re-run the spawn and naval audits"
+    },
+    {
+      "task_id": "IH-P10-04",
+      "execution_order": 710,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "IH-P10-02"
+      ],
+      "title": "Update in-game help and texts; bump the save version where needed"
+    },
+    {
+      "task_id": "IH-P6-02",
+      "execution_order": 720,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Loadout visuals on models: quiet-PC speed check and tick"
+    },
+    {
+      "task_id": "IH-P4-02",
+      "execution_order": 730,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement craters: quiet-PC speed check and tick"
+    },
+    {
+      "task_id": "IH-P10-03",
+      "execution_order": 740,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "IH-P10-04",
+        "IH-P6-02",
+        "IH-P4-02",
+        "IH-P7-05"
+      ],
+      "title": "Owner device test (Android, iPhone, keyboard / mouse, gamepad, co-op)"
+    },
+    {
+      "task_id": "IH-ITCH-01",
+      "execution_order": 750,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Upload IRON HORIZON to itch.io with butler"
+    }
+  ]
+}

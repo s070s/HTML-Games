@@ -1,0 +1,313 @@
+{
+  "schema_version": "2.0",
+  "task_id": "BP-P12-08",
+  "tracking": {
+    "project_id": "Breakpoint",
+    "execution_order": 5040,
+    "status": "done",
+    "owner_required": false,
+    "depends_on": [
+      "BP-P12-03",
+      "BP-P17-10"
+    ],
+    "blocked_by": [],
+    "human_intervention": {
+      "required": false,
+      "reason": null,
+      "action_required": null,
+      "resume_condition": null
+    },
+    "execution_history": {
+      "attempt_count": 1,
+      "max_attempts": 3,
+      "last_attempt_at": "2026-11-10T18:32:28Z",
+      "last_error": null,
+      "resume_note": "Merged 346a8a6: DMath (hypot, sin, cos, atan2, exp from exact operations) in 123 sim call sites; checksums equal in Chromium 156, Firefox 157 and WebKit 27.2; 12 marked sim sections scanned for transcendental Math and **; online protocol 4 allows mixed browsers; Chrome 790/790; Opus review PASS. Phone vs PC check added to BP-P16-03."
+    },
+    "git": {
+      "base_commit": "9d73ccb",
+      "completion_commit": "346a8a6",
+      "branch": "bp-p12-08-math"
+    },
+    "timestamps": {
+      "created_at": "2026-11-10T00:14:31Z",
+      "updated_at": "2026-11-10T20:09:25Z",
+      "completed_at": "2026-11-10T20:09:25Z"
+    },
+    "done_date": "2026-11-10",
+    "done_commit": "346a8a6"
+  },
+  "task": {
+    "title": "Deterministic sim math in every browser engine (Appendix D J01): a phone and a PC can play online together",
+    "objective": "Make the simulation give bit-identical results in every browser engine (Chromium, Firefox, WebKit), so online play works between a phone and a PC (Appendix D J01). Measured in P12-03 (2026-11-10): a brawl with waves differs on the first tick between Chromium 156 and Firefox 157 / WebKit 27.2 by one last bit (a wave enemy's z, a yaw), and a mixed match stops with \"Out of sync\" within a second; today the Online screens ask for the same kind of browser as a stopgap.",
+    "source": {
+      "type": "repository_issue",
+      "reference": "Appendix D J01 (P12-05 audit), measured in P12-03 on 2026-11-10"
+    }
+  },
+  "context": {
+    "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games",
+    "target_projects": [
+      "Beat Em Up/breakpoint.html",
+      "Beat Em Up/breakpoint-tests.js"
+    ],
+    "target_frameworks": [
+      "Single-file HTML5 game: vanilla JavaScript, WebGL (instanced meshes), Web Audio, no libraries, no build step"
+    ],
+    "sdk_version": null,
+    "background": "Breakpoint is a Modern Urban 3D fighting and brawler game in one HTML file (Beat Em Up/breakpoint.html, about 1.17 MB), played on touch, gamepad and keyboard. It has Arcade story, Survival, Training, Free Fight, Versus, Tournament and (planned) online modes, 32 preset fighters with distinct martial arts styles, a character creator and 8 levels. The simulation is a fixed 60 Hz tick with a seeded RNG so fights are replayable and, later, online-deterministic. 110 of 172 tasks are done; the open tasks follow the old tasklist's Path of 19 stages. The repo is the shared HTML Games repo (other games live in sibling folders and are not part of this project).",
+    "relevant_files": [],
+    "existing_components": []
+  },
+  "requirements": {
+    "functional": [
+      {
+        "id": "FR-001",
+        "description": "A sim-math module used only by simulation code: `simHypot(x, z) = Math.sqrt(x * x + z * z)` and deterministic `simSin`, `simCos`, `simAtan2`, `simExp` (and any other transcendental the sim reads) built from + - * / and sqrt only (IEEE-exact in every engine), or a unit facing vector kept on the fighter instead of sin and cos of the yaw each tick; replace every sim call site (the J01 row lists about 85 hypot, 44 sin, 24 cos, 7 atan2, 2 exp, plus load-time constants such as the cone cosines and Math.exp(-k * DT)); pose and drawing keep Math.*."
+      },
+      {
+        "id": "FR-002",
+        "description": "A check that no sim code calls Math.sin, cos, tan, atan2, exp, pow, hypot, log or similar any more (a self-test or a source scan), so the rule holds for later code."
+      },
+      {
+        "id": "FR-003",
+        "description": "Cross-engine proof: the same seeded matches (1v1, Free Fight with ring-out and hazards, Brawl with waves, a lineup, a thrown-body case, a tournament fight) give equal per-60-tick checksums in Chromium, Firefox and WebKit (Node Playwright), and a mixed Chromium/Firefox online brawl over real links stays in step; then the same-browser stopgap text and the host's mix warning are removed."
+      },
+      {
+        "id": "FR-004",
+        "description": "Every recorded fingerprint that moves is re-recorded once from Chrome; balance stays within noise (seat balance and style pair time to KO measured before and after, numbers in Appendix C)."
+      }
+    ],
+    "non_functional": [],
+    "business_rules": []
+  },
+  "constraints": {
+    "scope": {
+      "in_scope": [
+        "Make the simulation give bit-identical results in every browser engine (Chromium, Firefox, WebKit), so online play works between a phone and a PC (Appendix D J01). Measured in P12-03 (2026-11-10): a brawl with waves differs on the first tick between Chromium 156 and Firefox 157 / WebKit 27.2 by one last bit (a wave enemy's z, a yaw), and a mixed match stops with \"Out of sync\" within a second; today the Online screens ask for the same kind of browser as a stopgap.",
+        "A sim-math module used only by simulation code: `simHypot(x, z) = Math.sqrt(x * x + z * z)` and deterministic `simSin`, `simCos`, `simAtan2`, `simExp` (and any other transcendental the sim reads) built from + - * / and sqrt only (IEEE-exact in every engine), or a unit facing vector kept on the fighter instead of sin and cos of the yaw each tick; replace every sim call site (the J01 row lists about 85 hypot, 44 sin, 24 cos, 7 atan2, 2 exp, plus load-time constants such as the cone cosines and Math.exp(-k * DT)); pose and drawing keep Math.*.",
+        "A check that no sim code calls Math.sin, cos, tan, atan2, exp, pow, hypot, log or similar any more (a self-test or a source scan), so the rule holds for later code.",
+        "Cross-engine proof: the same seeded matches (1v1, Free Fight with ring-out and hazards, Brawl with waves, a lineup, a thrown-body case, a tournament fight) give equal per-60-tick checksums in Chromium, Firefox and WebKit (Node Playwright), and a mixed Chromium/Firefox online brawl over real links stays in step; then the same-browser stopgap text and the host's mix warning are removed.",
+        "Every recorded fingerprint that moves is re-recorded once from Chrome; balance stays within noise (seat balance and style pair time to KO measured before and after, numbers in Appendix C)."
+      ],
+      "out_of_scope": [
+        "Changing moves, damage, timings or AI on purpose: only the arithmetic changes, and balance must stay within noise.",
+        "Pose and drawing math: it stays on Math.* (it never feeds the sim)."
+      ]
+    },
+    "technical": [
+      "Keep the game one single HTML file, as small as possible. Size budget 4,000,000 bytes (owner 2026-11-07; was 1,200,000) counted with LF line endings and the BOM; the file was 1,169,704 on 2026-11-05. Only when optimizing hits a wall may it split into several files under an itch.io zip (owner rule 2026-11-02).",
+      "Edit Beat Em Up/breakpoint.html (CRLF + BOM) and Beat Em Up/breakpoint-tests.js (CRLF, no BOM) only with the Edit tool or node scripts that keep \\r\\n with an exact-count replace. Never run sed -i on them.",
+      "No external dependencies, no build step. Plain ASCII in code, data and text where possible.",
+      "Fixed 60 Hz simulation (FIXED_DT = 1/60), seeded RNG (makeRng); no Math.random and no viewer setting inside the simulation (online determinism).",
+      "Theme: Modern Urban; no sci-fi, fantasy, magic or supernatural content.",
+      "Mobile first: every feature must work on touch, gamepad and keyboard, with no new on-screen buttons unless a DECIDE approves them. Phone width checks at 390x844 and 844x390.",
+      "Tips and tutorials show once only and are saved in Progress.",
+      "Self-tests live in breakpoint-tests.js; the game hands them internals through testApi(). A changed behaviour needs its self-test. Never skip, weaken or delete a test to pass.",
+      "Measure balance with BREAKPOINT.simulate (P0-06 runner) against the P14-01 targets; performance with BREAKPOINT.benchmark (P0-04 method: viewport 640x360, CPU throttle 4, quality low).",
+      "Never kill processes by image name (taskkill /IM, pkill node); stop only PIDs this session started. Do not write wait loops that poll tasklist for node."
+    ],
+    "dependencies": {
+      "allow_new_dependencies": false,
+      "allowed_packages": [],
+      "forbidden_packages": [
+        "any npm, CDN or external script or library in the game file"
+      ]
+    },
+    "file_operations": {
+      "allow_creation": true,
+      "allow_modification": true,
+      "allow_deletion": false,
+      "restricted_paths": [
+        "Handoff.txt (repo root, owner's own, untracked: never commit or touch)",
+        ".env*",
+        "ClassTimeKiller/",
+        "Mech Flight Sim/",
+        "Finger Lickin Music/"
+      ]
+    },
+    "repository_rules": [
+      "Preserve existing functionality and public contracts unless explicitly instructed otherwise.",
+      "Preserve all pre-existing uncommitted changes.",
+      "Do not overwrite unrelated user changes.",
+      "Follow existing architecture and coding conventions.",
+      "Avoid unrelated refactoring and modifications.",
+      "Do not weaken, remove, or modify tests merely to make validation pass."
+    ],
+    "additional": [
+      "Per batch: a Sonnet implementer agent (effort high), then an Opus reviewer (effort high); findings go back to the implementer; re-review until PASS; then a browser self-test (Chrome, Playwright), then tick, commit by path, push.",
+      "Owner rule: keep things balanced. Test browsers stay unmuted and are closed right after the check.",
+      "Owner device checks come last: a task finished in code with its self-tests is ticked, and what the owner must try on a phone, gamepad or browser is added to the P16-03 list (BP-P16-03), never left as a reason to keep a task open.",
+      "Usage stop (owner, 2026-11-04 16:18): stop cleanly before 75% of weekly usage (all models); it read 53% then and resets 2026-11-07 12:00 local. Check get_usage between batches.",
+      "Commits: no AI attribution; grep added lines for code hidden after // ; push with git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -q origin main only after the owner's go for the job (standing go after each checked batch was given by the owner on this program).",
+      "Never commit the owner's untracked Handoff.txt at the repo root."
+    ]
+  },
+  "implementation": {
+    "guidance": [
+      "Do it after P17-10 lands (both change the simulation and its fingerprints): one re-record of the fingerprints, from Chrome.",
+      "Mechanical replacement with ast-grep over the sim ranges; prove each replacement function against Math.* over a dense sample (max error stated) and test that each gives the same bits in all three engines."
+    ],
+    "rules": [
+      "Inspect the existing implementation before modifying files.",
+      "Prefer existing abstractions, components, and dependencies.",
+      "Implement the smallest complete change satisfying all requirements.",
+      "Follow existing error-handling, asynchronous programming, and dependency-injection conventions where applicable.",
+      "Avoid speculative functionality and unsupported assumptions.",
+      "Avoid unnecessary abstractions and complexity.",
+      "Keep changes directly related to the task objective."
+    ]
+  },
+  "acceptance_criteria": [
+    {
+      "id": "AC-001",
+      "requirement_ids": [
+        "FR-001",
+        "FR-002",
+        "FR-003",
+        "FR-004"
+      ],
+      "description": "The six seeded matches give equal checksums in Chromium, Firefox and WebKit; a mixed Chromium/Firefox 4-seat online brawl runs 5 minutes without Out of sync; the source check finds no transcendental Math call in sim code; the fingerprints are re-recorded from Chrome and the full Chrome self-test passes; balance numbers within noise are in Appendix C; the owner plays a phone against a PC (P16-03).",
+      "verification_method": "unit_test"
+    }
+  ],
+  "validation": {
+    "commands": [
+      {
+        "command": "cd \"C:/Users/GS/Desktop/Dev/HTML Games/Beat Em Up\" && node tools/run-tests.js --affected",
+        "purpose": "the tests the change touches, headless (17 known headless limits are counted apart)",
+        "required": true
+      },
+      {
+        "command": "BREAKPOINT.selfTest() in Chrome on the games preview server",
+        "purpose": "the full gate before the merge",
+        "required": true
+      }
+    ],
+    "checks": [
+      "Verify every functional requirement.",
+      "Verify every applicable non-functional requirement.",
+      "Verify all applicable business rules.",
+      "Verify every acceptance criterion.",
+      "Run relevant existing and newly added tests.",
+      "Verify that existing behavior has not regressed.",
+      "Inspect the final Git diff for unrelated modifications."
+    ],
+    "existing_test_failures": "Identify pre-existing failures separately from failures introduced by the implementation. Never conceal, ignore, or weaken failing tests.",
+    "unavailable_checks": "Report every required check that cannot be executed and explain why.",
+    "expected_result": "all_required_checks_pass"
+  },
+  "execution": {
+    "workflow": [
+      {
+        "step": "inspect",
+        "action": "Inspect repository structure, Git status, relevant files, project configuration, existing implementation, and tests."
+      },
+      {
+        "step": "analyze",
+        "action": "Identify requirements, business rules, dependencies, constraints, and potential edge cases."
+      },
+      {
+        "step": "plan",
+        "action": "Determine the smallest implementation satisfying the objective and acceptance criteria."
+      },
+      {
+        "step": "implement",
+        "action": "Implement the required changes while respecting repository conventions and scope boundaries."
+      },
+      {
+        "step": "test",
+        "action": "Add or update relevant tests and execute required validation commands."
+      },
+      {
+        "step": "verify",
+        "action": "Verify acceptance criteria, inspect the final diff, and distinguish new failures from pre-existing failures."
+      },
+      {
+        "step": "report",
+        "action": "Produce the required structured execution report with verification evidence."
+      }
+    ],
+    "failure_handling": {
+      "ambiguity_policy": "Use explicit requirements and repository evidence. Do not invent requirements. Report unresolved material ambiguities that prevent correct implementation.",
+      "preserve_existing_changes": true,
+      "inspect_errors_before_retrying": true,
+      "do_not_silently_skip_failed_checks": true,
+      "stop_on_unrecoverable_errors": true,
+      "stop_on_unavoidable_scope_violations": true,
+      "report_blockers": true,
+      "retry_policy": {
+        "max_attempts": 3,
+        "require_error_analysis_before_retry": true,
+        "prevent_identical_retries": true,
+        "preserve_attempt_history": true
+      }
+    }
+  },
+  "output": {
+    "format": "json",
+    "required_fields": {
+      "status": "completed",
+      "summary": "{{implementation_summary}}",
+      "modified_files": [
+        {
+          "path": "{{modified_file_path}}",
+          "change": "{{file_change_description}}"
+        }
+      ],
+      "acceptance_criteria_results": [
+        {
+          "criterion_id": "AC-001",
+          "status": "not_verified",
+          "evidence": "{{verification_evidence}}"
+        }
+      ],
+      "validation_results": [
+        {
+          "command": "{{executed_command}}",
+          "status": "not_executed",
+          "exit_code": null,
+          "details": "{{execution_details}}"
+        }
+      ],
+      "unresolved_issues": [
+        "{{unresolved_issue}}"
+      ],
+      "human_intervention": {
+        "required": false,
+        "reason": null,
+        "action_required": null,
+        "resume_condition": null
+      },
+      "execution_metadata": {
+        "attempt_count": 0,
+        "started_at": null,
+        "completed_at": null,
+        "base_commit": null,
+        "completion_commit": null,
+        "branch": null
+      }
+    },
+    "reporting_rules": [
+      "Return valid JSON without additional Markdown formatting.",
+      "Report only changes and results supported by actual execution evidence.",
+      "Never claim that a command, build, or test succeeded unless it was executed successfully.",
+      "Distinguish completed, blocked, and failed execution.",
+      "Report every failed or unexecuted required validation.",
+      "Identify pre-existing failures separately from implementation failures.",
+      "Include evidence for every acceptance criterion.",
+      "Do not omit unresolved issues.",
+      "Do not claim completion when mandatory acceptance criteria remain unsatisfied.",
+      "Update execution tracking using actual execution events.",
+      "Preserve execution evidence across retries and resumptions.",
+      "Never fabricate Git commits, timestamps, test results, or modified files.",
+      "Identify human intervention requirements explicitly.",
+      "Return null for unavailable metadata rather than inventing values."
+    ],
+    "status_definitions": {
+      "completed": "All mandatory requirements and acceptance criteria are satisfied, and all required validation checks pass.",
+      "blocked": "Execution cannot be completed because of an unresolved essential ambiguity, unavailable dependency, external blocker, or required human intervention.",
+      "failed": "Implementation or required validation failed and the task cannot be considered complete."
+    }
+  }
+}

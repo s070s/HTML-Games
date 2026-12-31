@@ -1,0 +1,40 @@
+MISMATCH capoeira PK hold 13 foe 1.3 
+  base a1:0:jab,s1:116.5000,h6:0:jab:4.8,a16:0:armada,s16:105.6000,h28:0:armada:11.9|120.00 
+  cand a1:0:jab,s1:116.5000,h6:0:jab:4.8,a16:0:armada,s16:105.6000,C28:PK,h29:0:armada:11.9|120.00
+MISMATCH capoeira PK hold 13 foe 1 
+  base a1:0:jab,s1:116.5000,h6:0:jab:4.8,a16:0:armada,s16:105.6000,h28:0:armada:11.9|120.00 
+  cand a1:0:jab,s1:116.5000,h6:0:jab:4.8,a16:0:armada,s16:105.6000,C28:PK,h29:0:armada:11.9|120.00
+MISMATCH capoeira KK hold 12 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a15:0:roundhouse,s15:105.6000,h26:0:roundhouse:11.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a15:0:roundhouse,s15:105.6000,C26:KK,h27:0:roundhouse:11.9|120.00
+MISMATCH capoeira KK hold 12 foe 1 
+  base a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a15:0:roundhouse,s15:105.6000,h26:0:roundhouse:11.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a15:0:roundhouse,s15:105.6000,C26:KK,h27:0:roundhouse:11.9|120.00
+MISMATCH capoeira KK hold 13 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,h27:0:roundhouse:11.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,C27:KK,h29:0:roundhouse:11.9|120.00
+MISMATCH capoeira KK hold 13 foe 1 
+  base a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,h27:0:roundhouse:11.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,C27:KK,h29:0:roundhouse:11.9|120.00
+MISMATCH capoeira KK hold 14 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,h28:0:roundhouse:11.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,C28:KK,h31:0:roundhouse:11.9|120.00
+MISMATCH capoeira KK hold 14 foe 1 
+  base a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,h28:0:roundhouse:11.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,C28:KK,h31:0:roundhouse:11.9|120.00
+MISMATCH capoeira PKP hold 13 foe 1.3 
+  base a1:0:jab,s1:116.5000,h6:0:jab:4.8,a16:0:armada,s16:105.6000,h28:0:armada:11.9,a35:0:jab,s35:113.7000,h40:0:jab:4.3|120.00 
+  cand a1:0:jab,s1:116.5000,h6:0:jab:4.8,a16:0:armada,s16:105.6000,C28:PK,h29:0:armada:11.9,a36:0:jab,s36:113.7000,h41:0:jab:4.3|120.00
+MISMATCH capoeira PKP hold 13 foe 1 
+  base a1:0:jab,s1:116.5000,h6:0:jab:4.8,a16:0:armada,s16:105.6000,h28:0:armada:11.9,a35:0:jab,s35:113.7000,h40:0:jab:4.3|120.00 
+  cand a1:0:jab,s1:116.5000,h6:0:jab:4.8,a16:0:armada,s16:105.6000,C28:PK,h29:0:armada:11.9,a36:0:jab,s36:113.7000,h41:0:jab:4.3|120.00
+MISMATCH capoeira KKP hold 12 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a15:0:roundhouse,s15:105.6000,h26:0:roundhouse:11.9,a33:0:heavy_front,s33:97.3200,h46:0:heavy_front:10.6|120.00 
+  cand a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a15:0:roundhouse,s15:105.6000,C26:KK,h27:0:roundhouse:11.9,a34:0:heavy_front,s34:97.3200,h47:0:heavy_front:10.6|
+MISMATCH capoeira KKP hold 12 foe 1 
+  base a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a15:0:roundhouse,s15:105.6000,h26:0:roundhouse:11.9,a33:0:heavy_front,s33:97.3200,h46:0:heavy_front:10.6|120.00 
+  cand a1:0:front_kick,s1:114.2000,h9:0:front_kick:5.7,a15:0:roundhouse,s15:105.6000,C26:KK,h27:0:roundhouse:11.9,a34:0:heavy_front,s34:97.3200,h47:0:heavy_front:10.6|
+per hold (ticks): runs / differ from base / charged in cand / charged in base {"1":[48,0,0,0],"2":[48,0,0,0],"3":[48,0,0,0],"4":[48,0,0,0],"5":[48,0,0,0],"6":[48,0,0,0],"7":[48,0,0,0],"8":[48,0,0,0],"9":[48,0,0,0],"10":[48,0,0,0],"11":[48,2,2,0],"12":[48,8,8,0],"13":[48,10,10,0],"14":[48,10,12,2]}
+earliest hold that differs, by position: {"11":["wingchun KPP"],"12":["capoeira KK","capoeira KKP","capoeira KKK"],"13":["capoeira PK","capoeira PKP"],"14":["wingchun KKK"]}
+tap check: 672 runs, mismatches 30 runs that charged 32
+runs where a step before the last press charged: 14 capoeira PKP, capoeira KKP, capoeira KKK

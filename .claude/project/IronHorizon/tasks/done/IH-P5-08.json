@@ -1,0 +1,285 @@
+{
+  "schema_version": "2.0",
+  "task_id": "IH-P5-08",
+  "tracking": {
+    "project_id": "IronHorizon",
+    "execution_order": 280,
+    "status": "done",
+    "owner_required": false,
+    "depends_on": [],
+    "blocked_by": [],
+    "human_intervention": {
+      "required": false,
+      "reason": null,
+      "action_required": null,
+      "resume_condition": null
+    },
+    "execution_history": {
+      "attempt_count": 0,
+      "max_attempts": 3,
+      "last_attempt_at": null,
+      "last_error": null,
+      "resume_note": null
+    },
+    "git": {
+      "base_commit": null,
+      "completion_commit": "010462cdfb06ab83d27a649b22c53c2a92731626",
+      "branch": null
+    },
+    "timestamps": {
+      "created_at": "2026-11-05T18:04:28Z",
+      "updated_at": "2026-11-05T18:04:28Z",
+      "completed_at": "2026-10-30"
+    },
+    "done_date": "2026-10-30",
+    "done_commit": "010462cdfb06ab83d27a649b22c53c2a92731626"
+  },
+  "task": {
+    "title": "Decide base defences",
+    "objective": "DECIDE base defences (owner, 2026-10-29): a wider set of base defences: land and naval mines, more turret kinds, a missile silo that prepares for a long time with a clear warning and then strikes an enemy base (it can be found and destroyed during the preparation), and other special base weapons. Each with role, cost, counters and fair limits for 2-4 teams. Result recorded in the old list: decided by the coordinator, Appendix C \"P5-08 base defences\"; the owner can change any row.",
+    "source": {
+      "type": "specification",
+      "reference": "archive/TASKLIST-iron horizon.md line 153 (Phase 5 - Arsenal: role gap analysis and missing items); full result in Mech Flight Sim/REFERENCE-iron horizon.md (Appendix C / D)"
+    }
+  },
+  "context": {
+    "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games",
+    "target_projects": [
+      "Mech Flight Sim"
+    ],
+    "target_frameworks": [
+      "Browser game: one self-contained HTML file with an inline JavaScript script, WebGL rendering, WebRTC co-op; no framework, no build step"
+    ],
+    "sdk_version": null,
+    "background": "IRON HORIZON is a single-file WebGL combat game (Mech Flight Sim/IronHorizon.html, about 43,800 lines) with procedural models, 13 maps, 18 missions, skirmish, training and WebRTC co-op. The Living World program (18 features) and phases 0 to 7 of the Iron Horizon tasklist are done: spawns, pathfinding, fauna, radar detection, base defences, loadout visuals, craters, and up to four teams with alliances, colours and a skirmish setup. The remaining work is P7-04 to P7-08, the super hero platform, a single campaign, the owner's playtest feedback (Phase 11, including three new factions) and the final audit. The game has its own self-test (__IH.selfTest(), about 3665 checks) and every phase must keep it green and keep the low-spec speed targets. Decisions and measurements are kept in Appendix C of Mech Flight Sim/REFERENCE-iron horizon.md and findings in its Appendix D.",
+    "relevant_files": [],
+    "existing_components": []
+  },
+  "requirements": {
+    "functional": [
+      {
+        "id": "FR-001",
+        "description": "DECIDE base defences (owner, 2026-10-29): a wider set of base defences: land and naval mines, more turret kinds, a missile silo that prepares for a long time with a clear warning and then strikes an enemy base (it can be found and destroyed during the preparation), and other special base weapons. Each with role, cost, counters and fair limits for 2-4 teams. Result recorded in the old list: decided by the coordinator, Appendix C \"P5-08 base defences\"; the owner can change any row."
+      }
+    ],
+    "non_functional": [],
+    "business_rules": []
+  },
+  "constraints": {
+    "scope": {
+      "in_scope": [
+        "DECIDE base defences (owner, 2026-10-29): a wider set of base defences: land and naval mines, more turret kinds, a missile silo that prepares for a long time with a clear warning and then strikes an enemy base (it can be found and destroyed during the preparation), and other special base weapons. Each with role, cost, counters and fair limits for 2-4 teams. Result recorded in the old list: decided by the coordinator, Appendix C \"P5-08 base defences\"; the owner can change any row."
+      ],
+      "out_of_scope": []
+    },
+    "technical": [
+      "Output stays ONE HTML file, Mech Flight Sim/IronHorizon.html, with no external dependencies, assets or new files in the shipped game (owner size rule 2026-11-02: as small as possible; split into an itch.io zip only when optimizing is exhausted). Measure the size cost before adding anything big.",
+      "The working copy of IronHorizon.html is UTF-8 with BOM and CRLF (git stores LF through .gitattributes text=auto). Edit it with the Edit tool or node scripts that keep the line endings; never sed -i on it. Search it by name (rg), not by line number: it has about 43,800 lines.",
+      "Every feature must work on touch, gamepad and keyboard / mouse, and in online co-op.",
+      "Bump SAVE_VERSION (now 1) and migrate saves whenever saved data changes shape; additive keys read with defaults keep it at 1. Bump NET_VERSION (now 22) and add a line to its version comment whenever the wire format changes.",
+      "D6: traffic, flights, ships, society and fauna are local scenery; nothing local may change host-authoritative state in co-op (police, P7-08, are the one decided exception). D45: objectives fall only to weapons. D58: first spawns of m1 to m8 are not changed and every respawn steps out of hostile sight. D63: m12's pond is a known exception.",
+      "Keep things balanced (owner): every new weapon, defence, unit or rule is measured against the existing ones (hit rates, time to kill, cost) before its task is ticked, and the numbers go into Appendix C.",
+      "Gate per phase: no console errors, the self-test is green, every scene p95 <= 8.33 ms and max <= 33 ms, and the low-spec P0-02 check holds (640x360, CPU throttle 4, low preset, JS p95 <= 16 ms, loop interval median <= 34 ms and p95 <= 51 ms, at most 15 percent worse than baseline).",
+      "Use seeded randomness for new world logic so that self-tests and balance runs are reproducible; new tests go into the existing SelfTest block list in IronHorizon.html and must fail on the old code.",
+      "Self-test method: run it in a visible Playwright page at 1280x720 or larger (a hidden pane has a 0x0 viewport and fails 4 'iphone' touch checks), start the suite from a setTimeout, store the result in window.__st and poll it. The full suite takes about 3 minutes."
+    ],
+    "dependencies": {
+      "allow_new_dependencies": false,
+      "allowed_packages": [],
+      "forbidden_packages": [
+        "any external script, font, image or library (the game must stay one file with no dependencies)"
+      ]
+    },
+    "file_operations": {
+      "allow_creation": true,
+      "allow_modification": true,
+      "allow_deletion": false,
+      "restricted_paths": [
+        "Handoff.txt (owner's untracked file at the repo root: never stage or commit)",
+        "Beat Em Up/",
+        "ClassTimeKiller/",
+        "Finger Lickin Music/",
+        "Mech Flight Sim/TASKLIST-iron horizon.md (retired: its tasks live in handoffs/IronHorizon/TASKS.md; do not recreate it)"
+      ]
+    },
+    "repository_rules": [
+      "Preserve existing functionality and public contracts unless explicitly instructed otherwise.",
+      "Preserve all pre-existing uncommitted changes.",
+      "Do not overwrite unrelated user changes.",
+      "Follow existing architecture and coding conventions.",
+      "Avoid unrelated refactoring and modifications.",
+      "Do not weaken, remove, or modify tests merely to make validation pass."
+    ],
+    "additional": [
+      "Owner device checks come last: when a task is finished in code with its self-tests, tick it and add what the owner must try on a real phone, gamepad or browser to IH-P10-03; never keep a task open only for a device check.",
+      "Push only after the owner's go for that job (a push deploys nothing: no CI, no Pages). Push command: git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin main. Work on main, no extra branches.",
+      "Never stage or commit the owner's untracked Handoff.txt at the repo root. No AI attribution in commits. Stage by path.",
+      "Test browsers stay unmuted (game music may play). Never kill processes by image name (taskkill /IM, pkill, Stop-Process -Name); stop only your own PIDs. Do not write wait loops that poll tasklist for node.",
+      "Owner weekly-usage stop (2026-11-04 16:18): stop cleanly before 75% of weekly usage (resets 2026-11-07 12:00 local); check usage between batches.",
+      "Batch routine: a Sonnet implementer (effort high), then an Opus reviewer (effort high); findings go back to the implementer; re-review until PASS; then your own browser self-test; then tick, commit by path.",
+      "After a review, grep the added lines for code hidden behind a // on the same line.",
+      "Record every DECIDE result in Appendix C of Mech Flight Sim/REFERENCE-iron horizon.md and every audit finding in Appendix D."
+    ]
+  },
+  "implementation": {
+    "guidance": [],
+    "rules": [
+      "Inspect the existing implementation before modifying files.",
+      "Prefer existing abstractions, components, and dependencies.",
+      "Implement the smallest complete change satisfying all requirements.",
+      "Follow existing error-handling, asynchronous programming, and dependency-injection conventions where applicable.",
+      "Avoid speculative functionality and unsupported assumptions.",
+      "Avoid unnecessary abstractions and complexity.",
+      "Keep changes directly related to the task objective."
+    ]
+  },
+  "acceptance_criteria": [
+    {
+      "id": "AC-001",
+      "requirement_ids": [
+        "FR-001"
+      ],
+      "description": "DECIDE base defences (owner, 2026-10-29): a wider set of base defences: land and naval mines, more turret kinds, a missile silo that prepares for a long time with a clear warning and then strikes an enemy base (it can be found and destroyed during the preparation), and other special base weapons. Each with role, cost, counters and fair limits for 2-4 teams. Result recorded in the old list: decided by the coordinator, Appendix C \"P5-08 base defences\"; the owner can change any row.",
+      "verification_method": "source_inspection"
+    }
+  ],
+  "validation": {
+    "commands": [
+      {
+        "command": "node -e \"const fs=require('fs');const h=fs.readFileSync('Mech Flight Sim/IronHorizon.html','utf8');const m=h.match(/<script>([\\s\\S]*)<\\/script>/);new Function(m[1]);console.log('syntax ok')\"",
+        "purpose": "Syntax gate: parse the inline script of the game (run from the repo root); must print 'syntax ok' (this is the gated-ship chain of the repo)",
+        "required": true
+      },
+      {
+        "command": "await __IH.selfTest()",
+        "purpose": "Full built-in self-test in the browser console of a visible Playwright page (preview server 'games', port 8765, page /Mech%20Flight%20Sim/IronHorizon.html, wait 3 s after load); start it from a setTimeout and read window.__st; expect failed = 0 (3665 of 3665 at the last run, about 3 minutes). Not a shell command.",
+        "required": true
+      }
+    ],
+    "checks": [
+      "Verify every functional requirement.",
+      "Verify every applicable non-functional requirement.",
+      "Verify all applicable business rules.",
+      "Verify every acceptance criterion.",
+      "Run relevant existing and newly added tests.",
+      "Verify that existing behavior has not regressed.",
+      "Inspect the final Git diff for unrelated modifications."
+    ],
+    "existing_test_failures": "Identify pre-existing failures separately from failures introduced by the implementation. Never conceal, ignore, or weaken failing tests.",
+    "unavailable_checks": "Report every required check that cannot be executed and explain why.",
+    "expected_result": "all_required_checks_pass"
+  },
+  "execution": {
+    "workflow": [
+      {
+        "step": "inspect",
+        "action": "Inspect repository structure, Git status, relevant files, project configuration, existing implementation, and tests."
+      },
+      {
+        "step": "analyze",
+        "action": "Identify requirements, business rules, dependencies, constraints, and potential edge cases."
+      },
+      {
+        "step": "plan",
+        "action": "Determine the smallest implementation satisfying the objective and acceptance criteria."
+      },
+      {
+        "step": "implement",
+        "action": "Implement the required changes while respecting repository conventions and scope boundaries."
+      },
+      {
+        "step": "test",
+        "action": "Add or update relevant tests and execute required validation commands."
+      },
+      {
+        "step": "verify",
+        "action": "Verify acceptance criteria, inspect the final diff, and distinguish new failures from pre-existing failures."
+      },
+      {
+        "step": "report",
+        "action": "Produce the required structured execution report with verification evidence."
+      }
+    ],
+    "failure_handling": {
+      "ambiguity_policy": "Use explicit requirements and repository evidence. Do not invent requirements. Report unresolved material ambiguities that prevent correct implementation.",
+      "preserve_existing_changes": true,
+      "inspect_errors_before_retrying": true,
+      "do_not_silently_skip_failed_checks": true,
+      "stop_on_unrecoverable_errors": true,
+      "stop_on_unavoidable_scope_violations": true,
+      "report_blockers": true,
+      "retry_policy": {
+        "max_attempts": 3,
+        "require_error_analysis_before_retry": true,
+        "prevent_identical_retries": true,
+        "preserve_attempt_history": true
+      }
+    }
+  },
+  "output": {
+    "format": "json",
+    "required_fields": {
+      "status": "completed",
+      "summary": "{{implementation_summary}}",
+      "modified_files": [
+        {
+          "path": "{{modified_file_path}}",
+          "change": "{{file_change_description}}"
+        }
+      ],
+      "acceptance_criteria_results": [
+        {
+          "criterion_id": "AC-001",
+          "status": "not_verified",
+          "evidence": "{{verification_evidence}}"
+        }
+      ],
+      "validation_results": [
+        {
+          "command": "{{executed_command}}",
+          "status": "not_executed",
+          "exit_code": null,
+          "details": "{{execution_details}}"
+        }
+      ],
+      "unresolved_issues": [
+        "{{unresolved_issue}}"
+      ],
+      "human_intervention": {
+        "required": false,
+        "reason": null,
+        "action_required": null,
+        "resume_condition": null
+      },
+      "execution_metadata": {
+        "attempt_count": 0,
+        "started_at": null,
+        "completed_at": null,
+        "base_commit": null,
+        "completion_commit": null,
+        "branch": null
+      }
+    },
+    "reporting_rules": [
+      "Return valid JSON without additional Markdown formatting.",
+      "Report only changes and results supported by actual execution evidence.",
+      "Never claim that a command, build, or test succeeded unless it was executed successfully.",
+      "Distinguish completed, blocked, and failed execution.",
+      "Report every failed or unexecuted required validation.",
+      "Identify pre-existing failures separately from implementation failures.",
+      "Include evidence for every acceptance criterion.",
+      "Do not omit unresolved issues.",
+      "Do not claim completion when mandatory acceptance criteria remain unsatisfied.",
+      "Update execution tracking using actual execution events.",
+      "Preserve execution evidence across retries and resumptions.",
+      "Never fabricate Git commits, timestamps, test results, or modified files.",
+      "Identify human intervention requirements explicitly.",
+      "Return null for unavailable metadata rather than inventing values."
+    ],
+    "status_definitions": {
+      "completed": "All mandatory requirements and acceptance criteria are satisfied, and all required validation checks pass.",
+      "blocked": "Execution cannot be completed because of an unresolved essential ambiguity, unavailable dependency, external blocker, or required human intervention.",
+      "failed": "Implementation or required validation failed and the task cannot be considered complete."
+    }
+  }
+}

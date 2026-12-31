@@ -1,0 +1,39 @@
+MISMATCH hapkido P hold 7 foe 1.3 
+  base a1:0:palm_strike,s1:115.4000,h7:0:palm_strike:5.7|120.00 
+  cand a1:0:palm_strike,s1:115.4000,C7,h8:0:palm_strike:5.7|120.00
+MISMATCH hapkido P hold 7 foe 1 
+  base a1:0:palm_strike,s1:115.4000,h7:0:palm_strike:5.7|120.00 
+  cand a1:0:palm_strike,s1:115.4000,C7,h8:0:palm_strike:5.7|120.00
+MISMATCH hapkido P hold 8 foe 1.3 
+  base a1:0:palm_strike,s1:115.4000,h7:0:palm_strike:5.7|120.00 
+  cand a1:0:palm_strike,s1:115.4000,C7,h9:0:palm_strike:5.7|120.00
+MISMATCH hapkido P hold 8 foe 1 
+  base a1:0:palm_strike,s1:115.4000,h7:0:palm_strike:5.7|120.00 
+  cand a1:0:palm_strike,s1:115.4000,C7,h9:0:palm_strike:5.7|120.00
+MISMATCH hapkido PP hold 7 foe 1.3 
+  base a1:0:palm_strike,s1:115.4000,h7:0:palm_strike:5.7|120.00 
+  cand a1:0:palm_strike,s1:115.4000,C7,h8:0:palm_strike:5.7|120.00
+MISMATCH hapkido PP hold 7 foe 1 
+  base a1:0:palm_strike,s1:115.4000,h7:0:palm_strike:5.7|120.00 
+  cand a1:0:palm_strike,s1:115.4000,C7,h8:0:palm_strike:5.7|120.00
+MISMATCH hapkido PP hold 8 foe 1.3 
+  base a1:0:palm_strike,s1:115.4000,h7:0:palm_strike:5.7|120.00 
+  cand a1:0:palm_strike,s1:115.4000,C7,h9:0:palm_strike:5.7|120.00
+MISMATCH hapkido PP hold 8 foe 1 
+  base a1:0:palm_strike,s1:115.4000,h7:0:palm_strike:5.7|120.00 
+  cand a1:0:palm_strike,s1:115.4000,C7,h9:0:palm_strike:5.7|120.00
+MISMATCH hapkido PK hold 7 foe 1.3 
+  base a1:0:palm_strike,s1:115.4000,h7:0:palm_strike:5.7|120.00 
+  cand a1:0:palm_strike,s1:115.4000,C7,h8:0:palm_strike:5.7|120.00
+MISMATCH hapkido PK hold 7 foe 1 
+  base a1:0:palm_strike,s1:115.4000,h7:0:palm_strike:5.7|120.00 
+  cand a1:0:palm_strike,s1:115.4000,C7,h8:0:palm_strike:5.7|120.00
+MISMATCH hapkido PK hold 8 foe 1.3 
+  base a1:0:palm_strike,s1:115.4000,h7:0:palm_strike:5.7|120.00 
+  cand a1:0:palm_strike,s1:115.4000,C7,h9:0:palm_strike:5.7|120.00
+MISMATCH hapkido PK hold 8 foe 1 
+  base a1:0:palm_strike,s1:115.4000,h7:0:palm_strike:5.7|120.00 
+  cand a1:0:palm_strike,s1:115.4000,C7,h9:0:palm_strike:5.7|120.00
+per hold (ticks): runs / differ from base / charged in cand / charged in base {"1":[96,0,0,0],"2":[96,0,0,0],"3":[96,0,0,0],"4":[96,0,0,0],"5":[96,0,0,0],"6":[96,0,0,0],"7":[96,48,48,0],"8":[96,64,64,0]}
+earliest hold that differs, by position: {"7":["hapkido P","hapkido PP","hapkido PK","hapkido PPP","hapkido PPK","hapkido PKP","kali P","kali PP","kali PK","kali PPP","kali PPK","kali PKP","kravmaga P","kravmaga PP","kravmaga PK","kravmaga PPP","kravmaga PPK","kravmaga PKP","mma P","mma PP","mma PK","mma PPP","mma PPK","mma PKP"],"8":["hapkido KPP","hapkido KKP","kali KPP","kali KKP","kravmaga KPP","kravmaga KKP","mma KPP","mma KKP"]}
+tap check: 768 runs, mismatches 112 runs that charged 112

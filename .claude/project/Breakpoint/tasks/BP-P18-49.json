@@ -1,0 +1,453 @@
+{
+  "schema_version": "2.0",
+  "task_id": "BP-P18-49",
+  "tracking": {
+    "project_id": "Breakpoint",
+    "execution_order": 5160,
+    "status": "todo",
+    "owner_required": false,
+    "depends_on": [
+      "BP-P18-61",
+      "BP-P18-29",
+      "BP-P18-14"
+    ],
+    "blocked_by": [],
+    "human_intervention": {
+      "required": false,
+      "reason": null,
+      "action_required": null,
+      "resume_condition": null
+    },
+    "execution_history": {
+      "attempt_count": 0,
+      "max_attempts": 3,
+      "last_attempt_at": null,
+      "last_error": null,
+      "resume_note": null
+    },
+    "git": {
+      "base_commit": null,
+      "completion_commit": null,
+      "branch": null
+    },
+    "timestamps": {
+      "created_at": "2026-11-10T13:20:46Z",
+      "updated_at": "2026-11-10T13:20:46Z",
+      "completed_at": null
+    },
+    "done_date": null,
+    "done_commit": null
+  },
+  "task": {
+    "title": "Implement P18-14: Street Chain, the X-factor (owner pick C, 2026-11-10)",
+    "objective": "Implement the Street Chain of Appendix C \"Street Chain, as decided for build\" (Beat Em Up/REFERENCE-breakpoint.md, inside the entry \"P18-14 X-factor recommended (2026-11-07)\"). The owner picked it on 2026-11-10 (together with option B, The Beat, which is BP-P18-61/63): \"Scenery effects that set each other off (spark, fire, collapse) are named ('CHAIN x3'), counted, and pay Momentum to whoever lit them.\" Carry the cause of every scenery effect on a `link` field and a `cause` variable; name, count and show the chain as CHAIN xN; pay the lighter Momentum for damage that a linked zone, conductor shock, burn or crush does to a foe; count chains in the stats, the results line and `Progress.d.chainBest`; teach it with one Coach line, one Training scenario and one help line. No new button, no Settings row, no grade change, no new random number. Balance criterion changed on 2026-11-10: Hard only, 200 seeds per chain level here; the full grid (all four difficulties, 600 seeds) moves to BP-P14-04.",
+    "source": {
+      "type": "technical_design",
+      "reference": "Beat Em Up/REFERENCE-breakpoint.md, Appendix C \"P18-14 X-factor recommended (2026-11-07)\" > \"Street Chain, as decided for build\" and \"The build task (proposed row)\"; owner pick: Breakpoint/HANDOFF.md, section \"Owner input 2026-11-10 14:40-14:51\""
+    }
+  },
+  "context": {
+    "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games",
+    "target_projects": [
+      "Beat Em Up/breakpoint.html",
+      "Beat Em Up/breakpoint-tests.js"
+    ],
+    "target_frameworks": [
+      "Single-file HTML5 game: vanilla JavaScript, WebGL (instanced meshes), Web Audio, no libraries, no build step"
+    ],
+    "sdk_version": null,
+    "background": "BP-P18-13 (the P18-12 environment rows W1, S2, G2, C1, R1, P2 and the hydrant) and BP-P18-48 (Coach table and the saved `tips` field) are done. Line numbers in the Appendix C entry are of commit 2041038 and have moved: find every site with `rg` on the names (`hazardArm`, `hazardStart`, `stepFire`, `stepCollapse`, `dropSupported`, `hazardHit`, `Combat.momentum`, `newStats`, `Progress.fresh`, `SCENARIOS`). The sound motif goes on the P18-29 sound bank (BP-P18-29, a dependency). Momentum now has several income sources (damage, perfects, Beat streaks, this chain pay): BP-P18-61 sets the one Momentum budget and may change the pay rate; follow its Appendix C entry over the numbers below.",
+    "relevant_files": [
+      {
+        "path": "Beat Em Up/breakpoint.html",
+        "purpose": "the game (single file, CRLF + BOM)"
+      },
+      {
+        "path": "Beat Em Up/breakpoint-tests.js",
+        "purpose": "self-tests (CRLF, no BOM)"
+      },
+      {
+        "path": "Beat Em Up/REFERENCE-breakpoint.md",
+        "purpose": "Appendix C entry for this task (decision log, as-built numbers); Appendix D for findings"
+      }
+    ],
+    "existing_components": [
+      "MatchSim",
+      "Arena",
+      "Combat.momentum",
+      "hazardHit",
+      "stepFire",
+      "stepCollapse",
+      "Camera.impact",
+      "Progress",
+      "SCENARIOS",
+      "Coach tips"
+    ]
+  },
+  "requirements": {
+    "functional": [
+      {
+        "id": "FR-001",
+        "description": "Carry the cause of every scenery effect on one field `link` ({ id, by, depth }; id from a per-match counter like `hazardSeq`, never a random number or a clock) and one variable `cause` that MatchSim (and Arena for breaks and drops) sets around the step functions that fire effects and clears afterwards on every path, including early returns. Link kinds, and nothing else counts: 0 Spark (a fighter sets a hazard off by strike, thrown item or knock, or breaks a glass wall; depth 1, never shown alone), 1 Arc (the panel energises its conductors, depth 2; a fighter reached only through a conductor is hit with that conductor's link), 2 Ignite (a fire or arc zone lights an object, +1), 3 Spread (a burning object lights a neighbour, +1), 4 Fall (a broken object drops what rests on it, +1), 5 Crush (a landed collapse breaks a neighbour or hurts a fighter, +1 per neighbour that breaks), 6 Burn (a fighter set alight in a linked zone keeps the zone's depth; `f.burnLink` next to `f.burnBy`), 7 Payoff (a linked zone, burn or crush hurts a foe: not a link, a stat and Momentum). A fighter's own hit on a breakable, a weak deck giving way, and a burnt-out object with nothing on it start or add no chain (`link: null`). The chain number N is the depth of its deepest link."
+      },
+      {
+        "id": "FR-002",
+        "description": "Show it with existing channels only: at depth 2 and above one popup \"CHAIN x2\", \"x3\" ... per new depth per chain id at the place of the link (the `popAt` popup used for WALL SLAM and CRASH; colour '#ffb000', or the neutral '#d0d8e8' when `by` is null, which counts for nobody); at most `CHAIN_SHOW_MAX` (9) popups per chain; a rising two-note `chain` motif on the P18-29 sound bank through `allow`; at depth 3 and above a small `Camera.impact` nudge (already off under Reduced motion). The popup is plain text, no flash. A new `chainLink` event feeds the popup, sound and camera listeners; headless runs have the stats listeners but not these."
+      },
+      {
+        "id": "FR-003",
+        "description": "Pay it: damage that a linked zone, conductor shock, burn or crush does to a foe counts for the fighter who lit the chain, at the strike rate (`Combat.momentum(by, f, amount)` called from `hazardHit` after `f.lastFoe = by` and before the KO test; same MOMENTUM_PER_DAMAGE and share as a strike), only when the hazard's link has a `by`, depth is 2 or more, `canHurt(by, f)` holds (never the fighter itself, never a teammate with Friendly fire off) and the hit did damage. Depth 1 pays nothing. A crush hit also sets `f.lastFoe` to the lighter. A foe already down or KO'd gives no payoff."
+      },
+      {
+        "id": "FR-004",
+        "description": "Count and show it: per fighter `chains` (chains of depth 2 or more it started), `chainMax` and `chainDmg` (damage from linked zones to foes) in `newStats`; one results-card line \"Chain: best 4, 31 damage\" only when `chainMax >= 2`; `Progress.d.chainBest` (a number, cleaned like `arcadeBest`; an old save loads with 0). No change to `fightGrade`."
+      },
+      {
+        "id": "FR-005",
+        "description": "Teach it: one Coach line in P18-48's table (id `chain`, at most 70 characters, plain ASCII, shown once the first time a player's own spark gets a second link, not for the CPU, seat 2 or a replay; text: \"Sparks and fire spread. Each link in a chain is counted.\"); one Training scenario 7 \"A chain\" (a 7th entry in `SCENARIOS`, loader `scenario(n)`, key regex Digit1-6 widened to Digit1-7, the \"also keys 1-6\" text, `tscenGo`) offered only on a level whose rows have an arc or fire post with something flammable or conducting beside it; one help line \"Chain: scenery that sets off scenery. Look for panels, barrels and cardboard.\" The scenario-list check in the tests (`SCENARIOS.length !== 6`) follows the new list (an intended change, named in the commit)."
+      },
+      {
+        "id": "FR-006",
+        "description": "Balance check, changed 2026-11-10 to Hard only: `BREAKPOINT.simulate` (P0-06), KAI against KAI, 200 seeds per chain level, difficulty Hard. Pass when: the seat band stays 40 to 60 percent; damage from linked zones is at most 10 percent of all damage; match length moves at most 5 percent against the same seeds with the momentum call switched off by a test hook (not a Setting); the Momentum boost starts at most 1 more time per fight on average than before and, with every income source on, stays in P18-61's 0.5-2 starts per fighter per round. If a cell fails, move the rule (for example pay only from depth 3, or half the strike rate), not the CPU or the level rows. Easy, Normal, Expert and 600 seeds are BP-P14-04's grid."
+      },
+      {
+        "id": "FR-007",
+        "description": "Determinism and size: `link` and `cause` are write-only bookkeeping; the only effect on the simulation is the momentum call (a pure function of the sim's own damage, ids from a counter, no clock, no random number, no Settings value). Only the hazards-on fingerprints that contain a linked hit may be re-recorded (from Chrome, with the list and reason); every fingerprint without a linked hit and every 1v1 recorded without hazards stays equal. No per-tick cost, no new draw call or particle type; existing caps hold (FIRE_MAX 4, CHAIN_MAX 6, CRUSH_OBJECTS 4, MARK_MAX 32). Size at most the base + 3,200 bytes and at most 4,000,000 LF bytes."
+      }
+    ],
+    "non_functional": [],
+    "business_rules": [
+      {
+        "id": "BR-001",
+        "description": "Hazards off (Free Fight rule), the ring dropping the posts, Breakables off (no link beyond the arc: a chain never passes x2 and only a conductor shock pays) and Items off must behave as the Appendix C edge-case table says; no new Settings row."
+      },
+      {
+        "id": "BR-002",
+        "description": "`h.by` credit stays exactly as today (the link carries a copy, it does not replace the credit); do not change FIRE_MAX, CHAIN_MAX or CRUSH_OBJECTS; never create a link for a fighter's own hit (only hazard and step paths); never read Settings or Progress in the sim (the Coach line and chainBest are written from the event listener)."
+      }
+    ]
+  },
+  "constraints": {
+    "scope": {
+      "in_scope": [
+        "Link bookkeeping at the seven sites, the chainLink event with popup, sound and camera nudge, the Momentum pay in hazardHit, three stats, the results line, Progress.d.chainBest, one Coach line, Training scenario 7, one help line, the self-tests and the Hard 200-seed balance check."
+      ],
+      "out_of_scope": [
+        "Changing fightGrade, the CPU, the AI, controls, any cost or damage number, the ring, the camera, the level rows (BP-P18-13 owns them) or Settings.",
+        "The full four-difficulty, 600-seed grid (BP-P14-04, planned in BP-P14-03).",
+        "A chain multiplier on damage, a chain meter or bar, chain-specific CPU play, a chain bonus in the grade (all rejected in the Appendix C entry)."
+      ]
+    },
+    "technical": [
+      "Keep the game one single HTML file, as small as possible. Size budget 4,000,000 bytes (owner 2026-11-07; was 1,200,000) counted with LF line endings and the BOM; the file was 1,169,704 on 2026-11-05. Only when optimizing hits a wall may it split into several files under an itch.io zip (owner rule 2026-11-02).",
+      "Edit Beat Em Up/breakpoint.html (CRLF + BOM) and Beat Em Up/breakpoint-tests.js (CRLF, no BOM) only with the Edit tool or node scripts that keep \\r\\n with an exact-count replace. Never run sed -i on them.",
+      "No external dependencies, no build step. Plain ASCII in code, data and text where possible.",
+      "Fixed 60 Hz simulation (FIXED_DT = 1/60), seeded RNG (makeRng); no Math.random and no viewer setting inside the simulation (online determinism).",
+      "Theme: Modern Urban; no sci-fi, fantasy, magic or supernatural content.",
+      "Mobile first: every feature must work on touch, gamepad and keyboard, with no new on-screen buttons unless a DECIDE approves them. Phone width checks at 390x844 and 844x390.",
+      "Tips and tutorials show once only and are saved in Progress.",
+      "Self-tests live in breakpoint-tests.js; the game hands them internals through testApi(). A changed behaviour needs its self-test. Never skip, weaken or delete a test to pass.",
+      "Measure balance with BREAKPOINT.simulate (P0-06 runner) against the P14-01 targets; performance with BREAKPOINT.benchmark (P0-04 method: viewport 640x360, CPU throttle 4, quality low).",
+      "Never kill processes by image name (taskkill /IM, pkill node); stop only PIDs this session started. Do not write wait loops that poll tasklist for node.",
+      "No new on-screen button. Touch, gamepad and keyboard need nothing new: the spark is the strike, throw or knock the game already has.",
+      "Reduced motion on: no camera nudge; popups stay. Flashes need no new rule (plain text popup)."
+    ],
+    "dependencies": {
+      "allow_new_dependencies": false,
+      "allowed_packages": [],
+      "forbidden_packages": [
+        "any npm, CDN or external script or library in the game file"
+      ]
+    },
+    "file_operations": {
+      "allow_creation": true,
+      "allow_modification": true,
+      "allow_deletion": false,
+      "restricted_paths": [
+        "Handoff.txt (repo root, owner's own, untracked: never commit or touch)",
+        ".env*",
+        "ClassTimeKiller/",
+        "Mech Flight Sim/",
+        "Finger Lickin Music/"
+      ]
+    },
+    "repository_rules": [
+      "Preserve existing functionality and public contracts unless explicitly instructed otherwise.",
+      "Preserve all pre-existing uncommitted changes.",
+      "Do not overwrite unrelated user changes.",
+      "Follow existing architecture and coding conventions.",
+      "Avoid unrelated refactoring and modifications.",
+      "Do not weaken, remove, or modify tests merely to make validation pass."
+    ],
+    "additional": [
+      "Per batch: a Sonnet implementer agent (effort high), then an Opus reviewer (effort high); findings go back to the implementer; re-review until PASS; then a browser self-test (Chrome, Playwright), then tick, commit by path, push.",
+      "Owner rule: keep things balanced. Test browsers stay unmuted and are closed right after the check.",
+      "Owner device checks come last: a task finished in code with its self-tests is ticked, and what the owner must try on a phone, gamepad or browser is added to the P16-03 list (BP-P16-03), never left as a reason to keep a task open.",
+      "Usage stop (owner, 2026-11-04 16:18): stop cleanly before 75% of weekly usage (all models); it read 53% then and resets 2026-11-07 12:00 local. Check get_usage between batches.",
+      "Commits: no AI attribution; grep added lines for code hidden after // ; push with git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -q origin main only after the owner's go for the job (standing go after each checked batch was given by the owner on this program).",
+      "Never commit the owner's untracked Handoff.txt at the repo root.",
+      "Per batch: a Sonnet implementer agent, then an Opus reviewer, until PASS; then the one full Chrome self-test, tick, commit by path.",
+      "Fingerprint tests that must move are re-recorded from Chrome only (never from the headless harness), once, with the list and the reason in the Appendix C entry."
+    ]
+  },
+  "implementation": {
+    "guidance": [
+      "Read first: Appendix C \"Street Chain, as decided for build\" through \"Docs in the same change\" (REFERENCE-breakpoint.md, search `#### Street Chain, as decided for build`): the links table with its sites, the edge-case table (13 rows), the bytes table (about 2,850; fallbacks in order: drop the camera nudge about 90, drop Training scenario 7 and keep the Coach line about 450, shorten the results line about 100; the links and the momentum rule are not dropped without asking the owner), build notes (a) to (i) and the traps.",
+      "Build order: (a) data first: `link: null` in `makeObject`, `linkSeq` next to `hazardSeq`, three fields in `newStats`; (b) the `nextLink(cause, by)` helper and `MatchSim.cause`, set and cleared around `stepFire`, `stepCollapse` and the objects they touch, mirrored to `Arena.cause` for `breakObject`, `dropSupported` and the collapse queue push; (c) spark sites via `hazardArm` and `hazardBreak` directly, the arc loop in `hazardStart`, `ignite` gets the cause as an argument; (d) the `chainLink` event and listeners beside `objBreak` (popup), the sound table and the effects listeners, calling `Camera.impact`; (e) the momentum call in `hazardHit`; (f) results line, `Progress.fresh` and its cleaner (the `seenClinch` pattern); (g) the Coach line; (h) scenario 7; (i) tests, then the balance run.",
+      "Self-tests to add (names start `Street Chain (P18-14):`; none may skip, weaken or delete an older test): 1 links in order on a level with the W1 rows (a scripted spark at the W1 panel gives ignite cardboardC at depth 2 and spread to crateD at depth 3, plus depth 2 on each conductor, each with the lighter's index; same seed twice gives the same ids and depths); 2 one case per link kind, table driven (a plain strike on a breakable is not a link; a burnt-out object with nothing on it adds no depth); 3 off switches (Hazards off, ring drops the posts, Breakables off, an idle fight with no spark: no event, no stat); 4 credit and pay (equals a strike's Combat.momentum for the same damage; depth 1, self, a teammate with Friendly fire off and a null `by` pay nothing; crush sets lastFoe); 5 stats and save (chains, chainMax, chainDmg; results line only when chainMax >= 2; chainBest cleaned: missing, wrong type, negative, huge; an old save loads with 0); 6 text (popup strings, Coach line at most 70 characters ASCII under the P17-05 design-note scan, the help line; Coach shows once and not for the CPU, seat 2 or a replay); 7 Training scenario 7 (loads on a level with a chain post, places the fighters, not listed on a level without one); 8 fingerprints (every fingerprint without a linked hit equals the old value; the changed ones are listed in the test with the reason); 9 CPU (20 seeds of KAI against KAI at Hard on each chain level: no fighter stays in a linked zone after its warning, at least one chain of depth 2 or more starts in the 20, report how many); 10 layout at 390x844 and 844x390 in the browser run (the popup does not cover the stamina bar, buttons or hint strip; a chain of 4 links stays readable); 11 the Hard 200-seed balance run, numbers in the log.",
+      "Docs in the same change: an Appendix C \"P18-14 Street Chain built\" entry with the numbers; the P14-02 list of gameplay options (BP-P14-02: the momentum rule); the help text (BP-P16-04 reviews it). Owner device checks go to BP-P16-03: on a phone light the Warehouse stock with a thrown metal item at the panel and read CHAIN x2 and x3; try Training scenario 7; with Reduced motion on check there is no camera nudge.",
+      "Traps: `cause` must be cleared on every path or a later fighter's break inherits a chain; if BP-P18-13 moved a row, the test follows the row; re-record only the hazards-on fingerprints that contain a linked hit."
+    ],
+    "rules": [
+      "Inspect the existing implementation before modifying files.",
+      "Prefer existing abstractions, components, and dependencies.",
+      "Implement the smallest complete change satisfying all requirements.",
+      "Follow existing error-handling, asynchronous programming, and dependency-injection conventions where applicable.",
+      "Avoid speculative functionality and unsupported assumptions.",
+      "Avoid unnecessary abstractions and complexity.",
+      "Keep changes directly related to the task objective."
+    ]
+  },
+  "acceptance_criteria": [
+    {
+      "id": "AC-001",
+      "requirement_ids": [
+        "FR-001"
+      ],
+      "description": "Each link kind (arc, conductor shock, ignite, spread, fall, crush, burn) produces a link with the right depth and the lighter's index; the chain number is the depth of its deepest link; a plain strike on a breakable and a burnt-out object with nothing on it are not links; the same seed gives the same links (self-tests 1 and 2, in the Chrome run).",
+      "verification_method": "unit_test"
+    },
+    {
+      "id": "AC-002",
+      "requirement_ids": [
+        "FR-003"
+      ],
+      "description": "A linked zone, conductor shock, burn or crush that hurts a foe pays the lighter Momentum exactly as a strike of that damage; depth 1, self, a teammate with Friendly fire off and null credit pay nothing (self-test 4).",
+      "verification_method": "unit_test"
+    },
+    {
+      "id": "AC-003",
+      "requirement_ids": [
+        "FR-001",
+        "FR-007"
+      ],
+      "description": "Hazards off and the ring that drops the posts give no chain; Breakables off gives no link beyond depth 2; every recorded fingerprint without a linked hit is unchanged and each changed one is listed with its reason (self-tests 3 and 8; the full Chrome self-test).",
+      "verification_method": "unit_test"
+    },
+    {
+      "id": "AC-004",
+      "requirement_ids": [
+        "FR-002",
+        "FR-004"
+      ],
+      "description": "The chain reads on a phone: popup text, sound motif, camera nudge off under Reduced motion, no overlap with the HUD at 390x844 and 844x390 (screenshots looked at); stats, results line and chainBest work and an old save loads (self-tests 5 and 10).",
+      "verification_method": "manual_verification"
+    },
+    {
+      "id": "AC-005",
+      "requirement_ids": [
+        "FR-005"
+      ],
+      "description": "One Coach line (at most 70 characters, ASCII, once), one Training scenario 7 on chain levels only, one help line (self-tests 6 and 7).",
+      "verification_method": "unit_test"
+    },
+    {
+      "id": "AC-006",
+      "requirement_ids": [
+        "FR-006"
+      ],
+      "description": "Balance at Hard, KAI against KAI, 200 seeds on every chain level: seat band 40-60 percent, linked damage at most 10 percent of all damage, match length moves at most 5 percent, Momentum boost at most 1 extra start per fight, the CPU does not stay in a linked zone; numbers recorded in Appendix C as built (self-test 9 and the BREAKPOINT.simulate run).",
+      "verification_method": "manual_verification"
+    },
+    {
+      "id": "AC-007",
+      "requirement_ids": [
+        "FR-007"
+      ],
+      "description": "Performance and size: the P0-04 benchmark (BREAKPOINT.benchmark) is no worse than before and adds no draw call; size at most base + 3,200 bytes and at most 4,000,000 LF bytes with the BOM.",
+      "verification_method": "manual_verification"
+    },
+    {
+      "id": "AC-008",
+      "requirement_ids": [
+        "FR-001",
+        "FR-002",
+        "FR-003",
+        "FR-004",
+        "FR-005",
+        "FR-006",
+        "FR-007"
+      ],
+      "description": "The full Chrome self-test passes with 0 skipped and a test count that grew by the new tests; the BP-P16-03 task text has the three owner device lines named in the guidance.",
+      "verification_method": "unit_test"
+    },
+    {
+      "id": "AC-009",
+      "requirement_ids": [
+        "FR-001",
+        "FR-002",
+        "FR-003",
+        "FR-004",
+        "FR-005",
+        "FR-006",
+        "FR-007"
+      ],
+      "description": "(RE study 2026-11-13) a wall splat (BP-P19-05) beside a live conductor or a burning object is a link of the chain; add one test when BP-P19-05 exists.",
+      "verification_method": "source_inspection"
+    }
+  ],
+  "validation": {
+    "commands": [
+      {
+        "command": "cd \"C:/Users/GS/Desktop/Dev/HTML Games/Beat Em Up\" && node tools/run-tests.js --affected",
+        "purpose": "the tests the change touches, headless (add --also for the areas the task names; the 17 known headless limits are counted apart)",
+        "required": true
+      },
+      {
+        "command": "BREAKPOINT.selfTest() in Chrome on the games preview server (HANDOFF \"How to test\": wait for BREAKPOINT.diagnostics().state === \"MENU\" first)",
+        "purpose": "the full gate before the merge; the test count must have grown by the new tests; 0 skipped",
+        "required": true
+      },
+      {
+        "command": "cd /c/Users/GS/AppData/Local/Temp/claude/bp6 && node extract.js \"C:/Users/GS/Desktop/Dev/HTML Games/Beat Em Up/breakpoint.html\" /tmp/claude/bpXX/x-out.js && BP_FILTER=\"<regex>\" timeout 900 node harness.js /tmp/claude/bpXX/x-out.js",
+        "purpose": "Fast headless self-test run (temp harness; if the folder is gone, recreate it: extract.js pulls the inline script, harness.js stubs the DOM and runs SelfTest, or use the browser run below). BP_FILTER is a regex without parentheses. A full run expects exactly 17 failures (16 'needs the main menu', 1 'blank faces').",
+        "required": false
+      },
+      {
+        "command": "preview_start {name:\"games\"} then Playwright: viewport 1280x720, goto http://localhost:8765/Beat%20Em%20Up/breakpoint.html?nocache=<new value>, wait 2500 ms, await window.BREAKPOINT.selfTest()",
+        "purpose": "Full browser self-test from the main menu; last run 497/497 passed, 0 skipped. Check the test count grew after adding tests (route breakpoint.html and breakpoint-tests.js with page.route if a stale cache shows). Close the browser and stop the preview server afterwards.",
+        "required": true
+      },
+      {
+        "command": "node -e \"const b=require('fs').readFileSync('C:/Users/GS/Desktop/Dev/HTML Games/Beat Em Up/breakpoint.html');console.log(Buffer.byteLength(b.toString('utf8').replace(/\\r\\n/g,'\\n')))\"",
+        "purpose": "Size in LF bytes with the BOM counted; must stay at or below 4000000.",
+        "required": true
+      }
+    ],
+    "checks": [
+      "Verify every functional requirement.",
+      "Verify every applicable non-functional requirement.",
+      "Verify all applicable business rules.",
+      "Verify every acceptance criterion.",
+      "Run relevant existing and newly added tests.",
+      "Verify that existing behavior has not regressed.",
+      "Inspect the final Git diff for unrelated modifications."
+    ],
+    "existing_test_failures": "Identify pre-existing failures separately from failures introduced by the implementation. Never conceal, ignore, or weaken failing tests.",
+    "unavailable_checks": "Report every required check that cannot be executed and explain why.",
+    "expected_result": "all_required_checks_pass"
+  },
+  "execution": {
+    "workflow": [
+      {
+        "step": "inspect",
+        "action": "Inspect repository structure, Git status, relevant files, project configuration, existing implementation, and tests."
+      },
+      {
+        "step": "analyze",
+        "action": "Identify requirements, business rules, dependencies, constraints, and potential edge cases."
+      },
+      {
+        "step": "plan",
+        "action": "Determine the smallest implementation satisfying the objective and acceptance criteria."
+      },
+      {
+        "step": "implement",
+        "action": "Implement the required changes while respecting repository conventions and scope boundaries."
+      },
+      {
+        "step": "test",
+        "action": "Add or update relevant tests and execute required validation commands."
+      },
+      {
+        "step": "verify",
+        "action": "Verify acceptance criteria, inspect the final diff, and distinguish new failures from pre-existing failures."
+      },
+      {
+        "step": "report",
+        "action": "Produce the required structured execution report with verification evidence."
+      }
+    ],
+    "failure_handling": {
+      "ambiguity_policy": "Use explicit requirements and repository evidence. Do not invent requirements. Report unresolved material ambiguities that prevent correct implementation.",
+      "preserve_existing_changes": true,
+      "inspect_errors_before_retrying": true,
+      "do_not_silently_skip_failed_checks": true,
+      "stop_on_unrecoverable_errors": true,
+      "stop_on_unavoidable_scope_violations": true,
+      "report_blockers": true,
+      "retry_policy": {
+        "max_attempts": 3,
+        "require_error_analysis_before_retry": true,
+        "prevent_identical_retries": true,
+        "preserve_attempt_history": true
+      }
+    }
+  },
+  "output": {
+    "format": "json",
+    "required_fields": {
+      "status": "completed",
+      "summary": "{{implementation_summary}}",
+      "modified_files": [
+        {
+          "path": "{{modified_file_path}}",
+          "change": "{{file_change_description}}"
+        }
+      ],
+      "acceptance_criteria_results": [
+        {
+          "criterion_id": "AC-001",
+          "status": "not_verified",
+          "evidence": "{{verification_evidence}}"
+        }
+      ],
+      "validation_results": [
+        {
+          "command": "{{executed_command}}",
+          "status": "not_executed",
+          "exit_code": null,
+          "details": "{{execution_details}}"
+        }
+      ],
+      "unresolved_issues": [
+        "{{unresolved_issue}}"
+      ],
+      "human_intervention": {
+        "required": false,
+        "reason": null,
+        "action_required": null,
+        "resume_condition": null
+      },
+      "execution_metadata": {
+        "attempt_count": 0,
+        "started_at": null,
+        "completed_at": null,
+        "base_commit": null,
+        "completion_commit": null,
+        "branch": null
+      }
+    },
+    "reporting_rules": [
+      "Return valid JSON without additional Markdown formatting.",
+      "Report only changes and results supported by actual execution evidence.",
+      "Never claim that a command, build, or test succeeded unless it was executed successfully.",
+      "Distinguish completed, blocked, and failed execution.",
+      "Report every failed or unexecuted required validation.",
+      "Identify pre-existing failures separately from implementation failures.",
+      "Include evidence for every acceptance criterion.",
+      "Do not omit unresolved issues.",
+      "Do not claim completion when mandatory acceptance criteria remain unsatisfied.",
+      "Update execution tracking using actual execution events.",
+      "Preserve execution evidence across retries and resumptions.",
+      "Never fabricate Git commits, timestamps, test results, or modified files.",
+      "Identify human intervention requirements explicitly.",
+      "Return null for unavailable metadata rather than inventing values."
+    ],
+    "status_definitions": {
+      "completed": "All mandatory requirements and acceptance criteria are satisfied, and all required validation checks pass.",
+      "blocked": "Execution cannot be completed because of an unresolved essential ambiguity, unavailable dependency, external blocker, or required human intervention.",
+      "failed": "Implementation or required validation failed and the task cannot be considered complete."
+    }
+  }
+}

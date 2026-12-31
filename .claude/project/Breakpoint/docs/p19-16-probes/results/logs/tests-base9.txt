@@ -1,0 +1,4 @@
+listeners before/after: 40 / 40
+PASS 15 / 16 in 88 s; 0 known headless limits, 1 other failures
+FAIL Stamina (P18-33): the stamina numbers are the decided ones (the edge of the human side by difficulty, the plain regeneration and its delays, the attack tokens, grant gaps and rests of the CPU group)  -> numbers [24,40,{"regen":1,"delay":1,"attackShare":0,"perfect":6},{"easy":{"regen":1.3,"delay":0.85,"attackShare":0.1,"perfect":8},"normal":{"regen":1.15,"delay":0.9,"attackShare":0.1,"perfect":7},"hard":{"regen":1,"delay":1,"attackShare":0,"perfect":6},"expert":{"regen":1,"delay":1,"attackShare":0,"
+slowest: 57999 ms Combos end for every move style's own strings (the P3-10 fiv | 23367 ms Stamina (P18-52): the targets on a small sample - on the 1v3 | 2078 ms Accessibility (P18-27): with the assists Off, or in a match  | 1276 ms N fighters: three seeded 1v1 matches keep the exact event lo | 1022 ms Balance (P9): three seeded 1v1 matches with the ring, hazard

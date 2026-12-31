@@ -1,0 +1,19 @@
+hard N=20 cpu-s=185 band 40-60
+boxer     56.3
+kickboxer 52.0
+karateka  42.0
+wrestler  40.7
+judoka    59.0
+brawler   47.0
+capoeira  42.3
+wingchun  46.7
+muaythai  56.3
+taekwondo 48.7
+sambo     55.7
+bjj       53.7
+hapkido   57.0
+kali      58.0
+kravmaga  46.3
+mma       38.3  OUT
+pairs out by more than 1 sd (11 pts): boxer|karateka 75, boxer|brawler 85, boxer|capoeira 80, boxer|bjj 10, boxer|mma 75, karateka|judoka 20, karateka|muaythai 75, wrestler|judoka 0, wrestler|brawler 80, wrestler|hapkido 10, wrestler|kali 15, brawler|capoeira 25, capoeira|bjj 0, capoeira|hapkido 20, capoeira|kali 5, taekwondo|bjj 75, sambo|kravmaga 80, hapkido|mma 85, kali|kravmaga 80
+mirror mean (seat A win rate): 0.484

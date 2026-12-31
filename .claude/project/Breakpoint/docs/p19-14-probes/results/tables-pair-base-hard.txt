@@ -1,0 +1,19 @@
+hard N=20 cpu-s=304 band 40-60
+boxer     78.7  OUT
+kickboxer 28.0  OUT
+karateka  33.0  OUT
+wrestler  44.3
+judoka    76.3  OUT
+brawler   47.3
+capoeira  41.3
+wingchun  44.0
+muaythai  37.3  OUT
+taekwondo 54.7
+sambo     47.3
+bjj       67.7  OUT
+hapkido   62.3  OUT
+kali      58.3
+kravmaga  53.7
+mma       25.7  OUT
+pairs out by more than 1 sd (11 pts): boxer|kickboxer 100, boxer|karateka 95, boxer|wrestler 75, boxer|brawler 80, boxer|capoeira 95, boxer|wingchun 95, boxer|muaythai 90, boxer|taekwondo 90, boxer|sambo 95, boxer|bjj 25, boxer|kali 75, boxer|kravmaga 75, boxer|mma 100, kickboxer|wrestler 10, kickboxer|judoka 10, kickboxer|brawler 20, kickboxer|wingchun 25, kickboxer|sambo 25, kickboxer|bjj 25, kickboxer|kravmaga 20, karateka|judoka 10, karateka|wingchun 25, karateka|muaythai 75, karateka|taekwondo 25, karateka|sambo 25, karateka|bjj 25, karateka|hapkido 15, karateka|kali 20, karateka|mma 75, wrestler|judoka 5, wrestler|bjj 20, wrestler|hapkido 15, wrestler|kali 25, wrestler|mma 80, judoka|brawler 75, judoka|capoeira 80, judoka|sambo 75, judoka|hapkido 80, judoka|kali 80, judoka|mma 90, brawler|muaythai 80, capoeira|sambo 85, capoeira|bjj 0, capoeira|hapkido 5, capoeira|kali 10, capoeira|kravmaga 15, wingchun|taekwondo 25, wingchun|bjj 15, wingchun|kali 25, wingchun|mma 75, muaythai|kali 25, taekwondo|kravmaga 20, bjj|kravmaga 75, bjj|mma 85, hapkido|mma 95, kali|kravmaga 80, kravmaga|mma 100
+mirror mean (seat A win rate): 0.506

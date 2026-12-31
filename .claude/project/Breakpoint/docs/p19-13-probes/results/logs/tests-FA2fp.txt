@@ -1,0 +1,3 @@
+listeners before/after: 40 / 40
+PASS 5 / 5 in 8 s; 0 known headless limits, 0 other failures
+slowest: 3147 ms Balance (P9): three seeded 1v1 matches with the ring, hazard | 2030 ms Accessibility (P18-27): with the assists Off, or in a match  | 1317 ms N fighters: three seeded 1v1 matches keep the exact event lo | 884 ms Levels: the engine of P8 changes no 1v1 result - the three r | 738 ms Effect settings (P13-03): Flashes, Controller rumble and Str

@@ -1,0 +1,11 @@
+hard-mash done 09:04:29
+arcH-mash done 09:04:52
+hard-press done 09:05:24
+arcH-press done 09:05:37
+hard-ai done 09:06:04
+arcH-ai done 09:06:21
+chain-done
+hard-chg2 done 09:15:11
+hard-pause done 09:15:57
+hard-skill done 09:16:30
+chain-done

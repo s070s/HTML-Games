@@ -1,0 +1,2 @@
+heavy: exit 0 after 16.5 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-11-000559-19460-node.log
+grid r3-hold0-swp done

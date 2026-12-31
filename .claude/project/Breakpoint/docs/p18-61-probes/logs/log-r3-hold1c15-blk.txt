@@ -1,0 +1,4 @@
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: exit 0 after 19.1 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-11-001714-4960-node.log
+grid r3-hold1c15-blk done

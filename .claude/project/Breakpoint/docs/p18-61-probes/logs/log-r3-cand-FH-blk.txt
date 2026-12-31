@@ -1,0 +1,2 @@
+heavy: exit 0 after 19.2 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-11-003843-21944-node.log
+grid r3-cand-FH-blk done

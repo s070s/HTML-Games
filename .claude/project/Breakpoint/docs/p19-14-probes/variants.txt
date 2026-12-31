@@ -1,0 +1,19 @@
+The CPU-use variants of the entry (section 9): how each game file of results/res-v100<tag>-duel.jsonl was built. `node mk1914.js base.js <tag>.js '<json>'`.
+THEN = the defaults of mk1914.js while the variants were screened: {"CUSE":"0,0.4,0.7,0.9","PUSE":"0,0.3,0.6,0.8","PAUSEK":1,"CHARGEK":6,"PAUSEW":3,"QUIET":20}. The defaults of mk1914.js now are the decision: CUSE 0,0,0,0  PUSE 0,1,1,1  PAUSEK 0  CHARGEK 1  PAUSEW 1.
+BUFF = "DDMG":1.3,"DHS":3,"DBS":2,"DSTART":1,"DGB":1 (the delayed rows buffed: damage x 1.3, +3 / +2 stun, one tick quicker, they break a block).
+
+base   today's game (base.js, or mk1914.js '{"OFF":true}')
+final  (the first full model, "m1" in the entry)  THEN as it stood
+w0     THEN + PAUSEK 0                                  (the CPU charges, no deliberate pause)
+w2     THEN + CUSE 0,0,0,0                              (the CPU pauses on purpose, never charges)
+w4     CUSE 0,0,0,0  PUSE 0,0,0,0  PAUSEK 0             (the CPU switched off from every new move: the noise floor of the model)
+y1     THEN + CGUARD 20, PGUARD 1, BUFF                 (guard-only use with the charged and delayed-key picks weighted 6 and 3)
+z1     THEN + CGUARD 20, PGUARD 1, CHARGEK 1, PAUSEW 1, BUFF
+z2     THEN + CGUARD 20, PGUARD 1, CHARGEK 1, PAUSEW 1
+z3     THEN + CHARGEK 1, PAUSEW 1
+p1     PUSE 0,0.3,0.6,0.8 + CUSE 0,0,0,0, PAUSEK 0, CHARGEK 1, PAUSEW 1, BUFF
+p2     PUSE 0,0.3,0.6,0.8 + CUSE 0,0,0,0, PAUSEK 0, CHARGEK 1, PAUSEW 1
+p3     PUSE 0,0.3,0.6,0.8 + CUSE 0,0,0,0, PGUARD 1, PAUSEK 1, CHARGEK 1, PAUSEW 1, BUFF
+p4     the decision: '{}' (CUSE 0,0,0,0  PUSE 0,1,1,1  PAUSEK 0  CHARGEK 1  PAUSEW 1)
+
+Not completed (killed to save time, no result lines kept in the entry): w3 (PUSE 0,0,0,0 and no deliberate pause with the charge on), y2 / y3 (guard-only use with the weights 6 and 3 without the buff), x1 to x5 (built, not run).

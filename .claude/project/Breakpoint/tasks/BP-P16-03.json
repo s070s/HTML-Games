@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.0",
+  "task_id": "BP-P16-03",
+  "tracking": {
+    "project_id": "Breakpoint",
+    "execution_order": 5390,
+    "status": "blocked_owner",
+    "owner_required": true,
+    "depends_on": [
+      "BP-P16-04",
+      "BP-P16-02"
+    ],
+    "blocked_by": [
+      "Owner device tests"
+    ],
+    "human_intervention": {
+      "required": true,
+      "reason": "Device checks need the owner's own phone, iPhone, gamepads and browsers; the coordinator cannot do them.",
+      "action_required": "Try each line of the P16-03 list (Stage 19 of the old tasklist, copied into this task's guidance) on a low-spec Android phone, an iPhone, a desktop with keyboard, a desktop with gamepad, and online with 2 and 4 peers; report pass or known issue per line.",
+      "resume_condition": "Final build exists (P16-04 done). Each failure becomes a fix task added after it; a fix updates texts and bumps VERSION again."
+    },
+    "execution_history": {
+      "attempt_count": 0,
+      "max_attempts": 3,
+      "last_attempt_at": null,
+      "last_error": null,
+      "resume_note": null
+    },
+    "git": {
+      "base_commit": null,
+      "completion_commit": null,
+      "branch": null
+    },
+    "timestamps": {
+      "created_at": "2026-11-05T18:01:51Z",
+      "updated_at": "2026-11-10T12:06:28Z",
+      "completed_at": null
+    },
+    "done_date": null,
+    "done_commit": null
+  },
+  "task": {
+    "title": "Device test matrix and owner checks",
+    "objective": "Device test matrix and owner checks: low-spec Android phone, iPhone, desktop with keyboard, desktop with gamepad, online 2 and 4 peers; on them, the owner tries each line below.",
+    "source": {
+      "type": "specification",
+      "reference": "Beat Em Up/TASKLIST-breakpoint.md line 325 (P16-03, Stage 19 - Owner device checks (last))"
+    }
+  },
+  "context": {
+    "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games",
+    "target_projects": [
+      "Beat Em Up/breakpoint.html",
+      "Beat Em Up/breakpoint-tests.js"
+    ],
+    "target_frameworks": [
+      "Single-file HTML5 game: vanilla JavaScript, WebGL (instanced meshes), Web Audio, no libraries, no build step"
+    ],
+    "sdk_version": null,
+    "background": "Breakpoint is a Modern Urban 3D fighting and brawler game in one HTML file (Beat Em Up/breakpoint.html, about 1.17 MB), played on touch, gamepad and keyboard. It has Arcade story, Survival, Training, Free Fight, Versus, Tournament and (planned) online modes, 32 preset fighters with distinct martial arts styles, a character creator and 8 levels. The simulation is a fixed 60 Hz tick with a seeded RNG so fights are replayable and, later, online-deterministic. 110 of 172 tasks are done; the open tasks follow the old tasklist's Path of 19 stages. The repo is the shared HTML Games repo (other games live in sibling folders and are not part of this project). Added 2026-11-10: P12-06 online lobby on two real phones (host and guest, 390x844 and 844x390, Ready, Remove, latency words, Firefox guest first code); P18-60 intro: listen on a phone (title song level against the fight bed), a gamepad-only press may give a silent reveal (browsers do not unlock audio on a pad), and character select, arena select, settings and results are silent now (owner answer: no menu theme). Added 2026-11-10: P18-69/P18-70 menu layout: run the list in REFERENCE Appendix C \"P18-70 built\", bullet \"Owner device checks for BP-P16-03\" (creator in landscape and portrait with the browser bar shown and hidden, typing the name with the soft keyboard, stacked Controls, Settings arrows, results buttons); P18-64 collision device checks: Appendix D \"Notes for the fix\". Added 2026-11-10: P12-08 deterministic math: play a phone (iPhone Safari) against a PC (Chrome or Firefox) online for 5 minutes with no Out of sync, and run BREAKPOINT.selfTest(\"DMath\") in the console on the iPhone and on the PC (all pass). Added 2026-11-11: P18-65 collision fixes: run the list in REFERENCE Appendix C \"P18-65\" entry, bullet \"Owner device checks for BP-P16-03\" (walk over a knocked-out brawl body for 2.5 s then see it fade, also a knocked-out co-op player; BRUTUS against a crate and a wall standing, striking and lying; jump onto a bench or table, stand, walk off; a foe on a mezzanine falls about 15 cm past the edge; a CPU beside a post or column walks round it, no swing through it; stand on a chair, stool and sofa at the seat height).",
+    "relevant_files": [
+      {
+        "path": "Beat Em Up/breakpoint.html",
+        "purpose": "the final build under test"
+      }
+    ],
+    "existing_components": []
+  },
+  "requirements": {
+    "functional": [
+      {
+        "id": "FR-001",
+        "description": "low-spec Android phone, iPhone, desktop with keyboard, desktop with gamepad, online 2 and 4 peers; on them, the owner tries each line below."
+      }
+    ],
+    "non_functional": [],
+    "business_rules": []
+  },
+  "constraints": {
+    "scope": {
+      "in_scope": [
+        "Device test matrix and owner checks: low-spec Android phone, iPhone, desktop with keyboard, desktop with gamepad, online 2 and 4 peers; on them, the owner tries each line below."
+      ],
+      "out_of_scope": []
+    },
+    "technical": [
+      "Keep the game one single HTML file, as small as possible. Size budget 4,000,000 bytes (owner 2026-11-07; was 1,200,000) counted with LF line endings and the BOM; the file was 1,169,704 on 2026-11-05. Only when optimizing hits a wall may it split into several files under an itch.io zip (owner rule 2026-11-02).",
+      "Edit Beat Em Up/breakpoint.html (CRLF + BOM) and Beat Em Up/breakpoint-tests.js (CRLF, no BOM) only with the Edit tool or node scripts that keep \\r\\n with an exact-count replace. Never run sed -i on them.",
+      "No external dependencies, no build step. Plain ASCII in code, data and text where possible.",
+      "Fixed 60 Hz simulation (FIXED_DT = 1/60), seeded RNG (makeRng); no Math.random and no viewer setting inside the simulation (online determinism).",
+      "Theme: Modern Urban; no sci-fi, fantasy, magic or supernatural content.",
+      "Mobile first: every feature must work on touch, gamepad and keyboard, with no new on-screen buttons unless a DECIDE approves them. Phone width checks at 390x844 and 844x390.",
+      "Tips and tutorials show once only and are saved in Progress.",
+      "Self-tests live in breakpoint-tests.js; the game hands them internals through testApi(). A changed behaviour needs its self-test. Never skip, weaken or delete a test to pass.",
+      "Measure balance with BREAKPOINT.simulate (P0-06 runner) against the P14-01 targets; performance with BREAKPOINT.benchmark (P0-04 method: viewport 640x360, CPU throttle 4, quality low).",
+      "Never kill processes by image name (taskkill /IM, pkill node); stop only PIDs this session started. Do not write wait loops that poll tasklist for node."
+    ],
+    "dependencies": {
+      "allow_new_dependencies": false,
+      "allowed_packages": [],
+      "forbidden_packages": [
+        "any npm, CDN or external script or library in the game file"
+      ]
+    },
+    "file_operations": {
+      "allow_creation": true,
+      "allow_modification": true,
+      "allow_deletion": false,
+      "restricted_paths": [
+        "Handoff.txt (repo root, owner's own, untracked: never commit or touch)",
+        ".env*",
+        "ClassTimeKiller/",
+        "Mech Flight Sim/",
+        "Finger Lickin Music/"
+      ]
+    },
+    "repository_rules": [
+      "Preserve existing functionality and public contracts unless explicitly instructed otherwise.",
+      "Preserve all pre-existing uncommitted changes.",
+      "Do not overwrite unrelated user changes.",
+      "Follow existing architecture and coding conventions.",
+      "Avoid unrelated refactoring and modifications.",
+      "Do not weaken, remove, or modify tests merely to make validation pass."
+    ],
+    "additional": [
+      "Per batch: a Sonnet implementer agent (effort high), then an Opus reviewer (effort high); findings go back to the implementer; re-review until PASS; then a browser self-test (Chrome, Playwright), then tick, commit by path, push.",
+      "Owner rule: keep things balanced. Test browsers stay unmuted and are closed right after the check.",
+      "Owner device checks come last: a task finished in code with its self-tests is ticked, and what the owner must try on a phone, gamepad or browser is added to the P16-03 list (BP-P16-03), never left as a reason to keep a task open.",
+      "Usage stop (owner, 2026-11-04 16:18): stop cleanly before 75% of weekly usage (all models); it read 53% then and resets 2026-11-07 12:00 local. Check get_usage between batches.",
+      "Commits: no AI attribution; grep added lines for code hidden after // ; push with git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -q origin main only after the owner's go for the job (standing go after each checked batch was given by the owner on this program).",
+      "Never commit the owner's untracked Handoff.txt at the repo root."
+    ]
+  },
+  "implementation": {
+    "guidance": [
+      "Owner check lines (verbatim from the old Stage 19):",
+      "P4-03: lock-on by hand. P4-06: the target arrow and the steeper camera view. P4-09: the camera stays in the room on every level.",
+      "P4-07: the co-op join screen and co-op HUD with real gamepads.",
+      "P4-08: Players and teams (slots, CPU or player, teams) on touch, gamepad and keyboard.",
+      "P5-01: the long style names on a 360 px phone. P5-02: the style poses on screen.",
+      "P6-03, P6-04, P6-05: the creator looks on screen.",
+      "P8-03: the look of the new levels.",
+      "P6-06: Face from photo on a real phone (camera or gallery pick, crop by touch).",
+      "P17-03: the sway (spine, head and the side sway) on a phone.",
+      "P17-04: the Move list on a phone (one fighter, inputs of the device in use).",
+      "P17-05: the player-facing text on every screen.",
+      "P17-06, P17-12, P17-13, P17-14: items: pick up, use, throw and set down, items on sofas, car roofs and racks, the carrying hint.",
+      "P17-07: items on tables, benches, barriers and the kiosk.",
+      "P17-08: every 1v1 has the whole room (the ring only where the rules ask for it).",
+      "P17-11: the sway polish (no head snap, slips near ropes and props).",
+      "P18-33: an Easy Arcade run with any fighter: stamina leaves room to rest and recover.",
+      "P18-39, P18-41: the Tournament fighter pick on a phone (nobody joined) and with two controllers joined.",
+      "P18-38: the ground holds (armbar, leg lock, pin, wrist lock) and knocked-down fighters lie on the floor, no float or sink, also when a hold starts and ends.",
+      "P18-40: the Replace / Keep question before a new Arcade run or Tournament replaces a save; a gamepad alone changes Entrants and CPU level on the Tournament join screen.",
+      "P18-25 + P18-32: throw an enemy through a group in Brawl and in Co-op, Friendly fire off and on: the fighters in its path stagger or fall, allies only with Friendly fire on; tell if throws feel too strong in crowds.",
+      "P18-36: in a warehouse brawl, a player hidden behind the tall rack is shown by the camera (a near top-down view at worst) and no two fighters stand inside each other.",
+      "P18-44: on stairs, decks, scaffolds and the Gym ring, punches, kicks, low and mid strikes, grabs, throws, stomps, tackles and item swings land with both fighters up there and from one step below; tell if a floor fighter should reach a foe on a 1.5 m scaffold tier (now 1.05 m, could be 1.55 m).",
+      "P17-01 F12: on a phone, low punches, low kicks and the low guard need the held DUCK button next to the stick; tell if that feels awkward (P17-18 decides a stick-down crouch).",
+      "P17-01 F13: on a phone 320 to 360 px wide in portrait, JUMP, DUCK, USE, LOCK and pause are 40 to 44 px; tell if any is hard to hit.",
+      "P17-01 F17: the stick is a fixed circle near the left edge and seven buttons share the right thumb; tell if a floating stick under the thumb would be better or buttons get pressed by mistake.",
+      "P18-05: on a phone (390 x 844 and 844 x 390), the Difficulty row sits above the fighter cards in Arcade and Survival; tell if the cards still fit and the row is easy to change.",
+      "P18-03/04: a refused Sway press (too little stamina) flashes the stamina bar red, also in the party cells of a Free Fight crowd or lineup; tell if it is visible; the perfect-block ring is pale ice blue: tell if cyan would read better.",
+      "P17-19: touch crouch by stick-down. Walk a diagonal circle round a foe for 30 s (phone 360 wide and a large one, portrait and landscape): never ducks. Pull the stick straight down and hold: ducks in about 0.3 s, and Punch, Kick and Defend are low with the right thumb only. Walk straight toward the camera: the crouch comes after 0.3 s; a thumb more than 22 degrees to a side keeps the walk standing; tell if it ever feels like an accident. JUMP with the thumb down jumps on the first press. A Block fighter holding Defend and backing away for 2 s keeps a high guard in both Movement settings; in opponent movement the stick never ducks. A double flick down still sidesteps; a flick up and hold toward a foe still runs. DUCK alone and with the stick still works. At 844 x 390 the thumb reaches 0.8 of the stick radius straight down without leaving the screen.",
+      "P18-43: Free Fight > More options > Fight rules on touch, gamepad and keyboard, and on a phone at 390 x 844 and 844 x 390: step the Rules preset (Standard, Tournament bout, Survival style, Ring match) and each rule row; dimmed rows say why; then fight a 1v1, a team lineup and a crowd with Ring area, Ring-out, Items off, Hazards off, Breakables off, Health Double and Player 1 starts Right; tell if a rule does not show in the fight or a fighter starts in a wall.",
+      "P18-11 (2026-11-07): look at Giorgi in the character select and a fight on a phone and a desktop: the ushanka dome sits above the brows, the ear flaps stick out past the ears, grey fur; the mirror Giorgi gets a reddish hat.",
+      "P18-48 (2026-11-07): on a phone (390x844 and 844x390) play the first fight at Easy and read each coaching tip once: the strip must not cover the stamina bar or the buttons and two lines must fit; turn Guard assist On and block a low move without Duck, then Off; lose twice in a row early and read the offer; read Start here and the stars in the Move list on a phone, a gamepad and a keyboard.",
+      "P18-17 (2026-11-07): iPhone: tap Play, then name every outlined item on the mode list (only the focused one); tap the 20th fighter card (the panel must not jump to + CREATE, the outline sits on that card); at 390 px wide moving focus on Back / Confirm must not shift them. Gamepad: click or tap once, then drive the menu with the pad (the ring stays visible); with the mouse parked over a card press Down about 10 times (focus stays where the pad puts it).",
+      "P18-21 (2026-11-07): phone 390x844 and 844x390: Survival, the Survival type row fits with no sideways scroll, a tap steps all four types, Start stays visible; gamepad and keyboard step the row; Brawls + 2 allies: 9 fighters run smoothly and the ALLY tags and health bars fit; Arcade stage 6 after Offer a hand: the ally fights beside you; Arcade stages 1, 3, 5 and 6: the crews look like creator fighters in the boss colours; P0-04 check (640x360, throttle 4, quality low) with Brawls + 2 allies and with stage 6 plus the ally; Survival brawl HUD reads SURVIVAL, FIGHT n.",
+      "P18-54 / P18-35 (2026-11-09): read the new Arcade story sample run (KAI, all 16 beats) in Appendix C \"P18-54\" of REFERENCE-breakpoint.md and say OK or what to change (P18-35 asked for this OK before the rest; the whole story is already rewritten to the same method); then read a few stage scenes on the phone at 390x844 and 844x390.",
+      "P12-04 (2026-11-09): on an iPhone (Safari) run BREAKPOINT.selfTest(\"CSP under WebRTC\") or the full self-test: the WebRTC loopback test must pass (Playwright WebKit on Windows has no RTCPeerConnection, so Safari is untested).",
+      "P18-10 (2026-11-09): on the phone, look at the fighter select cards and a fight: every preset should be recognisable by its added detail (Appendix C P18-10 table).",
+      "P13-02 (2026-11-09): on an Android phone feel the touch vibration (hits taken, throws taken, the KO; 20 ms on Reduced, none on Off); listen to the low-health heartbeat and the muffled music in a real mix; at phone size look at the KO finisher punch-in, bruises, dust, sweat sheen and the swinging lamps (Dojo, Subway, Garage two-rod lights).",
+      "P12-01 (2026-11-09): on iPhone Safari and desktop Safari run the self-test and confirm \"Online loopback\" and \"CSP under WebRTC\" pass, not skip. Two devices on one Wi-Fi: iPhone host with a Windows Chrome guest, Android Chrome host with an iPhone guest, a Firefox host with an iPhone or Android guest; note the code length (140 to 240 characters expected), whether the messenger changes the text, and the time to \"Connected\". Real mDNS across devices on a router (and on a phone hotspot if it fails). QR: Chrome on Android Show QR to Scan; desktop Show QR read by the iPhone Camera and Google Lens. A 60 s late answer between two Chrome devices, and with a Safari guest. Airplane mode: Host a game says \"No network address was found\" after about 3 s.",
+      "P12-02 (2026-11-10, needs P12-06 to connect real devices): a 10-minute online 1v1 between two real devices on the same LAN: no \"Waiting\" text, no \"Out of sync\", the same score on both screens at the end; then turn one device's Wi-Fi off for 12 s: \"Waiting for P2...\" shows after half a second and the other side wins after 10 s.",
+      "P18-28/29 (2026-11-10): after P18-29 lands, listen on a phone speaker and on headphones: hits, slams and landings audible on the phone speaker, no clipping in an 8-fighter brawl, footsteps and whooshes heard under the hits, the music not masking hits.",
+      "P12-03 / P12-07 (2026-11-10, needs real devices on one Wi-Fi or one phone hotspot, all the same kind of browser): host plus three guests in a 4-person brawl for 5 minutes with no \"Out of sync\"; an online Tournament where a guest wins a bracket fight (that guest sees Victory, the others \"X wins\"); a guest closes its tab on the results screen (\"Player N left.\" on the host, Rematch says why); mix a Chrome and a Firefox device: Start stays off with the same-browser text; read the limits note on the first Online screen on a phone.",
+      "P18-31 (2026-11-10): on a phone (portrait and landscape) look at the new level colours and shadows on the Warehouse dock and the Rooftop, the wall dressing on each level, the hit words in a busy brawl (stacked, never over the top bar) and the grouped controls and Versus cards in landscape; the text outline on the level line is readable.",
+      "P18-62 (2026-11-13): as a Sway fighter (MARA, or any style with a Sway default) hold Defend on each device (the Defend touch button, the pad's Defend button, the Defend key): the fighter should lean back a little (the ready pose), walk slower, and slip each strike that comes with no tap; the stamina bar should drop by 5 to 8 per strike and the fighter should be stunned (a guard break) when the bar cannot pay one; a tap just before a hit should still give the PERFECT ring. In Training the DEFEND line should read the six forms and the DEFENCE line should show `cooldown n` for 30 ticks after a defence starts. Say which of these is hard to see or to feel on a small screen.",
+      "BP-P19-05 (wall splat and air grab, REFERENCE-breakpoint.md Appendix C 'P19-04 wall splat, juggle scale, wall spring and air grab, decided' (main 2d3a63f), section 6): in a Free Fight on a phone, upright and sideways, back the CPU against a wall and land a Heavy Kick: see the foe held for about a second at the wall with the WALL SLAM pop-up, and land one jab in it; with a gamepad and a keyboard the same (nothing is new to press). Launch with a Heavy Uppercut and press Grapple at once: see the air throw, and one with the stick toward a wall pin the foe. Say whether the second at the wall feels too long or too short and whether the pinned pose reads on a small screen."
+    ],
+    "rules": [
+      "Inspect the existing implementation before modifying files.",
+      "Prefer existing abstractions, components, and dependencies.",
+      "Implement the smallest complete change satisfying all requirements.",
+      "Follow existing error-handling, asynchronous programming, and dependency-injection conventions where applicable.",
+      "Avoid speculative functionality and unsupported assumptions.",
+      "Avoid unnecessary abstractions and complexity.",
+      "Keep changes directly related to the task objective."
+    ]
+  },
+  "acceptance_criteria": [
+    {
+      "id": "AC-001",
+      "requirement_ids": [
+        "FR-001"
+      ],
+      "description": "each device row and each line passes or has a recorded known issue; a failure becomes a fix task added at the end of this stage, and a fix there updates the texts and bumps `VERSION` again (P16-04).",
+      "verification_method": "manual_verification"
+    },
+    {
+      "id": "AC-002",
+      "requirement_ids": [
+        "FR-001"
+      ],
+      "description": "(BP-P19-12 online rooms) two phones on DIFFERENT networks (one on mobile data) join by the 5-character room code and by the shared link and play a match; a gamepad types a code; Share from a phone; a friend switched to a chat app while the host shares the code still joins; on the itch.io page too; an iPhone (Safari) and an Android phone as guests; a phone scans the host screen QR of the join link; the host phone goes to the background for a few seconds and the friend still joins; the help text about public addresses read once",
+      "verification_method": "manual"
+    }
+  ],
+  "validation": {
+    "commands": [
+      {
+        "command": "cd /c/Users/GS/AppData/Local/Temp/claude/bp6 && node extract.js \"C:/Users/GS/Desktop/Dev/HTML Games/Beat Em Up/breakpoint.html\" /tmp/claude/bpXX/x-out.js && BP_FILTER=\"<regex>\" timeout 900 node harness.js /tmp/claude/bpXX/x-out.js",
+        "purpose": "Fast headless self-test run (temp harness; if the folder is gone, recreate it: extract.js pulls the inline script, harness.js stubs the DOM and runs SelfTest, or use the browser run below). BP_FILTER is a regex without parentheses. A full run expects exactly 17 failures (16 'needs the main menu', 1 'blank faces').",
+        "required": false
+      },
+      {
+        "command": "preview_start {name:\"games\"} then Playwright: viewport 1280x720, goto http://localhost:8765/Beat%20Em%20Up/breakpoint.html?nocache=<new value>, wait 2500 ms, await window.BREAKPOINT.selfTest()",
+        "purpose": "Full browser self-test from the main menu; last run 497/497 passed, 0 skipped. Check the test count grew after adding tests (route breakpoint.html and breakpoint-tests.js with page.route if a stale cache shows). Close the browser and stop the preview server afterwards.",
+        "required": true
+      },
+      {
+        "command": "node -e \"const b=require('fs').readFileSync('C:/Users/GS/Desktop/Dev/HTML Games/Beat Em Up/breakpoint.html');console.log(Buffer.byteLength(b.toString('utf8').replace(/\\r\\n/g,'\\n')))\"",
+        "purpose": "Size in LF bytes with the BOM counted; must stay at or below 4000000.",
+        "required": true
+      }
+    ],
+    "checks": [
+      "Verify every functional requirement.",
+      "Verify every applicable non-functional requirement.",
+      "Verify all applicable business rules.",
+      "Verify every acceptance criterion.",
+      "Run relevant existing and newly added tests.",
+      "Verify that existing behavior has not regressed.",
+      "Inspect the final Git diff for unrelated modifications."
+    ],
+    "existing_test_failures": "Identify pre-existing failures separately from failures introduced by the implementation. Never conceal, ignore, or weaken failing tests.",
+    "unavailable_checks": "Report every required check that cannot be executed and explain why.",
+    "expected_result": "all_required_checks_pass"
+  },
+  "execution": {
+    "workflow": [
+      {
+        "step": "inspect",
+        "action": "Inspect repository structure, Git status, relevant files, project configuration, existing implementation, and tests."
+      },
+      {
+        "step": "analyze",
+        "action": "Identify requirements, business rules, dependencies, constraints, and potential edge cases."
+      },
+      {
+        "step": "plan",
+        "action": "Determine the smallest implementation satisfying the objective and acceptance criteria."
+      },
+      {
+        "step": "implement",
+        "action": "Implement the required changes while respecting repository conventions and scope boundaries."
+      },
+      {
+        "step": "test",
+        "action": "Add or update relevant tests and execute required validation commands."
+      },
+      {
+        "step": "verify",
+        "action": "Verify acceptance criteria, inspect the final diff, and distinguish new failures from pre-existing failures."
+      },
+      {
+        "step": "report",
+        "action": "Produce the required structured execution report with verification evidence."
+      }
+    ],
+    "failure_handling": {
+      "ambiguity_policy": "Use explicit requirements and repository evidence. Do not invent requirements. Report unresolved material ambiguities that prevent correct implementation.",
+      "preserve_existing_changes": true,
+      "inspect_errors_before_retrying": true,
+      "do_not_silently_skip_failed_checks": true,
+      "stop_on_unrecoverable_errors": true,
+      "stop_on_unavoidable_scope_violations": true,
+      "report_blockers": true,
+      "retry_policy": {
+        "max_attempts": 3,
+        "require_error_analysis_before_retry": true,
+        "prevent_identical_retries": true,
+        "preserve_attempt_history": true
+      }
+    }
+  },
+  "output": {
+    "format": "json",
+    "required_fields": {
+      "status": "completed",
+      "summary": "{{implementation_summary}}",
+      "modified_files": [
+        {
+          "path": "{{modified_file_path}}",
+          "change": "{{file_change_description}}"
+        }
+      ],
+      "acceptance_criteria_results": [
+        {
+          "criterion_id": "AC-001",
+          "status": "not_verified",
+          "evidence": "{{verification_evidence}}"
+        }
+      ],
+      "validation_results": [
+        {
+          "command": "{{executed_command}}",
+          "status": "not_executed",
+          "exit_code": null,
+          "details": "{{execution_details}}"
+        }
+      ],
+      "unresolved_issues": [
+        "{{unresolved_issue}}"
+      ],
+      "human_intervention": {
+        "required": false,
+        "reason": null,
+        "action_required": null,
+        "resume_condition": null
+      },
+      "execution_metadata": {
+        "attempt_count": 0,
+        "started_at": null,
+        "completed_at": null,
+        "base_commit": null,
+        "completion_commit": null,
+        "branch": null
+      }
+    },
+    "reporting_rules": [
+      "Return valid JSON without additional Markdown formatting.",
+      "Report only changes and results supported by actual execution evidence.",
+      "Never claim that a command, build, or test succeeded unless it was executed successfully.",
+      "Distinguish completed, blocked, and failed execution.",
+      "Report every failed or unexecuted required validation.",
+      "Identify pre-existing failures separately from implementation failures.",
+      "Include evidence for every acceptance criterion.",
+      "Do not omit unresolved issues.",
+      "Do not claim completion when mandatory acceptance criteria remain unsatisfied.",
+      "Update execution tracking using actual execution events.",
+      "Preserve execution evidence across retries and resumptions.",
+      "Never fabricate Git commits, timestamps, test results, or modified files.",
+      "Identify human intervention requirements explicitly.",
+      "Return null for unavailable metadata rather than inventing values."
+    ],
+    "status_definitions": {
+      "completed": "All mandatory requirements and acceptance criteria are satisfied, and all required validation checks pass.",
+      "blocked": "Execution cannot be completed because of an unresolved essential ambiguity, unavailable dependency, external blocker, or required human intervention.",
+      "failed": "Implementation or required validation failed and the task cannot be considered complete."
+    }
+  }
+}

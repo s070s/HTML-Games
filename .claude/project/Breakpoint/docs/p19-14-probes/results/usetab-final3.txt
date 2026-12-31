@@ -1,0 +1,31 @@
+**Use per difficulty** (mean over the 16 styles; per fight minute of the style fighter; 30 fights a cell against KAI, BRUTUS and YUKI, 20 s rounds)
+
+| Level | strike starts a min | charges set a min | released level 1 | released level 2 | delayed moves a min | delayed share of strike starts % | charged hits (total) | delayed hits (total) | cancels |
+|---|---|---|---|---|---|---|---|---|---|
+| easy | 14.6 | 0.00 | 0.00 | 0.00 | 0.00 | 0.0 | 0 | 0 | 0 |
+| normal | 42.7 | 0.00 | 0.00 | 0.00 | 0.26 | 0.6 | 0 | 11 | 0 |
+| hard | 81.7 | 0.00 | 0.00 | 0.00 | 0.00 | 0.0 | 0 | 0 | 0 |
+| expert | 78.2 | 0.00 | 0.00 | 0.00 | 0.00 | 0.0 | 0 | 0 | 0 |
+
+**Use per style** (a fight minute: charges set / released (level 1 + level 2) / delayed moves; Normal, Hard, Expert; Easy plays none of them)
+
+| Style | Normal | Hard | Expert |
+|---|---|---|---|
+| boxer | 0 / 0.00 / 0.14 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| kickboxer | 0 / 0.00 / 0.4 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| karateka | 0 / 0.00 / 0.14 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| wrestler | 0 / 0.00 / 0 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| judoka | 0 / 0.00 / 0.51 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| brawler | 0 / 0.00 / 0.66 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| capoeira | 0 / 0.00 / 0 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| wingchun | 0 / 0.00 / 0.13 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| muaythai | 0 / 0.00 / 0.27 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| taekwondo | 0 / 0.00 / 0.41 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| sambo | 0 / 0.00 / 0.25 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| bjj | 0 / 0.00 / 0.14 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| hapkido | 0 / 0.00 / 0.14 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| kali | 0 / 0.00 / 0.37 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| kravmaga | 0 / 0.00 / 0.52 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+| mma | 0 / 0.00 / 0 | 0 / 0.00 / 0 | 0 / 0.00 / 0 |
+
+Styles that played no new move at all in their 30 fights: Easy 16 of 16 (by rule), Normal wrestler, capoeira, mma, Hard 16 of 16, Expert 16 of 16.

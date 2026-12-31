@@ -1,0 +1,20 @@
+| Style | pooled win % at Normal (today > candidate) | change |
+|---|---|---|
+| boxer | 44.7 > 44.3 | -0.4 |
+| kickboxer | 49.7 > 48.0 | -1.7 |
+| karateka | 44.0 > 44.7 | +0.7 |
+| wrestler | 45.0 > 46.7 | +1.7 |
+| judoka | 41.0 > 40.7 | -0.3 |
+| brawler | 51.0 > 47.7 | -3.3 |
+| capoeira | 54.3 > 52.3 | -2.0 |
+| wingchun | 49.0 > 54.7 | +5.7 |
+| muaythai | 54.0 > 52.3 | -1.7 |
+| taekwondo | 46.7 > 46.3 | -0.4 |
+| sambo | 62.3 > 61.3 | -1.0 |
+| bjj | 49.7 > 50.7 | +1.0 |
+| hapkido | 56.0 > 59.7 | +3.7 |
+| kali | 45.3 > 44.3 | -1.0 |
+| kravmaga | 53.3 > 52.7 | -0.6 |
+| mma | 54.0 > 53.7 | -0.3 |
+
+N = 20 games a pair, seeds 5001 to 5020, band 35 to 65. Styles outside the band after the change (*): none; today: none. Largest change: wingchun +5.7; styles that moved by more than 6 points (two standard deviations of the screen): none. Pairs whose rate is the same in both screens: 35 of 136.

@@ -1,0 +1,3 @@
+== FBa   (Press: under25 5-15 | Mash: under25 >=50 and dps below Press)
+fight  diff    | Press: low%  empty% dps  win% len(s) avg%  perf | Mash: low%  empty% dps  win% len(s) avg%  | P ok  M ok  dps ok
+DONE-FBa

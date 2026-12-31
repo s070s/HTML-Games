@@ -1,0 +1,4 @@
+{"tag":"stress3-1","a":"kai","b":"kai","diff":"hard","from":1,"seeds":200,"seat0":93,"seat1":107,"draws":0,"meanSeconds":39}
+{"tag":"stress3-1","a":"kai","b":"kai_sway","diff":"hard","from":1,"seeds":200,"seat0":43,"seat1":157,"draws":0,"meanSeconds":35}
+{"tag":"stress3-1","a":"kai_sway","b":"kai","diff":"hard","from":1,"seeds":200,"seat0":155,"seat1":45,"draws":0,"meanSeconds":34.3}
+{"tag":"stress3-1","a":"kai_sway","b":"kai_sway","diff":"hard","from":1,"seeds":200,"seat0":95,"seat1":105,"draws":0,"meanSeconds":32.9}

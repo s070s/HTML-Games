@@ -1,0 +1,40 @@
+MISMATCH kickboxer KK hold 13 foe 1.3 
+  base a1:0:teep,s1:114.2000,h10:0:teep:5.7,a16:0:roundhouse,s16:105.6000,h28:0:roundhouse:11.9|120.00 
+  cand a1:0:teep,s1:114.2000,h10:0:teep:5.7,a16:0:roundhouse,s16:105.6000,C28:KK,h29:0:roundhouse:11.9|120.00
+MISMATCH kickboxer KK hold 13 foe 1 
+  base a1:0:teep,s1:114.2000,h10:0:teep:5.7,a16:0:roundhouse,s16:105.6000,h28:0:roundhouse:11.9|120.00 
+  cand a1:0:teep,s1:114.2000,h10:0:teep:5.7,a16:0:roundhouse,s16:105.6000,C28:KK,h29:0:roundhouse:11.9|120.00
+MISMATCH kickboxer KK hold 14 foe 1.3 
+  base a1:0:teep,s1:114.2000,h10:0:teep:5.7,a17:0:roundhouse,s17:105.6000,h29:0:roundhouse:11.9|120.00 
+  cand a1:0:teep,s1:114.2000,h10:0:teep:5.7,a17:0:roundhouse,s17:105.6000,C29:KK,h31:0:roundhouse:11.9|120.00
+MISMATCH kickboxer KK hold 14 foe 1 
+  base a1:0:teep,s1:114.2000,h10:0:teep:5.7,a17:0:roundhouse,s17:105.6000,h29:0:roundhouse:11.9|120.00 
+  cand a1:0:teep,s1:114.2000,h10:0:teep:5.7,a17:0:roundhouse,s17:105.6000,C29:KK,h31:0:roundhouse:11.9|120.00
+MISMATCH kickboxer PPP hold 14 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8,a17:0:cross,s17:109.5600,h26:0:cross:7.6,a33:0:hook,s33:101.2800,h46:0:hook:13|120.00 
+  cand a1:0:jab,s1:116.5000,h7:0:jab:4.8,a17:0:cross,s17:109.5600,h26:0:cross:7.6,a33:0:hook,s33:101.2800,C46:PPP,h47:0:hook:13|120.00
+MISMATCH kickboxer PPP hold 14 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8,a17:0:cross,s17:109.5600,h26:0:cross:7.6,a33:0:hook,s33:101.2800,h46:0:hook:13|120.00 
+  cand a1:0:jab,s1:116.5000,h7:0:jab:4.8,a17:0:cross,s17:109.5600,h26:0:cross:7.6,a33:0:hook,s33:101.2800,C46:PPP,h47:0:hook:13|120.00
+MISMATCH kickboxer PKP hold 14 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8,a17:0:switch_kick,s17:105.6000,h27:0:switch_kick:9.5,a34:0:backfist,s34:109.5600,h46:0:backfist:7.8|120.00 
+  cand a1:0:jab,s1:116.5000,h7:0:jab:4.8,a17:0:switch_kick,s17:105.6000,h27:0:switch_kick:9.5,a34:0:backfist,s34:109.5600,C46:PKP,h47:0:backfist:7.8|120.00
+MISMATCH kickboxer PKP hold 14 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8,a17:0:switch_kick,s17:105.6000,h27:0:switch_kick:9.5,a34:0:backfist,s34:109.5600,h46:0:backfist:7.8|120.00 
+  cand a1:0:jab,s1:116.5000,h7:0:jab:4.8,a17:0:switch_kick,s17:105.6000,h27:0:switch_kick:9.5,a34:0:backfist,s34:109.5600,C46:PKP,h47:0:backfist:7.8|120.00
+MISMATCH kickboxer KKP hold 13 foe 1.3 
+  base a1:0:teep,s1:114.2000,h10:0:teep:5.7,a16:0:roundhouse,s16:105.6000,h28:0:roundhouse:11.9,a35:0:power_jab,s35:101.2800,h45:0:power_jab:7.9|120.00 
+  cand a1:0:teep,s1:114.2000,h10:0:teep:5.7,a16:0:roundhouse,s16:105.6000,C28:KK,h29:0:roundhouse:11.9,a36:0:power_jab,s36:101.2800,h46:0:power_jab:7.9|120.00
+MISMATCH kickboxer KKP hold 13 foe 1 
+  base a1:0:teep,s1:114.2000,h10:0:teep:5.7,a16:0:roundhouse,s16:105.6000,h28:0:roundhouse:11.9,a35:0:power_jab,s35:101.2800,h45:0:power_jab:7.9|120.00 
+  cand a1:0:teep,s1:114.2000,h10:0:teep:5.7,a16:0:roundhouse,s16:105.6000,C28:KK,h29:0:roundhouse:11.9,a36:0:power_jab,s36:101.2800,h46:0:power_jab:7.9|120.00
+MISMATCH kickboxer KKP hold 14 foe 1.3 
+  base a1:0:teep,s1:114.2000,h10:0:teep:5.7,a17:0:roundhouse,s17:105.6000,h29:0:roundhouse:11.9,a36:0:power_jab,s36:101.2800,h46:0:power_jab:7.9|120.00 
+  cand a1:0:teep,s1:114.2000,h10:0:teep:5.7,a17:0:roundhouse,s17:105.6000,C29:KK,h31:0:roundhouse:11.9,a38:0:power_jab,s38:101.2800,h48:0:power_jab:7.9|120.00
+MISMATCH kickboxer KKP hold 14 foe 1 
+  base a1:0:teep,s1:114.2000,h10:0:teep:5.7,a17:0:roundhouse,s17:105.6000,h29:0:roundhouse:11.9,a36:0:power_jab,s36:101.2800,h46:0:power_jab:7.9|120.00 
+  cand a1:0:teep,s1:114.2000,h10:0:teep:5.7,a17:0:roundhouse,s17:105.6000,C29:KK,h31:0:roundhouse:11.9,a38:0:power_jab,s38:101.2800,h48:0:power_jab:7.9|120.00
+per hold (ticks): runs / differ from base / charged in cand / charged in base {"1":[48,0,0,0],"2":[48,0,0,0],"3":[48,0,0,0],"4":[48,0,0,0],"5":[48,0,0,0],"6":[48,0,0,0],"7":[48,0,0,0],"8":[48,0,0,0],"9":[48,0,0,0],"10":[48,0,0,0],"11":[48,0,0,0],"12":[48,0,0,0],"13":[48,6,6,0],"14":[48,10,12,2]}
+earliest hold that differs, by position: {"13":["kickboxer KK","kickboxer KKP","kickboxer KKK"],"14":["kickboxer PPP","kickboxer PKP"]}
+tap check: 672 runs, mismatches 16 runs that charged 18
+runs where a step before the last press charged: 8 kickboxer KKP, kickboxer KKK

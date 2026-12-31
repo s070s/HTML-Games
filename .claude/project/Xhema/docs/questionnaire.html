@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xhema Design Questionnaire</title>
+<meta name="claude:search" content="A tickable design questionnaire for an abstract conveyor-belt combination puzzle game for phones. The reader picks one or more options per question across groups such as parts, flipping, combination rules, conveyors, scoring, progression, economy, in-app purchases and ads, with recommended options marked. It looks like a factory spec sheet under a yellow band of three moving belts, and works like a survey or game design checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday working form, brisk and tidy
+   IDEA a factory spec sheet clipped under the conveyor it specifies
+   PICTURE three dark belts carrying coloured tiles, wrapping at the edges, moving in different directions
+   COLOUR hazard yellow band, white sheet, charcoal ink, signal red-orange for Recommended
+   TYPE Rubik 700 titles, Rubik 400 text
+   LAYOUT yellow band with title and belts; sticky progress bar; group row; one calm column of question cards */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121318);--ink:light-dark(#16181d,#eceef2);--soft:light-dark(#5b6170,#a3a8b5);--line:light-dark(#e3e4e8,#2a2d36);--card:light-dark(#fafafa,#191b22);--yel:#ffc83d;--belt:#23262e;--rec:light-dark(#d93a1f,#ff7a5c);--on:light-dark(#16181d,#ffc83d);--onink:light-dark(#ffffff,#16181d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+.top{background:var(--yel);color:#16181d;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:center;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.top h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+.top p{margin:0;max-width:34em}
+.belts{width:100%;height:190px;display:block}
+.mv{animation:slide 9s linear infinite}
+.mv.r{animation-direction:reverse;animation-duration:7s}
+.mv.s{animation-duration:12s}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-420px)}}
+@media(prefers-reduced-motion:reduce){.mv{animation:none}}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.meter{flex:1 1 200px;display:flex;align-items:center;gap:10px}
+.track{flex:1;height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.fill{height:100%;width:0;background:var(--rec);transition:width .2s}
+.count{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.main{background:var(--on);color:var(--onink);border-color:var(--on);font-weight:500}
+button:focus-visible,.op input:focus-visible+span{outline:3px solid var(--rec);outline-offset:2px}
+.status{font-size:13px;color:var(--soft);flex-basis:100%}
+.nav{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--line)}
+.nav a{flex:none;font-size:14px;color:var(--ink);text-decoration:none;padding:6px 10px;border-radius:8px;border:1px solid var(--line);white-space:nowrap}
+.nav a.done{background:var(--on);color:var(--onink);border-color:var(--on)}
+main{max-width:900px;margin:0 auto;padding:0 max(4vw,16px) 64px}
+.grp{padding-top:36px}
+.grp h2{font-size:26px;line-height:1.1;margin:0 0 4px}
+.gc{margin:0 0 14px;color:var(--soft);font-size:14px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.q.ok{border-color:color-mix(in srgb,var(--rec) 40%,var(--line))}
+.qh{display:flex;gap:10px;align-items:baseline}
+.qn{font-weight:700;color:var(--rec);flex:none;min-width:2.4em}
+.qh p{margin:0;font-weight:500;flex:1}
+.qk{flex:none;font-size:13px;color:var(--soft);white-space:nowrap}
+.ops{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.op{position:relative;display:inline-flex}
+.op input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.op span{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid var(--line);background:var(--bg);font-size:15px;line-height:1.3}
+.op input:checked+span{background:var(--on);color:var(--onink);border-color:var(--on)}
+.op b{font-size:12px;font-weight:500;color:var(--rec);border:1px solid currentColor;border-radius:6px;padding:0 5px;white-space:nowrap}
+.op input:checked+span b{color:var(--onink)}
+details{margin-top:6px;font-size:14px}
+summary{cursor:pointer;color:var(--soft);min-height:32px;display:flex;align-items:center}
+.note{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin-top:6px}
+textarea.note{min-height:120px;resize:vertical}
+.out{display:none;margin-top:16px}
+.out.show{display:block}
+.small{font-size:13px;color:var(--soft)}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}.belts{height:150px}.qh{flex-wrap:wrap}.qk{flex-basis:100%;padding-left:3.4em}}
+@media(max-width:600px){html{scroll-padding-top:150px}.bar{gap:8px}.btns{width:100%;flex-wrap:nowrap;gap:6px}.btns button{flex:1 1 auto;padding:0 8px;font-size:14px}.status{font-size:12px}}
+</style>
+</head>
+<body>
+<header class="top">
+<div>
+<h1>Xhema design questionnaire</h1>
+<p>Tick one option per question (or several where it says "pick any"). <b style="color:#b02a12">Rec</b> marks my recommendation. Add a note to any question to explain or give another answer. Your answers save as you go.</p>
+</div>
+<svg class="belts" viewBox="0 0 420 190" preserveAspectRatio="xMidYMid slice" aria-label="Three conveyor belts carrying coloured tiles in different directions" role="img">
+<defs>
+<g id="t0"><rect width="30" height="30" rx="5" fill="#e8452c"/><path d="M15 6v18M6 15h9" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>
+<g id="t1"><rect width="30" height="30" rx="5" fill="#2f7de1"/><path d="M15 6v18M15 15h9" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>
+<g id="t2"><rect width="30" height="30" rx="5" fill="#ffffff"/><path d="M6 15h18M15 15v9" stroke="#23262e" stroke-width="4" stroke-linecap="round"/></g>
+<g id="t3"><rect width="30" height="30" rx="5" fill="#7b4fd6"/><circle cx="15" cy="15" r="6" fill="none" stroke="#fff" stroke-width="4"/></g>
+<g id="row"><use href="#t0" x="10"/><use href="#t2" x="70"/><use href="#t1" x="130"/><use href="#t3" x="190"/><use href="#t0" x="250"/><use href="#t1" x="310"/><use href="#t2" x="370"/></g>
+<clipPath id="c"><rect width="420" height="190"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<g id="belts"></g>
+</g>
+</svg>
+</header>
+
+<div class="bar">
+<div class="meter"><div class="track"><div class="fill" id="fill"></div></div><span class="count" id="count">0 of 0</span></div>
+<div class="btns">
+<button class="main" id="copy" type="button">Copy answers</button>
+<button id="rec" type="button">Fill rest with Rec</button>
+<button id="clear" type="button">Clear</button>
+</div>
+<div class="status" id="status">Loading saved answers…</div>
+</div>
+<nav class="nav" id="nav" aria-label="Question groups"></nav>
+
+<main>
+<div id="groups"></div>
+<section class="grp">
+<h2>Anything else</h2>
+<p class="gc">References, games you like the feel of, hard limits, budget, deadline.</p>
+<textarea class="note" id="gen" aria-label="Anything else"></textarea>
+<div class="out" id="out">
+<p class="small">If copying did not work, select this text and copy it, then paste it in the chat.</p>
+<textarea class="note" id="outText" readonly aria-label="Answers as text"></textarea>
+</div>
+</section>
+</main>
+
+<script>
+{
+const G=[
+['A','Concept and feel',[
+[0,'Who is the main player?','*Casual adults 25-55|Teens and young adults|Puzzle enthusiasts|Children under 13 (strict store limits on ads and IAP)'],
+[0,'Target session length?','*1-3 min per level|30-60 s|3-5 min|Endless runs only'],
+[0,'Pace?','Relaxed, no timers|*Mild pressure (moves or a soft timer)|Fast and frantic'],
+[0,'Visual mood?','*Minimal flat geometry|Neon glow|Soft pastel|Industrial factory|Hand-drawn'],
+[1,'Which feelings should it borrow?','*Merge satisfaction (things grow)|*Cascading chains|Spatial fitting|Rotation logic|Calm sorting'],
+[0,'Screen orientation?','*Portrait|Landscape|Both'],
+[0,'One-handed play?','*Yes, everything reachable by thumb|Not required']]],
+['B','Parts',[
+[0,'Part shape?','*Square tiles|Hexagons|Circles|Polyomino shapes (1-3 cells)|Abstract glyphs'],
+[1,'What tells parts apart?','*Colour|*Symbol or pattern|Shape|Number'],
+[0,'Distinct part types at the start?','3|*4|5|6 or more'],
+[0,'Most part types in late levels?','5|*6|8|10 or more'],
+[1,'Special parts?','*Wildcard|*Bomb (clears neighbours)|*Blocker (cannot combine)|*Multiplier|Locked (a combo frees it)|Frozen (needs two hits)'],
+[0,'Does a part\'s orientation matter?','*Yes: its edges carry connectors|Yes: it points an arrow|No'],
+[0,'How are new parts chosen?','Random, weighted|Fixed per level|*Handcrafted start, then seeded random'],
+[0,'How full are the belts?','Sparse, with gaps|*Medium|Packed, no gaps']]],
+['C','Axes and flipping',[
+[0,'What is an axis flip?','*Mirror the part horizontally or vertically|Rotate 90°|Both mirror and rotate|Move the part to the belt above or below'],
+[0,'Axes per part?','1|*2 (horizontal and vertical)|Depends on part type'],
+[0,'Flip gesture?','*Tap = horizontal, swipe = vertical|Tap cycles through states|Double tap|HUD buttons after selecting'],
+[0,'Flip while the belt moves?','*Yes|Only on a paused belt'],
+[0,'Flip limit?','*Unlimited|A move budget per level|Each flip costs points'],
+[0,'What does one flip affect?','*Only the touched part|The whole column across 3 belts|The whole belt'],
+[0,'A flip that completes a match combines at once?','*Yes, automatically|No, the player confirms']]],
+['D','Combination rules',[
+[0,'Core match rule?','*Edges must connect (like dominoes or pipes)|Same-colour group|Halves complete a pattern|Numbers reach a target|Shapes fit together'],
+[0,'Which neighbours can combine?','Along one belt|Across belts (a column)|*Both'],
+[0,'Parts per combination?','Exactly 2|Exactly 3|*3 or more, bigger scores more'],
+[0,'How is a combination triggered?','*Automatically when aligned|Tap to combine|Drag a part onto another'],
+[0,'Belt motion?','*Steps cell by cell (grid)|Smooth, snapping when aligned'],
+[0,'Belts out of step with each other?','*Combos count only while columns line up|All belts snap to a shared grid each tick'],
+[0,'Gap left after a combo rises?','*New parts spawn into it|The gap travels with the belt|Neighbours close the gap'],
+[0,'Failed combine attempt?','*Shake feedback, no penalty|Small score penalty|Nothing'],
+[0,'What does a raised combination look like?','*One merged shape|The original parts outlined as a group']]],
+['E','Conveyors',[
+[0,'Belt layout?','*Three horizontal rows|Three vertical columns|Three rings'],
+[0,'Cells visible per belt?','5|6|*7|8 or more'],
+[0,'Starting speed?','*Slow (about 1 cell per second)|Medium|Fast'],
+[0,'Speed during a level?','Constant|*Ramps up|Player controls it'],
+[1,'What changes a belt\'s direction?','*A timer|*Each combination|Random events|*A player button|Scripted per level'],
+[0,'Warning before a reversal?','*Yes, 1 s visual and sound telegraph|No'],
+[0,'Do belts reverse independently?','*Yes|Always together|Depends on the level'],
+[0,'Can the player stop a belt?','*Hold to pause one belt|Booster only|No'],
+[1,'Belt twists in later chapters?','Reverse arrows|*Speed pads|*Portals between belts|Holes|Locked cells']]],
+['F','Fixed layer and chaining',[
+[0,'Where is the fixed layer?','*Raised directly above the belts (overlay)|A separate board above|A separate board below'],
+[0,'Adjacency?','*4 neighbours (no diagonals)|8 neighbours|Hex neighbours'],
+[0,'What can chain with a raised combo?','*Belt parts passing next to it|Other raised combos|Both'],
+[0,'Chain rule?','*Same as on the belts|Looser (colour only)|Its own rules'],
+[0,'Chain trigger?','*Automatic|Player taps'],
+[0,'Fixed layer capacity?','*Limited: filling it is the pressure|Unlimited'],
+[0,'When the layer is full?','Level fails|Oldest piece drops, no points|*Big clear for a bonus, then a penalty'],
+[0,'What clears raised pieces?','*Being part of a chain (scores and clears)|Never|Boosters only']]],
+['G','Scoring',[
+[0,'Base points?','*Per part in the combo|Flat per combo'],
+[0,'Bigger combos?','*Grow faster than size (3=30, 4=60, 5=100)|Linear|No bonus'],
+[0,'Chain multiplier?','*x2, x3, x4 per chain step|Fixed bonus per step'],
+[0,'Bonus for quick successive combos?','*Yes|No'],
+[0,'Bonus for using few flips?','Yes|*No'],
+[0,'Leaderboards?','*Personal bests only|Online (needs a backend)|Friends only']]],
+['H','Levels, win and fail',[
+[0,'Main mode?','*Handcrafted levels with goals|Endless high score|Both from launch'],
+[1,'Win conditions?','*Reach a score|*Make N specific combos|*Clear blockers|Survive a time'],
+[0,'Level limit?','Moves|*Time|Both|None'],
+[1,'Fail conditions?','*Out of time or moves|*Fixed layer full'],
+[0,'Levels at launch?','60|*100|200 or more'],
+[0,'Levels per chapter?','10|*20|30'],
+[0,'Endless mode?','*Unlocks after chapter 1|From the start|Not at launch'],
+[0,'Difficulty?','*Fixed saw-tooth curve|Eases after repeated fails'],
+[0,'How are levels made?','*Handmade data files|Generator plus hand curation|A level editor tool first']]],
+['I','Controls and feel',[
+[0,'Haptics?','*Light on flip, strong on combo|Off by default'],
+[0,'Screen shake?','*Subtle, on big chains|None|Strong'],
+[0,'Slow motion on long chains?','*Yes|No'],
+[0,'Left-handed layout option?','*Yes|Not needed'],
+[0,'Pause?','*Anywhere, belts freeze|Only between levels']]],
+['J','Progression',[
+[0,'Level select?','*World map with chapters|Simple list'],
+[0,'Stars per level?','*3|None'],
+[0,'Star chests?','*Every 20 stars|No'],
+[0,'New mechanic introduced?','*Every chapter|Every 2 chapters'],
+[0,'Player XP level?','*Yes, a reward at each level-up|No'],
+[0,'Daily streak?','*Yes, with one grace day a week|Yes, strict|No'],
+[0,'Missions?','*3 daily + 1 weekly|Daily only|None'],
+[0,'Collection album (part skins, belt themes)?','*Yes|No'],
+[0,'Seasons?','*4-week season track|In a later update|No'],
+[0,'Weekly events?','*Yes|Later|No'],
+[0,'Push notifications?','*Opt-in, at most 1 per day|None']]],
+['K','Economy',[
+[0,'Currencies?','*Coins and gems|Coins only|Gems only'],
+[0,'Lives or energy?','*No lives (play freely)|5 lives, 1 back every 30 min'],
+[1,'Which boosters?','*Extra flip|*Slow belts|*Freeze belt|*Hint|*Undo|*Wildcard part'],
+[0,'Boosters before a level?','*Yes|In-level only'],
+[0,'Booster introduction?','*One new booster per chapter|All from the start'],
+[0,'Free gems for non-payers?','*A small trickle|None'],
+[0,'Continue after failing?','*Yes, for gems or a rewarded ad|No'],
+[0,'Cosmetic shop?','*Daily rotation|Fixed catalogue|None'],
+[0,'Can non-payers finish every level?','*Yes, just slower|No (store and fairness risk)']]],
+['L','In-app purchases',[
+[0,'IAP in the first release?','*Yes|In a later update'],
+[0,'Remove-ads purchase?','*Yes|No'],
+[0,'Starter pack?','*Once, at the chapter-3 difficulty step|From day 1|No'],
+[0,'Gem pack count?','3|*4|6'],
+[0,'Price range?','*0.99 to 19.99 EUR|Up to 49.99 EUR|Up to 99.99 EUR'],
+[0,'Season pass?','*One-off purchase per season|Auto-renewing subscription|No'],
+[0,'Booster bundles?','*Yes|No'],
+[0,'Spending reminder setting?','*Optional|None'],
+[0,'Purchase check?','*On the device via the store plugin|Server-side (needs a backend)']]],
+['M','Ads',[
+[0,'Ads?','*Rewarded only|Rewarded + interstitials|No ads'],
+[0,'Ad network?','*AdMob|AppLovin MAX|Unity Ads|Decide later'],
+[0,'Interstitial rule, if used?','*Every 3 levels, from level 10|Every 2 levels'],
+[0,'Banner ads?','*No|On the map only']]],
+['N','Art and audio',[
+[0,'Art source?','*Drawn in code (vector shapes)|I provide art|CC0 asset packs|Commissioned'],
+[0,'Colour palette?','*One per chapter|One for the whole game'],
+[0,'Music?','*Calm ambient loop|Upbeat|None'],
+[0,'Music source?','*CC0 or licensed tracks|Synthesized in code|I provide it'],
+[0,'Sound effects?','*Synthesized in code, pitch rising with chains|CC0 packs'],
+[0,'App icon?','*Drawn from the in-game shapes|I design it']]],
+['O','Accessibility and language',[
+[0,'Colour-blind support?','*Shapes and symbols always|Plus colour filter modes'],
+[0,'Speed assist?','*Slower-belts option, no penalty|With a score penalty|No'],
+[1,'Languages at launch?','*English|*Greek|Spanish|German|French'],
+[0,'Reduced-motion and text-size settings?','*Both|Neither']]],
+['P','Platform, data and legal',[
+[0,'Low-end target?','*2 GB RAM phone at 60 fps|30 fps is acceptable'],
+[0,'Offline play?','*Fully offline|Needs internet'],
+[0,'Saves?','*Local only at launch|Google Play Games cloud save|Own backend'],
+[0,'Backend?','*None at launch|Firebase free tier|Supabase free tier'],
+[0,'Analytics?','None|*Minimal, privacy-light|Firebase Analytics'],
+[0,'Crash reports?','*Sentry free tier|Firebase Crashlytics|None'],
+[0,'Age rating?','*Everyone (PEGI 3)|PEGI 7|Teen'],
+[0,'Privacy policy page?','*A free static page (for example on itch.io)|I have a website'],
+[0,'Web version?','*Free web demo on itch.io|No'],
+[0,'Store regions?','*Worldwide|EU only|Greece first'],
+[0,'Launch plan?','*Soft launch in one country, then global|Global on day 1']]],
+['Q','Process',[
+[0,'Play-test builds?','*A web link at each milestone|Android APK|Both'],
+[0,'Check-ins?','*After each phase|Only at the end'],
+[0,'Monetisation in the first playable?','Yes|*No, add it once the core is fun']]]
+];
+
+const Q=[];
+for(const [gid,title,qs] of G){qs.forEach((r,i)=>{const opts=r[2].split('|').map(t=>({rec:t[0]==='*',t:t.replace(/^\*/,'')}));Q.push({id:gid+(i+1),g:gid,multi:!!r[0],q:r[1],opts})})}
+const byId=Object.fromEntries(Q.map(x=>[x.id,x]));
+let st={a:{},n:{},gen:''};
+
+const $=id=>document.getElementById(id);
+const status=t=>{$('status').textContent=t};
+
+const beltsG=$('belts');
+beltsG.innerHTML=[0,1,2].map(i=>{const y=12+i*60;const cls=['mv','mv r','mv s'][i];return `<rect x="0" y="${y}" width="420" height="46" rx="8" fill="#23262e"/><g transform="translate(0 ${y+8})"><g class="${cls}"><use href="#row"/><use href="#row" x="420"/></g></g>`}).join('');
+
+$('nav').innerHTML=G.map(g=>`<a href="#g-${g[0]}" id="nv-${g[0]}">${g[0]} ${g[1]}</a>`).join('');
+$('groups').innerHTML=G.map(([gid,title,qs])=>`<section class="grp" id="g-${gid}"><h2>${gid}. ${title}</h2><p class="gc" id="gc-${gid}"></p><ol>${qs.map((_,i)=>{const x=byId[gid+(i+1)];return `<li class="q" id="q-${x.id}"><div class="qh"><span class="qn">${x.id}</span><p>${x.q}</p><span class="qk">${x.multi?'pick any':'pick one'}</span></div><div class="ops">${x.opts.map((o,k)=>`<label class="op"><input type="${x.multi?'checkbox':'radio'}" name="${x.id}" value="${k}" id="o-${x.id}-${k}"><span>${o.t}${o.rec?' <b>Rec</b>':''}</span></label>`).join('')}</div><details><summary>Note</summary><input class="note" id="n-${x.id}" aria-label="Note for ${x.id}" placeholder="Another answer, or why"></details></li>`}).join('')}</ol></section>`).join('');
+
+function paint(){
+  for(const x of Q){
+    const sel=st.a[x.id]||[];
+    x.opts.forEach((_,k)=>{$(`o-${x.id}-${k}`).checked=sel.includes(k)});
+    const n=$(`n-${x.id}`);n.value=st.n[x.id]||'';
+    if(n.value)n.closest('details').open=true;
+  }
+  $('gen').value=st.gen||'';
+  tally();
+}
+function tally(){
+  let done=0;
+  for(const x of Q){const ok=(st.a[x.id]||[]).length>0;$(`q-${x.id}`).classList.toggle('ok',ok);if(ok)done++}
+  $('count').textContent=`${done} of ${Q.length}`;
+  $('fill').style.width=(done/Q.length*100)+'%';
+  for(const [gid,,qs] of G){const d=qs.filter((_,i)=>(st.a[gid+(i+1)]||[]).length).length;$(`gc-${gid}`).textContent=`${d} of ${qs.length} answered`;$(`nv-${gid}`).classList.toggle('done',d===qs.length)}
+}
+
+// ---- saving: db when available, browser storage as a fallback ----
+const LS='xhema-questionnaire-v1';
+let db=null,ref=null,dbRead=false,saving=false,again=false,timer=0;
+const touched=new Set();
+try{const raw=localStorage.getItem(LS);if(raw){const d=JSON.parse(raw);if(d&&d.a)st={a:d.a||{},n:d.n||{},gen:d.gen||''}}}catch(e){}
+function saveLocal(){try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}}
+async function saveDb(){
+  if(!ref||!dbRead)return;
+  if(saving){again=true;return}
+  saving=true;status('Saving…');
+  try{await ref.set({a:st.a,n:st.n,gen:st.gen,updated:new Date().toLocaleString()});status('Saved. Claude can read these answers.')}
+  catch(e){status('Could not save online; kept in this browser. Use Copy answers to send them.')}
+  saving=false;if(again){again=false;saveDb()}
+}
+function changed(id){
+  if(id)touched.add(id);
+  saveLocal();tally();
+  clearTimeout(timer);timer=setTimeout(saveDb,1200);
+}
+
+document.addEventListener('change',e=>{
+  const t=e.target;if(!t.name||!byId[t.name])return;
+  const x=byId[t.name];
+  st.a[x.id]=x.opts.map((_,k)=>k).filter(k=>$(`o-${x.id}-${k}`).checked);
+  changed(x.id);
+});
+document.addEventListener('input',e=>{
+  const t=e.target;
+  if(t.id==='gen'){st.gen=t.value;changed('gen');return}
+  if(t.id&&t.id.startsWith('n-')){const id=t.id.slice(2);st.n[id]=t.value;changed('n:'+id)}
+});
+$('rec').addEventListener('click',()=>{
+  let filled=0;
+  for(const x of Q){if((st.a[x.id]||[]).length)continue;const r=x.opts.map((o,k)=>o.rec?k:-1).filter(k=>k>=0);if(r.length){st.a[x.id]=r;touched.add(x.id);filled++}}
+  paint();changed();status(filled?`Filled ${filled} unanswered questions with Rec. Your own picks were kept.`:'Every question already has an answer.');
+});
+let clearArmed=false;
+$('clear').addEventListener('click',()=>{
+  if(!clearArmed){clearArmed=true;$('clear').textContent='Sure?';setTimeout(()=>{clearArmed=false;$('clear').textContent='Clear'},4000);return}
+  clearArmed=false;$('clear').textContent='Clear';
+  for(const x of Q)touched.add(x.id);
+  st={a:{},n:{},gen:''};paint();changed();status('All answers cleared.');
+});
+function answersText(){
+  const rows=Q.map(x=>{const sel=(st.a[x.id]||[]).map(k=>x.opts[k].t);const r={id:x.id,q:x.q,a:sel};if(st.n[x.id])r.note=st.n[x.id];return r});
+  const done=rows.filter(r=>r.a.length).length;
+  return JSON.stringify({questionnaire:'Xhema design v1',answered:done,total:Q.length,answers:rows,anythingElse:st.gen||''},null,1);
+}
+$('copy').addEventListener('click',async()=>{
+  const text=answersText();
+  $('outText').value=text;
+  try{await navigator.clipboard.writeText(text);status('Copied. Paste it in the chat with Claude.')}
+  catch(e){$('out').classList.add('show');$('outText').focus();$('outText').select();status('Copy was blocked; the text is selected at the bottom of the page.')}
+});
+
+window.claude?.hot?.snapshot?.(()=>st);
+const start=d=>{if(d&&d.a)st={a:d.a,n:d.n||{},gen:d.gen||''};paint()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??null);
+
+(async()=>{
+  if(!window.claude?.use){status('Saved in this browser only. Use Copy answers to send them.');return}
+  const late=setTimeout(()=>{if(!dbRead)status('Online save is slow to answer; answers are kept in this browser meanwhile.')},10000);
+  try{
+    db=await window.claude.use('db');
+    if(!db){clearTimeout(late);status('Saved in this browser only. Use Copy answers to send them.');return}
+    ref=db.doc('answers/current');
+    const snap=await ref.get();
+    clearTimeout(late);
+    if(snap.exists){
+      const d=snap.data()||{};
+      const merged={a:{...(d.a||{})},n:{...(d.n||{})},gen:d.gen||''};
+      for(const id of touched){
+        if(id==='gen')merged.gen=st.gen;
+        else if(id.startsWith('n:')){const k=id.slice(2);merged.n[k]=st.n[k]||''}
+        else merged.a[id]=st.a[id]||[];
+      }
+      st=merged;paint();saveLocal();
+    }
+    dbRead=true;
+    if(touched.size)saveDb();else status(snap.exists?'Saved answers loaded.':'Ready. Answers save as you go.');
+  }catch(e){clearTimeout(late);status('Online save unavailable; kept in this browser. Use Copy answers to send them.')}
+})();
+}
+</script>
+</body>
+</html>

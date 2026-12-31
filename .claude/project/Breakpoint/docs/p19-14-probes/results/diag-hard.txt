@@ -1,0 +1,4 @@
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: exit 0 after 8.3 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-14-131621-20956-node.log
+{"difficulty":"hard","res":{"runs":192,"minutes":45.6,"diag":{"press":7417,"down":39,"chargePick":307,"chargeDown":0}}}

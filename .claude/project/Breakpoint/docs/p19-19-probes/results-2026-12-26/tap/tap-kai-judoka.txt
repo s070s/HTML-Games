@@ -1,0 +1,16 @@
+MISMATCH judoka KK hold 13 foe 1.3 
+  base a1:0:foot_sweep,s1:115.4000,h9:0:foot_sweep:5.7,a16:0:sweep,s16:99.3000,h28:0:sweep:10.8|120.00 
+  cand a1:0:foot_sweep,s1:115.4000,h9:0:foot_sweep:5.7,a16:0:sweep,s16:99.3000,C28:KK,h29:0:sweep:10.8|120.00
+MISMATCH judoka KK hold 13 foe 1 
+  base a1:0:foot_sweep,s1:115.4000,h9:0:foot_sweep:5.7,a16:0:sweep,s16:99.3000,h28:0:sweep:10.8|120.00 
+  cand a1:0:foot_sweep,s1:115.4000,h9:0:foot_sweep:5.7,a16:0:sweep,s16:99.3000,C28:KK,h29:0:sweep:10.8|120.00
+MISMATCH judoka KK hold 14 foe 1.3 
+  base a1:0:foot_sweep,s1:115.4000,h9:0:foot_sweep:5.7,a17:0:sweep,s17:99.3000,h29:0:sweep:10.8|120.00 
+  cand a1:0:foot_sweep,s1:115.4000,h9:0:foot_sweep:5.7,a17:0:sweep,s17:99.3000,C29:KK,h31:0:sweep:10.8|120.00
+MISMATCH judoka KK hold 14 foe 1 
+  base a1:0:foot_sweep,s1:115.4000,h9:0:foot_sweep:5.7,a17:0:sweep,s17:99.3000,h29:0:sweep:10.8|120.00 
+  cand a1:0:foot_sweep,s1:115.4000,h9:0:foot_sweep:5.7,a17:0:sweep,s17:99.3000,C29:KK,h31:0:sweep:10.8|120.00
+per hold (ticks): runs / differ from base / charged in cand / charged in base {"1":[36,0,0,0],"2":[36,0,0,0],"3":[36,0,0,0],"4":[36,0,0,0],"5":[36,0,0,0],"6":[36,0,0,0],"7":[36,0,0,0],"8":[36,0,0,0],"9":[36,0,0,0],"10":[36,0,0,0],"11":[36,0,0,0],"12":[36,0,0,0],"13":[36,2,2,0],"14":[36,2,4,2]}
+earliest hold that differs, by position: {"13":["judoka KK"]}
+tap check: 504 runs, mismatches 4 runs that charged 6
+runs where a step before the last press charged: 0 

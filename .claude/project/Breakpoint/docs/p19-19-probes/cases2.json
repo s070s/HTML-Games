@@ -1,0 +1,4 @@
+[
+ {"title":"kickboxer K, K held 30 (level 1 Round Kick), then K at t=75 inside the 48-tick window of the release","script":"if (t===1) it.kick=true; if (t===7) it.kick=true; if (t>=7 && t<37) it.kickHeld=true; if (t===75) it.kick=true;","ticks":140},
+ {"title":"kickboxer K, K held 70 (level 2), then K at t=85","script":"if (t===1) it.kick=true; if (t===7) it.kick=true; if (t>=7 && t<80) it.kickHeld=true; if (t===90) it.kick=true;","ticks":160}
+]

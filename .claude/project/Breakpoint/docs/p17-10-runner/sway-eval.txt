@@ -1,0 +1,48 @@
+((styleId, rowId, dirs, leads) => {
+  const SWAY_TIP_POINT = { LA: 9, RA: 12, LL: 15, RL: 18 }, SWAY_FOE_RADIUS = 0.34, SWAY_BACKSTEP = 0.3;
+  const clamp2 = (v, a, b) => Math.min(b, Math.max(a, v));
+  const scripted = (fn) => ({ think(f, opp, match, it) { clearIntent(it); fn(it, f, opp, match); return it; }, reset() {} });
+  const segmentDistance = (p, a, b) => {
+    const ab = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], ap = [p[0] - a[0], p[1] - a[1], p[2] - a[2]], len2 = ab[0] * ab[0] + ab[1] * ab[1] + ab[2] * ab[2];
+    const u = len2 > 0 ? clamp2((ap[0] * ab[0] + ap[1] * ab[1] + ap[2] * ab[2]) / len2, 0, 1) : 0;
+    return Math.hypot(a[0] + ab[0] * u - p[0], a[1] + ab[1] * u - p[1], a[2] + ab[2] * u - p[2]);
+  };
+  const id = 'swayeval_' + styleId;
+  ROSTER_BY_ID[id] = Object.assign({}, ROSTER_BY_ID.kai, { id, name: 'POSE', moveStyle: styleId, defense: 'sway' });
+  const mv = moveFor(styleId, rowId);
+  const run = (gap, pressTick, dir) => {
+    const m = new MatchSim({ mode: 'free', playerId: id, opponentId: id, countdown: false, timer: 0, seed: 1, items: false, hazards: false, evenDamage: true, difficulty: 'normal' });
+    m.controllers[0] = scripted((it, f, o, mm) => { if (mm.tick === 40) f.startAttack(mv); });
+    m.controllers[1] = scripted((it, f, o, mm) => { if (mm.tick === pressTick) { it.defend = true; it.side = dir; } });
+    const a = m.fighters[0], d = m.fighters[1];
+    a.x = -gap / 2; d.x = gap / 2; a.z = d.z = 0; a.prevX = a.x; d.prevX = d.x;
+    const ox = a.x, fx = a.fwdX, fz = a.fwdZ, at = (pts, i) => [(pts[i] - ox) * fx + pts[i + 2] * fz, -(pts[i] - ox) * fz + pts[i + 2] * fx, pts[i + 1]];
+    const rows = [];
+    for (let t = 0; t < 80; t++) {
+      m.step();
+      rows.push({ tick: m.tick, live: a.state === S.ATTACK && a.moveTick > a.mStartup && a.moveTick <= a.mStartup + a.mActive, attacking: a.state === S.ATTACK, swaying: d.state === S.SWAY, st: d.stateTicks, tip: at(a.pts, SWAY_TIP_POINT[mv.limb]), head: at(d.pts, 6), torso: at(d.pts, 3) });
+    }
+    const reach = a.stats.reach; m.dispose();
+    return { rows, reach };
+  };
+  const out = [];
+  try {
+    const rr = run(1.8, -1, 0), rest = rr.rows;
+    const peak = Math.max(...rest.filter((r) => r.attacking).map((r) => r.tip[0])), first = rest.find((r) => r.live);
+    const volumeGap = mv.reach * rr.reach + SWAY_FOE_RADIUS + mv.step - SWAY_BACKSTEP;
+    const planeGap = 1.8 + peak - rest[1].torso[0], gap = Math.min(planeGap, volumeGap);
+    out.push(styleId + ' ' + rowId + ' limb ' + mv.limb + ' reach ' + mv.reach + ' peak ' + peak.toFixed(2) + ' planeGap ' + planeGap.toFixed(2) + ' volumeGap ' + volumeGap.toFixed(2) + ' -> gap ' + gap.toFixed(2) + ' restTorsoX ' + rest[1].torso[0].toFixed(2));
+    for (const dir of dirs) for (const lead of leads) {
+      const r = run(gap, first.tick - lead, dir);
+      const rows = r.rows;
+      let line = 'dir ' + dir + ' lead ' + lead + ':';
+      for (let i = 1; i < rows.length; i++) {
+        const q = rows[i], prev = rows[i - 1];
+        if (!q.live || !q.swaying || q.st >= SWAY_IFRAME_TICKS) continue;
+        line += ' [t' + q.st + ' tip ' + q.tip.map((v) => v.toFixed(2)).join(',') + ' torso ' + q.torso.map((v) => v.toFixed(2)).join(',') + ' head ' + q.head.map((v) => v.toFixed(2)).join(',') + ' dT ' + segmentDistance(q.torso, prev.tip, q.tip).toFixed(2) + ' dH ' + segmentDistance(q.head, prev.tip, q.tip).toFixed(2) + ']';
+      }
+      out.push(line);
+    }
+  } finally { delete ROSTER_BY_ID[id]; }
+  return out.join('\n');
+})(STYLE, ROW, [0, 1, -1], [0, 11])

@@ -1,0 +1,2 @@
+heavy: exit 0 after 22.2 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-11-000510-11944-node.log
+grid r3-base-abA done

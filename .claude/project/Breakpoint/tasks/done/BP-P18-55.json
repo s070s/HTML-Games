@@ -1,0 +1,317 @@
+{
+  "schema_version": "2.0",
+  "task_id": "BP-P18-55",
+  "tracking": {
+    "project_id": "Breakpoint",
+    "execution_order": 1205,
+    "status": "done",
+    "owner_required": false,
+    "depends_on": [],
+    "blocked_by": [],
+    "human_intervention": {
+      "required": false,
+      "reason": null,
+      "action_required": null,
+      "resume_condition": null
+    },
+    "execution_history": {
+      "attempt_count": 0,
+      "max_attempts": 3,
+      "last_attempt_at": null,
+      "last_error": null,
+      "resume_note": "Merged 0d1d41b (docs): research Appendix B, spec Appendix C; open questions kept at the spec's defaults (pad shape names, stamina in Training only, trials without rewards, no Dummy list, no card previews)"
+    },
+    "git": {
+      "base_commit": "b923c72",
+      "completion_commit": "0d1d41b",
+      "branch": null
+    },
+    "timestamps": {
+      "created_at": "2026-11-10T00:11:57Z",
+      "updated_at": "2026-11-10T10:53:54Z",
+      "completed_at": "2026-11-10T10:53:54Z"
+    },
+    "done_date": "2026-11-10",
+    "done_commit": "0d1d41b"
+  },
+  "task": {
+    "title": "RESEARCH a move list system (Tekken, Virtua Fighter and others) and write a short spec for refactoring ours",
+    "objective": "Owner 2026-11-10: \"Search the web for official resources,specs / Provide a short spec on a moves list system for displaying combos like in tekken,virtua fighter / We will be using it as reference to refactor the existing system\". Owner answers 2026-11-10: the move list shows in the pause menu, in Training (command list, a demo of the move, combo trials) and on fighter select and the creator (a style's moves before picking it); inputs are drawn as device icons that switch with the device in use (keyboard keys, gamepad buttons, touch buttons); each move shows its name, input, hit level (high, mid, low), damage and a short note (for example launches, breaks guard), with frame data in Training only; the task gives a short spec and a separate implement task (BP-P18-56). Research how fighting games display their move lists and combos, from official sources, and write a short spec for Breakpoint's move list that BP-P18-56 refactors the current one to.",
+    "source": {
+      "type": "user_request",
+      "reference": "Owner messages of 2026-11-10 (quoted in the objective)"
+    }
+  },
+  "context": {
+    "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games",
+    "target_projects": [
+      "Beat Em Up/breakpoint.html",
+      "Beat Em Up/breakpoint-tests.js"
+    ],
+    "target_frameworks": [
+      "Single-file HTML5 game: vanilla JavaScript, WebGL (instanced meshes), Web Audio, no libraries, no build step"
+    ],
+    "sdk_version": null,
+    "background": "Breakpoint is a Modern Urban 3D fighting and brawler game in one HTML file (Beat Em Up/breakpoint.html, about 1.17 MB), played on touch, gamepad and keyboard. It has Arcade story, Survival, Training, Free Fight, Versus, Tournament and (planned) online modes, 32 preset fighters with distinct martial arts styles, a character creator and 8 levels. The simulation is a fixed 60 Hz tick with a seeded RNG so fights are replayable and, later, online-deterministic. 110 of 172 tasks are done; the open tasks follow the old tasklist's Path of 19 stages. The repo is the shared HTML Games repo (other games live in sibling folders and are not part of this project).",
+    "relevant_files": [],
+    "existing_components": []
+  },
+  "requirements": {
+    "functional": [
+      {
+        "id": "FR-001",
+        "description": "Research official sources first: the in-game Command List / Move List and Training mode descriptions of Tekken 7 and 8, Virtua Fighter 5 (Ultimate Showdown / R.E.V.O.), Street Fighter 6 and Soulcalibur VI (official game manuals, official websites and patch notes, the publishers' support pages), plus well-known community references for how they display moves (wikis, frame data sites). Write down for each: what a move entry shows, how inputs are written (text, icons, per device), how strings and combos are shown, hit levels, damage, frame data, properties, categories and filters, the demo / show-me playback, combo trials, and how the list adapts to the controller in use. Cite every source with its URL."
+      },
+      {
+        "id": "FR-002",
+        "description": "From that, write a short spec (one or two pages) of Breakpoint's move list system in its own design: the data model of a move entry (generated from the existing move tables: ATTACKS, the style rows, skins and strings, throws, holds and clinch of P17-10, items and weapons), the input notation drawn as device icons for keyboard, gamepad and touch (switching with the device in use; existing bindings and P17-06's no-clutter rule), how strings and combos are written, categories and order, the three places it appears (pause menu, Training with command list, a move demo and combo trials, fighter select and creator previews), the fields shown (name, input, hit level, damage, short note; frame data in Training only), navigation on keyboard, gamepad and touch, phone portrait and landscape layout, and accessibility (text size, colour plus shape for hit levels)."
+      },
+      {
+        "id": "FR-003",
+        "description": "Compare the spec with the current Move list (`breakpoint.html`, the Move list screen and the Training panel: `signature` pairs, the string rows) and list what the refactor in BP-P18-56 changes, keeps and removes, with the size and performance cost estimate."
+      },
+      {
+        "id": "FR-004",
+        "description": "Original work only: no names, art, icons or text copied from the reference games; the patterns are genre conventions."
+      }
+    ],
+    "non_functional": [],
+    "business_rules": []
+  },
+  "constraints": {
+    "scope": {
+      "in_scope": [
+        "Owner 2026-11-10: \"Search the web for official resources,specs / Provide a short spec on a moves list system for displaying combos like in tekken,virtua fighter / We will be using it as reference to refactor the existing system\". Owner answers 2026-11-10: the move list shows in the pause menu, in Training (command list, a demo of the move, combo trials) and on fighter select and the creator (a style's moves before picking it); inputs are drawn as device icons that switch with the device in use (keyboard keys, gamepad buttons, touch buttons); each move shows its name, input, hit level (high, mid, low), damage and a short note (for example launches, breaks guard), with frame data in Training only; the task gives a short spec and a separate implement task (BP-P18-56). Research how fighting games display their move lists and combos, from official sources, and write a short spec for Breakpoint's move list that BP-P18-56 refactors the current one to.",
+        "Research official sources first: the in-game Command List / Move List and Training mode descriptions of Tekken 7 and 8, Virtua Fighter 5 (Ultimate Showdown / R.E.V.O.), Street Fighter 6 and Soulcalibur VI (official game manuals, official websites and patch notes, the publishers' support pages), plus well-known community references for how they display moves (wikis, frame data sites). Write down for each: what a move entry shows, how inputs are written (text, icons, per device), how strings and combos are shown, hit levels, damage, frame data, properties, categories and filters, the demo / show-me playback, combo trials, and how the list adapts to the controller in use. Cite every source with its URL.",
+        "From that, write a short spec (one or two pages) of Breakpoint's move list system in its own design: the data model of a move entry (generated from the existing move tables: ATTACKS, the style rows, skins and strings, throws, holds and clinch of P17-10, items and weapons), the input notation drawn as device icons for keyboard, gamepad and touch (switching with the device in use; existing bindings and P17-06's no-clutter rule), how strings and combos are written, categories and order, the three places it appears (pause menu, Training with command list, a move demo and combo trials, fighter select and creator previews), the fields shown (name, input, hit level, damage, short note; frame data in Training only), navigation on keyboard, gamepad and touch, phone portrait and landscape layout, and accessibility (text size, colour plus shape for hit levels).",
+        "Compare the spec with the current Move list (`breakpoint.html`, the Move list screen and the Training panel: `signature` pairs, the string rows) and list what the refactor in BP-P18-56 changes, keeps and removes, with the size and performance cost estimate.",
+        "Original work only: no names, art, icons or text copied from the reference games; the patterns are genre conventions."
+      ],
+      "out_of_scope": [
+        "Changing game code: the spec only; the refactor is BP-P18-56.",
+        "Changing moves, frame data or balance: the list shows the existing tables."
+      ]
+    },
+    "technical": [
+      "Keep the game one single HTML file, as small as possible. Size budget 4,000,000 bytes (owner 2026-11-07; was 1,200,000) counted with LF line endings and the BOM; the file was 1,169,704 on 2026-11-05. Only when optimizing hits a wall may it split into several files under an itch.io zip (owner rule 2026-11-02).",
+      "Edit Beat Em Up/breakpoint.html (CRLF + BOM) and Beat Em Up/breakpoint-tests.js (CRLF, no BOM) only with the Edit tool or node scripts that keep \\r\\n with an exact-count replace. Never run sed -i on them.",
+      "No external dependencies, no build step. Plain ASCII in code, data and text where possible.",
+      "Fixed 60 Hz simulation (FIXED_DT = 1/60), seeded RNG (makeRng); no Math.random and no viewer setting inside the simulation (online determinism).",
+      "Theme: Modern Urban; no sci-fi, fantasy, magic or supernatural content.",
+      "Mobile first: every feature must work on touch, gamepad and keyboard, with no new on-screen buttons unless a DECIDE approves them. Phone width checks at 390x844 and 844x390.",
+      "Tips and tutorials show once only and are saved in Progress.",
+      "Self-tests live in breakpoint-tests.js; the game hands them internals through testApi(). A changed behaviour needs its self-test. Never skip, weaken or delete a test to pass.",
+      "Measure balance with BREAKPOINT.simulate (P0-06 runner) against the P14-01 targets; performance with BREAKPOINT.benchmark (P0-04 method: viewport 640x360, CPU throttle 4, quality low).",
+      "Never kill processes by image name (taskkill /IM, pkill node); stop only PIDs this session started. Do not write wait loops that poll tasklist for node."
+    ],
+    "dependencies": {
+      "allow_new_dependencies": false,
+      "allowed_packages": [],
+      "forbidden_packages": [
+        "any npm, CDN or external script or library in the game file"
+      ]
+    },
+    "file_operations": {
+      "allow_creation": true,
+      "allow_modification": true,
+      "allow_deletion": false,
+      "restricted_paths": [
+        "Handoff.txt (repo root, owner's own, untracked: never commit or touch)",
+        ".env*",
+        "ClassTimeKiller/",
+        "Mech Flight Sim/",
+        "Finger Lickin Music/"
+      ]
+    },
+    "repository_rules": [
+      "Preserve existing functionality and public contracts unless explicitly instructed otherwise.",
+      "Preserve all pre-existing uncommitted changes.",
+      "Do not overwrite unrelated user changes.",
+      "Follow existing architecture and coding conventions.",
+      "Avoid unrelated refactoring and modifications.",
+      "Do not weaken, remove, or modify tests merely to make validation pass."
+    ],
+    "additional": [
+      "Per batch: a Sonnet implementer agent (effort high), then an Opus reviewer (effort high); findings go back to the implementer; re-review until PASS; then a browser self-test (Chrome, Playwright), then tick, commit by path, push.",
+      "Owner rule: keep things balanced. Test browsers stay unmuted and are closed right after the check.",
+      "Owner device checks come last: a task finished in code with its self-tests is ticked, and what the owner must try on a phone, gamepad or browser is added to the P16-03 list (BP-P16-03), never left as a reason to keep a task open.",
+      "Usage stop (owner, 2026-11-04 16:18): stop cleanly before 75% of weekly usage (all models); it read 53% then and resets 2026-11-07 12:00 local. Check get_usage between batches.",
+      "Commits: no AI attribution; grep added lines for code hidden after // ; push with git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -q origin main only after the owner's go for the job (standing go after each checked batch was given by the owner on this program).",
+      "Never commit the owner's untracked Handoff.txt at the repo root."
+    ]
+  },
+  "implementation": {
+    "guidance": [
+      "Write the research into Appendix B (with every source URL) and the spec into Appendix C of Beat Em Up/REFERENCE-breakpoint.md, short: the spec is a reference for the refactor, not a design essay.",
+      "Read the P17-10 style tables (moves, skins, strings, throws, holds, clinch) from main; if P17-10 has not landed yet, read its branch `bp-p17-10-styles` so the data model fits the new tables."
+    ],
+    "rules": [
+      "Inspect the existing implementation before modifying files.",
+      "Prefer existing abstractions, components, and dependencies.",
+      "Implement the smallest complete change satisfying all requirements.",
+      "Follow existing error-handling, asynchronous programming, and dependency-injection conventions where applicable.",
+      "Avoid speculative functionality and unsupported assumptions.",
+      "Avoid unnecessary abstractions and complexity.",
+      "Keep changes directly related to the task objective."
+    ]
+  },
+  "acceptance_criteria": [
+    {
+      "id": "AC-001",
+      "requirement_ids": [
+        "FR-001"
+      ],
+      "description": "Appendix B lists each reference game's move list and combo display with official sources cited by URL (community references marked as such).",
+      "verification_method": "manual_review"
+    },
+    {
+      "id": "AC-002",
+      "requirement_ids": [
+        "FR-002",
+        "FR-003",
+        "FR-004"
+      ],
+      "description": "Appendix C holds the short spec (data model, icon notation per device, strings and combos, categories, the three places, fields, navigation, phone layout, accessibility) and the change list for BP-P18-56 with its cost; nothing is copied from the reference games.",
+      "verification_method": "manual_review"
+    }
+  ],
+  "validation": {
+    "commands": [
+      {
+        "command": "cd \"C:/Users/GS/Desktop/Dev/HTML Games/Beat Em Up\" && node tools/run-tests.js --affected",
+        "purpose": "the tests the change touches, headless (17 known headless limits are counted apart)",
+        "required": true
+      },
+      {
+        "command": "BREAKPOINT.selfTest() in Chrome on the games preview server",
+        "purpose": "the full gate before the merge",
+        "required": true
+      }
+    ],
+    "checks": [
+      "Verify every functional requirement.",
+      "Verify every applicable non-functional requirement.",
+      "Verify all applicable business rules.",
+      "Verify every acceptance criterion.",
+      "Run relevant existing and newly added tests.",
+      "Verify that existing behavior has not regressed.",
+      "Inspect the final Git diff for unrelated modifications."
+    ],
+    "existing_test_failures": "Identify pre-existing failures separately from failures introduced by the implementation. Never conceal, ignore, or weaken failing tests.",
+    "unavailable_checks": "Report every required check that cannot be executed and explain why.",
+    "expected_result": "all_required_checks_pass"
+  },
+  "execution": {
+    "workflow": [
+      {
+        "step": "inspect",
+        "action": "Inspect repository structure, Git status, relevant files, project configuration, existing implementation, and tests."
+      },
+      {
+        "step": "analyze",
+        "action": "Identify requirements, business rules, dependencies, constraints, and potential edge cases."
+      },
+      {
+        "step": "plan",
+        "action": "Determine the smallest implementation satisfying the objective and acceptance criteria."
+      },
+      {
+        "step": "implement",
+        "action": "Implement the required changes while respecting repository conventions and scope boundaries."
+      },
+      {
+        "step": "test",
+        "action": "Add or update relevant tests and execute required validation commands."
+      },
+      {
+        "step": "verify",
+        "action": "Verify acceptance criteria, inspect the final diff, and distinguish new failures from pre-existing failures."
+      },
+      {
+        "step": "report",
+        "action": "Produce the required structured execution report with verification evidence."
+      }
+    ],
+    "failure_handling": {
+      "ambiguity_policy": "Use explicit requirements and repository evidence. Do not invent requirements. Report unresolved material ambiguities that prevent correct implementation.",
+      "preserve_existing_changes": true,
+      "inspect_errors_before_retrying": true,
+      "do_not_silently_skip_failed_checks": true,
+      "stop_on_unrecoverable_errors": true,
+      "stop_on_unavoidable_scope_violations": true,
+      "report_blockers": true,
+      "retry_policy": {
+        "max_attempts": 3,
+        "require_error_analysis_before_retry": true,
+        "prevent_identical_retries": true,
+        "preserve_attempt_history": true
+      }
+    }
+  },
+  "output": {
+    "format": "json",
+    "required_fields": {
+      "status": "completed",
+      "summary": "{{implementation_summary}}",
+      "modified_files": [
+        {
+          "path": "{{modified_file_path}}",
+          "change": "{{file_change_description}}"
+        }
+      ],
+      "acceptance_criteria_results": [
+        {
+          "criterion_id": "AC-001",
+          "status": "not_verified",
+          "evidence": "{{verification_evidence}}"
+        }
+      ],
+      "validation_results": [
+        {
+          "command": "{{executed_command}}",
+          "status": "not_executed",
+          "exit_code": null,
+          "details": "{{execution_details}}"
+        }
+      ],
+      "unresolved_issues": [
+        "{{unresolved_issue}}"
+      ],
+      "human_intervention": {
+        "required": false,
+        "reason": null,
+        "action_required": null,
+        "resume_condition": null
+      },
+      "execution_metadata": {
+        "attempt_count": 0,
+        "started_at": null,
+        "completed_at": null,
+        "base_commit": null,
+        "completion_commit": null,
+        "branch": null
+      }
+    },
+    "reporting_rules": [
+      "Return valid JSON without additional Markdown formatting.",
+      "Report only changes and results supported by actual execution evidence.",
+      "Never claim that a command, build, or test succeeded unless it was executed successfully.",
+      "Distinguish completed, blocked, and failed execution.",
+      "Report every failed or unexecuted required validation.",
+      "Identify pre-existing failures separately from implementation failures.",
+      "Include evidence for every acceptance criterion.",
+      "Do not omit unresolved issues.",
+      "Do not claim completion when mandatory acceptance criteria remain unsatisfied.",
+      "Update execution tracking using actual execution events.",
+      "Preserve execution evidence across retries and resumptions.",
+      "Never fabricate Git commits, timestamps, test results, or modified files.",
+      "Identify human intervention requirements explicitly.",
+      "Return null for unavailable metadata rather than inventing values."
+    ],
+    "status_definitions": {
+      "completed": "All mandatory requirements and acceptance criteria are satisfied, and all required validation checks pass.",
+      "blocked": "Execution cannot be completed because of an unresolved essential ambiguity, unavailable dependency, external blocker, or required human intervention.",
+      "failed": "Implementation or required validation failed and the task cannot be considered complete."
+    }
+  }
+}

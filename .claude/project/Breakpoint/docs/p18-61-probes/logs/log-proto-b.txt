@@ -1,0 +1,8 @@
+heavy: exit 0 after 44.8 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-10-224257-16108-node.log
+MODE b EDIT false only Sway exit 1
+PASS 33 / 37 in 44 s; 0 known headless limits, 4 other failures
+FAIL Sway costs 10 stamina; below 10 the press does nothing  -> {"enough":{"swaying":true,"spent":-0.3066666666666684},"short":{"swaying":true,"spent":-0.30666666666666664}}
+FAIL Items: held specials - hammer breaks a crate in one hit, chain gets half damage through a block, bin lid blocks for free and turns a Sway fighter into a blocker, wrench pulls into a clinch, chair hits every foe in front, broom's second step trips, extingu
+FAIL Stamina (P18-33): the edge shortens the wait after an attack and a blocked hit, gives a share of the rate while attacking and gives stamina back on a perfect block and a perfect sway; a plain fighter keeps 36 and 50 ticks, no regeneration while attacking,
+FAIL Cues (P18-04): a refused Sway press (under 10 stamina) says so with a refused low-stamina event and does not sway  -> {"short":{"refused":0,"swaying":true},"enough":{"refused":0,"swaying":true}}
+slowest: 17496 ms Timing (P18-03): the Sway window is the Block window: perfec | 8786 ms Sway pose (P17-11): a slip hit on any recovery tick does not | 5761 ms Sway pose (P3-11): on every i-frame tick the drawn head and  | 1655 ms Sway pose (P17-11): on every 

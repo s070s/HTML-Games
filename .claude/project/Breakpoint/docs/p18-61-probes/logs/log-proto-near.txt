@@ -1,0 +1,11 @@
+heavy: exit 0 after 10.8 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-10-224245-23436-node.log
+MODE near EDIT false only Sway pose exit 1
+PASS 4 / 11 in 11 s; 0 known headless limits, 7 other failures
+FAIL Sway pose (P3-11): the drawn lean covers exactly the i-frames: nearly full on the first tick, held to the last, upright 3 ticks after, for every style and lean, for KAI's body and the slowest legal Creator body  -> exception: Cannot read properties of und
+FAIL Sway pose (P17-03): a back sway lays the torso back by at most 0.35 rad and tucks the chin - the head never tips further back than the torso  -> boxer back -Infinity leant by -Infinity head vs torso Infinity; kickboxer back -Infinity leant by -Infinity he
+FAIL Sway pose (P17-03): a side sway never tips the torso back (at most 0.05 rad more than at rest), leans it and turns it towards swayDir, and keeps the head as level as at rest (within 0.1 rad, measured in the world)  -> boxer dir 1 back by -Infinity towards
+FAIL Sway pose (P17-03): the drawn root steps back 0.15-0.5 m on a back sway and 0.15-0.5 m to the side (and drops 0.05 m, steps back about 0.2 m) on a side sway, from the first i-frame tick to the last  -> boxer dir 0 step Infinity -Infinity stray -Infinity; 
+FAIL Sway pose (P17-03): after the i-frames the drawn root eases back at under 1.2 m/s (no slide), and the pose is the guard again when the state ends  -> boxer dir 0 fastest -Infinity off at the end -; boxer dir 1 fastest -Infinity off at the end -; boxer dir
+FAIL Sway pose (P17-11): a slip hit on any recovery tick does not snap the head - the hit moves it as it moves a head at the guard, with no extra turn over 0.05 rad in one tick  -> exception: Cannot read properties of undefined (reading '0')
+FAIL Sway pose (P17-11): the slip torso is level on every tick, in and out as well as at the target - its sideways tilt is the bend in the share of the turn drawn, its forward / back tilt the guard's  -> boxer dir 1 has no sway rows; boxer dir -1 has no sway r
+slowest: 5666 ms Sway pose (P3-11): on every i-frame tick the drawn head and  | 1650 ms Sway pose (P17-11): on every level a drawn sway - back, and  | 808 ms Sway pose (P17-03): the drawn root steps back 0.15-0.5 m on  | 808 ms Sway pose (P17-03): after the i-

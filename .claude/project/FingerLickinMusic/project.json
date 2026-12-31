@@ -1,0 +1,57 @@
+{
+  "project_id": "FingerLickinMusic",
+  "prefix": "FLM",
+  "title": "Finger Lickin Music",
+  "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games",
+  "target_projects": ["Finger Lickin Music"],
+  "target_frameworks": ["Browser game: one self-contained HTML file (FingerLickinMusic.html) built from src/shell.html and src/NN-*.js by node tools/build.mjs; plain JavaScript (ES2020), Web Audio synthesis, own WebGL renderer with 2D fallback, WebRTC multiplayer; no libraries; Node tools (.mjs, built-ins only); tests run in headless Chrome through tools/lib-cdp.mjs"],
+  "sdk_version": "Node 24.22.1 (the plan expects Node 22 or newer)",
+  "background": "Finger Lickin Music is a single-file browser music game: four-button rhythm play, Free Play, a multitrack Studio, MIDI / MusicXML / Guitar Pro import, a procedural 3D band, Dance Mode and optional peer-to-peer multiplayer, all synthesized in the browser with no libraries and no network requests. It is built from docs/IMPLEMENTATION-PLAN.md (plan 1.0.0, 174 T sections in 17 phases, 1,988 requirement rows) on main. Phases 01 to 03 are gated and committed; Phase 04 (audio engine) is built through T04.11 and its gate (T04.12) is OPEN because the performance budgets PT-004 and PT-012 tickWorkMaxMs fail under host load. State is tracked in TASKS.md; docs/LEDGER.md (decisions, measurements) and docs/STATUS.md (requirement statuses, known defects) stay in the repo and must be kept current.",
+  "technical": [
+    "Source is Finger Lickin Music/src/shell.html plus src/NN-name.js (load order = file-name order; a module uses only lower-numbered modules plus the event bus); node tools/build.mjs joins them into FingerLickinMusic.html (shipped, committed) and FingerLickinMusic.test.html (with self-tests, gitignored). Never hand-edit the built files.",
+    "Zero runtime dependencies and no network requests at build, test or run time (ADR-02); the shipped file must work from file://. Owner size rule 2026-11-02: as small as possible, one single file; plan envelopes: 1.25 MB at the Phase 05 gate, 2.20 MB at Phase 09, 2.50 MB hard limit (OI-45); D108: 2.5 MB approved by the owner.",
+    "New files: UTF-8 with BOM, LF line endings, ASCII content only (no em dashes, curly quotes or arrows). JS: 2-space indent, 'use strict' in each module IIFE, semicolons, ES2020 at most, no ES modules in the browser bundle, each module attaches exactly one namespace to FLM. Node tools are .mjs with built-ins only. Quote every path (the folder name has spaces).",
+    "Use the names of plan Parts 4 and 5 exactly (modules, types, event topics, screens, status words Implemented / Partial / Blocked / Unimplemented / Deferred). Error codes come from Part 10.6 (E-*) and Part 8.8 (W-*).",
+    "Musical time is integer ticks at PPQ 960; the audio clock is master; the render loop only reads Transport.positionAt(audioNow). Calibration is applied once, in Rhythm.Judge. Animation derives from scheduled sched.noteOn / sched.noteOff events.",
+    "Regression policy (Part 12.1.7): every defect found after its feature's tests first passed is recorded in STATUS.md section 6 before it is fixed; the fix lands with a regression test (next free UT/IT/FT/TT/FI id, title ending '(regression)') that fails on the old code. Regression tests are never removed. Never weaken or skip a test, never raise a timeout or a budget to pass.",
+    "Foundation guard: after any change to M-01..M-09 run node tools/selftest.mjs --group core --group model --group transport --group audio --group rhythm (about 40 s). A clean T section also needs build exit 0, the named groups at their minimum counts, STATUS.md and LEDGER current, and nothing described as done beyond what passing tests show.",
+    "Tests run in headless Chrome at C:/Program Files/Google/Chrome/Application/chrome.exe (or env FLM_CHROMIUM) through tools/lib-cdp.mjs because Node playwright is not installed (decision D1). Timing-sensitive checks (PT-004, PT-012, IT-040, TT-023, UT-07-04) only count on a quiet machine; use heavy.mjs for heavy runs and the flake-triage skill for flakes."
+  ],
+  "additional": [
+    "Work on main only, in the folder Finger Lickin Music/ only; commit by path. Commit messages: 'Finger Lickin Music: <plain words>' for code, 'Finger Lickin Music docs: <plain words>' for documents only. No AI attribution. Never stage the owner's untracked Handoff.txt at the repo root.",
+    "Per T section: update docs/STATUS.md (R-ID statuses, header, sections 2/5/6/7) and add decisions, assumptions and open issues to docs/LEDGER.md (newest entry first); at a phase gate write the full gate entry and make one gate commit. TASKS.md replaces the old RESUME line.",
+    "Push: the LEDGER records a standing go after each checked batch (2026-10-29) while the old resume note says not authorized; ask the owner once at the start of a session (FLM-OWN-01). Push command that works: git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin main.",
+    "Test browsers stay unmuted: say in one line that game audio may play before long runs. Never kill processes by image name (taskkill /IM, pkill, Stop-Process -Name); stop only your own PIDs.",
+    "Heavy runs (--all, --all --slow, perf.mjs) one at a time on a quiet PC; no parallel test runs while a performance gate is measured.",
+    "Independent T sections may run in parallel agents on disjoint files; verify each with your own --all run. Implementation work: a Sonnet implementer (effort high) then an Opus reviewer (effort high) for integration work.",
+    "Device and other-browser tests (XT, LT) are owner-run and come last (FLM-OWN-XT); never keep a task open only for a device check, list it for the owner instead."
+  ],
+  "allowed_packages": [],
+  "forbidden_packages": ["any npm package or external script, font, image, sound bank or library (ADR-02: zero dependencies; no package.json and no node_modules inside Finger Lickin Music/)"],
+  "restricted_paths": [
+    "Handoff.txt (owner's untracked file at the repo root: never stage or commit)",
+    "Beat Em Up/",
+    "ClassTimeKiller/",
+    "Mech Flight Sim/",
+    "Finger Lickin Music/FingerLickinMusic.test.html (generated, gitignored)",
+    "Finger Lickin Music/docs/SPECIFICATION.txt (the verbatim source specification: never edit)",
+    "%TEMP%\\claude\\flm-profile-* (leftover locked browser profiles: the owner deletes them)"
+  ],
+  "validation_commands": [
+    {
+      "command": "node tools/build.mjs",
+      "purpose": "Build FingerLickinMusic.html and the test build (run from Finger Lickin Music/); must exit 0 with no problem lines",
+      "required": true
+    },
+    {
+      "command": "node tools/selftest.mjs --all --timeout 240",
+      "purpose": "Full regression in headless Chrome (run from Finger Lickin Music/); last known 775/775 over 25 groups (774/775 under load: IT-040)",
+      "required": true
+    },
+    {
+      "command": "node tools/selftest.mjs --smoke",
+      "purpose": "Open the shipped file and fail on any error; expect SMOKE OK",
+      "required": true
+    }
+  ]
+}

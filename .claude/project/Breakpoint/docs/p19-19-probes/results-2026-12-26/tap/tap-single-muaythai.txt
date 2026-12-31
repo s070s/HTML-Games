@@ -1,0 +1,39 @@
+MISMATCH muaythai P hold 7 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h8:0:jab:4.8|120.00
+MISMATCH muaythai P hold 7 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h8:0:jab:4.8|120.00
+MISMATCH muaythai P hold 8 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h9:0:jab:4.8|120.00
+MISMATCH muaythai P hold 8 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h9:0:jab:4.8|120.00
+MISMATCH muaythai PP hold 7 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h8:0:jab:4.8|120.00
+MISMATCH muaythai PP hold 7 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h8:0:jab:4.8|120.00
+MISMATCH muaythai PP hold 8 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h9:0:jab:4.8|120.00
+MISMATCH muaythai PP hold 8 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h9:0:jab:4.8|120.00
+MISMATCH muaythai PK hold 7 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h8:0:jab:4.8|120.00
+MISMATCH muaythai PK hold 7 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h8:0:jab:4.8|120.00
+MISMATCH muaythai PK hold 8 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h9:0:jab:4.8|120.00
+MISMATCH muaythai PK hold 8 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h9:0:jab:4.8|120.00
+per hold (ticks): runs / differ from base / charged in cand / charged in base {"1":[84,0,0,0],"2":[84,0,0,0],"3":[84,0,0,0],"4":[84,0,0,0],"5":[84,0,0,0],"6":[84,0,0,0],"7":[84,42,42,0],"8":[84,54,54,0]}
+earliest hold that differs, by position: {"7":["muaythai P","muaythai PP","muaythai PK","muaythai PPP","muaythai PPK","muaythai PKP","taekwondo P","taekwondo PP","taekwondo PK","taekwondo PPP","taekwondo PPK","taekwondo PKP","sambo P","sambo PP","sambo PK","sambo PPP","sambo PPK","sambo PKP","bjj P","bjj PP","bjj PK"],"8":["muaythai KPP","muaythai KKP","taekwondo KPP","taekwondo KKP","sambo KPP","sambo KKP"]}
+tap check: 672 runs, mismatches 96 runs that charged 96

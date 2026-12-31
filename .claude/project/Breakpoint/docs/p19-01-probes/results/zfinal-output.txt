@@ -1,0 +1,107 @@
+== AC-001..AC-004: KAI against KAI, Hard, 200 seeds from 6001
+zgrid base6 200 seeds 18102 ms
+zgrid FIN6 200 seeds 16000 ms
+{"roundsWithEffectPct":0,"roundsPerFight":2.49,"victimWinShareBaseSameSeeds":null,"winnerFlippedInOneSided":0,"victimWinShare":null,"oneSidedFights":0,"tag":"base6","n":200,"fightsWithEffect":0,"headFights":0,"bodyFights":0,"legsFights":0,"effectsPerFight":0,"fightersHit":0,"seat0Win":43.5,"seat1Win":56.5,"meanSec":37.51,"medSec":37,"ticksMean":2952,"sameEffectInside900_round":0,"sameEffectInside900_matchTicks":0,"pairsOfEffectsSameRound":0,"minGapRound":null,"gainPerFight":[0,0,0],"minGapMatch":null}
+{"roundsWithEffectPct":15.9,"roundsPerFight":2.46,"victimWinShareBaseSameSeeds":31.8,"winnerFlippedInOneSided":13,"victimWinShare":24.2,"oneSidedFights":66,"tag":"FIN6","n":200,"fightsWithEffect":36.5,"headFights":18,"bodyFights":19.5,"legsFights":1,"effectsPerFight":0.42,"fightersHit":20,"seat0Win":43,"seat1Win":57,"meanSec":36.84,"medSec":36,"ticksMean":2902,"sameEffectInside900_round":0,"sameEffectInside900_matchTicks":0,"pairsOfEffectsSameRound":0,"minGapRound":null,"gainPerFight":[199.7,210.3,89],"minGapMatch":1011,"vsBase":{"meanSecChangePct":-1.79,"medianBase":37,"seat0Base":43.5,"fightsIdentical":161}}
+== sanity: the model with no effect firing equals the base
+zgrid off6 100 seeds 10413 ms
+model with effects off equals base on 100 seeds: true
+== determinism: 40 seeds twice
+zgrid det1 40 seeds 3795 ms
+zgrid det2 40 seeds 3790 ms
+DETERMINISTIC_40_SEEDS
+== AC-005: Press and Mash scripts, 12 cells x 200 seeds
+grid sb6 done
+grid sf6 done
+press:hard:0:1     n 200 win% 60 > 57    (-3) under25% 9.4 > 9.6    dps 4.34 > 4.3   taken/s 4.23 > 4.23  sec 56.3 > 57.2
+mash:hard:0:1      n 200 win% 0 > 0      (+0) under25% 27.3 > 27.1  dps 4.37 > 4.38  taken/s 7.98 > 7.99  sec 30 > 30.1
+press:normal:0:1   n 200 win% 100 > 100  (+0) under25% 7.6 > 7.4    dps 6.86 > 6.91  taken/s 2.91 > 2.92  sec 34.5 > 34
+mash:normal:0:1    n 200 win% 49 > 52    (+3) under25% 64.9 > 64.7  dps 4.6 > 4.62   taken/s 4.4 > 4.36   sec 55.6 > 56.4
+press:easy:0:1     n 200 win% 100 > 100  (+0) under25% 4.6 > 4.7    dps 8.37 > 8.35  taken/s 2.12 > 2.13  sec 27.1 > 27.1
+mash:easy:0:1      n 200 win% 100 > 100  (+0) under25% 72.5 > 72.9  dps 5.1 > 5.14   taken/s 2.35 > 2.26  sec 45.1 > 44.6
+press:expert:0:1   n 200 win% 28 > 25    (-3) under25% 9.2 > 9.5    dps 3.23 > 3.2   taken/s 3.93 > 3.95  sec 65.9 > 65.2
+mash:expert:0:1    n 200 win% 0 > 0      (+0) under25% 30.1 > 30.7  dps 3.99 > 3.98  taken/s 6.92 > 6.9   sec 34.6 > 34.5
+press:hard:0:2     n 200 win% 44 > 44    (+0) under25% 15.2 > 15.2  dps 3.41 > 3.41  taken/s 3.63 > 3.63  sec 138.7 > 138.7
+mash:hard:0:2      n 200 win% 0 > 0      (+0) under25% 66.1 > 66.1  dps 2.53 > 2.53  taken/s 5.68 > 5.68  sec 81.9 > 81.9
+press:hard:3:1     n 200 win% 2 > 3      (+1) under25% 14.8 > 14.7  dps 3.5 > 3.5    taken/s 1.6 > 1.6    sec 70.8 > 70.6
+mash:hard:3:1      n 200 win% 0 > 0      (+0) under25% 88.5 > 88.5  dps 1.88 > 1.87  taken/s 2.07 > 2.07  sec 56.3 > 56.3
+max |win change| = 3
+== the Health rule: relative gain against the plain one
+zgrid hb0.5 100 seeds 4930 ms
+zgrid hr0.5 100 seeds 4706 ms
+zgrid ha0.5 100 seeds 4714 ms
+-- Health x0.5: relative (decided) then plain
+{"roundsWithEffectPct":32.7,"roundsPerFight":2.45,"victimWinShareBaseSameSeeds":28.9,"winnerFlippedInOneSided":2,"victimWinShare":28.9,"oneSidedFights":45,"tag":"hr0.5","n":100,"fightsWithEffect":63,"headFights":36,"bodyFights":34,"legsFights":2,"effectsPerFight":0.87,"fightersHit":40.5,"seat0Win":42,"seat1Win":58,"meanSec":15.9
+{"roundsWithEffectPct":0,"roundsPerFight":2.45,"victimWinShareBaseSameSeeds":null,"winnerFlippedInOneSided":0,"victimWinShare":null,"oneSidedFights":0,"tag":"ha0.5","n":100,"fightsWithEffect":0,"headFights":0,"bodyFights":0,"legsFights":0,"effectsPerFight":0,"fightersHit":0,"seat0Win":42,"seat1Win":58,"meanSec":15.95,"medSec":14
+zgrid hb2 100 seeds 22693 ms
+zgrid hr2 100 seeds 22564 ms
+zgrid ha2 100 seeds 22845 ms
+-- Health x2: relative (decided) then plain
+{"roundsWithEffectPct":0.8,"roundsPerFight":2.5,"victimWinShareBaseSameSeeds":0,"winnerFlippedInOneSided":0,"victimWinShare":0,"oneSidedFights":2,"tag":"hr2","n":100,"fightsWithEffect":2,"headFights":0,"bodyFights":2,"legsFights":0,"effectsPerFight":0.02,"fightersHit":1,"seat0Win":43,"seat1Win":57,"meanSec":108.67,"medSec":107,"
+{"roundsWithEffectPct":97.6,"roundsPerFight":2.46,"victimWinShareBaseSameSeeds":0,"winnerFlippedInOneSided":0,"victimWinShare":0,"oneSidedFights":4,"tag":"ha2","n":100,"fightsWithEffect":100,"headFights":97,"bodyFights":95,"legsFights":9,"effectsPerFight":6.02,"fightersHit":98,"seat0Win":51,"seat1Win":49,"meanSec":106.78,"medSec
+== CPU zone rule: score bonus 0.5 and 1.0 on the foe's strain
+zgrid ai0.5 200 seeds 18269 ms
+-- ai 0.5
+{"roundsWithEffectPct":24.9,"roundsPerFight":2.47,"victimWinShareBaseSameSeeds":43.8,"winnerFlippedInOneSided":38,"victimWinShare":21.9,"oneSidedFights":73,"tag":"ai0.5","n":200,"fightsWithEffect":51.5,"headFights":26,"bodyFights":31,"legsFights":0.5,"effectsPerFight":0.74,"fightersHit":33.3,"seat0Win":45.5,"seat1Win":54.5,"meanSec":37.25,"medSec":36,"ticksMean":2933,"sameEffectInside900_round":0,"sameEffectInside900
+zgrid ai1.0 200 seeds 17388 ms
+-- ai 1.0
+{"roundsWithEffectPct":39.4,"roundsPerFight":2.46,"victimWinShareBaseSameSeeds":45.1,"winnerFlippedInOneSided":23,"victimWinShare":11.8,"oneSidedFights":51,"tag":"ai1.0","n":200,"fightsWithEffect":67,"headFights":31.5,"bodyFights":50.5,"legsFights":0,"effectsPerFight":1.42,"fightersHit":54.3,"seat0Win":51.5,"seat1Win":48.5,"meanSec":36.7,"medSec":36,"ticksMean":2888,"sameEffectInside900_round":0,"sameEffectInside900_
+== each effect alone (the other zones add nothing), so its own weight shows
+zgrid D6 200 seeds 16875 ms
+-- D alone
+{"roundsWithEffectPct":55.7,"roundsPerFight":2.47,"victimWinShareBaseSameSeeds":35.2,"winnerFlippedInOneSided":36,"victimWinShare":21.9,"oneSidedFights":105,"tag":"D6","n":200,"fightsWithEffect":83.5,"headFights":83.5,"bodyFights":0,"legsFights":0,"effectsPerFight":1.53,"fightersHit":57.3,"seat0Win":52.5,"seat1Win":47.5,"meanSec":36.77,"medSec":36,"ticksMean":2902,"sameEffectInside900_round":0,"sameEffectInside900_matchTicks":0,"pairsOfEffectsSameRound":0,"minGapRound":null,"gainPerFight":[281.1,0,0],"minGapMatch":
+zgrid W6 200 seeds 17286 ms
+-- W alone
+{"roundsWithEffectPct":59.6,"roundsPerFight":2.48,"victimWinShareBaseSameSeeds":33.8,"winnerFlippedInOneSided":16,"victimWinShare":27.9,"oneSidedFights":68,"tag":"W6","n":200,"fightsWithEffect":87,"headFights":0,"bodyFights":87,"legsFights":0,"effectsPerFight":1.95,"fightersHit":70,"seat0Win":48,"seat1Win":52,"meanSec":37.7,"medSec":37,"ticksMean":2962,"sameEffectInside900_round":0,"sameEffectInside900_matchTicks":0,"pairsOfEffectsSameRound":0,"minGapRound":null,"gainPerFight":[0,301.9,0],"minGapMatch":900,"vsBase"
+zgrid L6 200 seeds 16274 ms
+-- L alone
+{"roundsWithEffectPct":60.5,"roundsPerFight":2.44,"victimWinShareBaseSameSeeds":49.4,"winnerFlippedInOneSided":32,"victimWinShare":34.9,"oneSidedFights":83,"tag":"L6","n":200,"fightsWithEffect":94.5,"headFights":0,"bodyFights":0,"legsFights":94.5,"effectsPerFight":1.91,"fightersHit":73.8,"seat0Win":49,"seat1Win":51,"meanSec":36.5,"medSec":35,"ticksMean":2876,"sameEffectInside900_round":0,"sameEffectInside900_matchTicks":0,"pairsOfEffectsSameRound":3,"minGapRound":915,"gainPerFight":[0,0,329.6],"minGapMatch":903,"vs
+== the other levels, 100 seeds
+zgrid base6-easy 100 seeds 18773 ms
+zgrid FIN6-easy 100 seeds 18350 ms
+-- level easy
+{"roundsWithEffectPct":6,"roundsPerFight":2.48,"victimWinShareBaseSameSeeds":13.3,"winnerFlippedInOneSided":3,"victimWinShare":20,"oneSidedFights":15,"tag":"FIN6-easy","n":100,"fightsWithEffect":15,"headFights":15,"bodyFights":0,"legsFights":0,"effectsPerFight":0.15,"fightersHit":7.5,"seat0Win":42,"seat1Win":58,"meanSec":99.17,"medSec":95,"ticksMean":6576,"sameEffectInside900_round":0,"sameEffectInside900_matchTicks"
+zgrid base6-normal 100 seeds 10246 ms
+zgrid FIN6-normal 100 seeds 10178 ms
+-- level normal
+{"roundsWithEffectPct":20.6,"roundsPerFight":2.53,"victimWinShareBaseSameSeeds":35.1,"winnerFlippedInOneSided":13,"victimWinShare":32.4,"oneSidedFights":37,"tag":"FIN6-normal","n":100,"fightsWithEffect":43,"headFights":37,"bodyFights":7,"legsFights":0,"effectsPerFight":0.54,"fightersHit":24.5,"seat0Win":50,"seat1Win":50,"meanSec":46.4,"medSec":45,"ticksMean":3444,"sameEffectInside900_round":0,"sameEffectInside900_mat
+zgrid base6-expert 100 seeds 9612 ms
+zgrid FIN6-expert 100 seeds 9986 ms
+-- level expert
+{"roundsWithEffectPct":19.8,"roundsPerFight":2.43,"victimWinShareBaseSameSeeds":50,"winnerFlippedInOneSided":1,"victimWinShare":45,"oneSidedFights":20,"tag":"FIN6-expert","n":100,"fightsWithEffect":45,"headFights":5,"bodyFights":40,"legsFights":1,"effectsPerFight":0.72,"fightersHit":35,"seat0Win":46,"seat1Win":54,"meanSec":43.08,"medSec":41,"ticksMean":3296,"sameEffectInside900_round":0,"sameEffectInside900_matchTick
+== style mirrors, 40 seeds a style, Hard (the decided numbers; then the throw rule off)
+heavy: exit 0 after 56 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-13-193107-6664-node.log
+boxer          any 100 head   0 body 100 legs   0 sec 27.5 seat0 55
+kickboxer      any  30 head  18 body  15 legs   0 sec 39.7 seat0 55
+karateka       any  73 head  70 body   5 legs   0 sec 35.4 seat0 53
+wrestler       any 100 head   0 body   5 legs 100 sec 33.2 seat0 43
+judoka         any  90 head   3 body  80 legs  35 sec 33.9 seat0 45
+brawler        any  33 head   0 body  33 legs   0 sec 41.4 seat0 53
+capoeira       any  65 head   0 body  65 legs   0 sec 31.6 seat0 63
+wingchun       any  53 head   5 body  50 legs   0 sec 40.1 seat0 50
+muaythai       any  30 head   0 body  30 legs   0 sec 42.5 seat0 55
+taekwondo      any  70 head  60 body  10 legs   3 sec 28 seat0 30
+sambo          any  50 head   8 body  18 legs  30 sec 43.1 seat0 63
+bjj            any 100 head   0 body  83 legs  90 sec 33.4 seat0 38
+hapkido        any  95 head   0 body  43 legs  93 sec 31.6 seat0 63
+kali           any  98 head   0 body  95 legs  13 sec 31.5 seat0 53
+kravmaga       any  95 head   0 body  25 legs  95 sec 33.1 seat0 63
+mma            any  30 head  10 body  25 legs   0 sec 42.5 seat0 60
+heavy: exit 0 after 54.3 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-13-193206-18288-node.log
+boxer          any 100 head   0 body 100 legs   0 sec 27.5 seat0 55
+kickboxer      any  30 head  18 body  15 legs   0 sec 39.7 seat0 55
+karateka       any  70 head  70 body   3 legs   0 sec 35.5 seat0 50
+wrestler       any 100 head   0 body   5 legs 100 sec 33.2 seat0 43
+judoka         any  90 head   3 body  80 legs  35 sec 33.9 seat0 45
+brawler        any  33 head   0 body  33 legs   0 sec 41.4 seat0 53
+capoeira       any  65 head   0 body  65 legs   0 sec 31.6 seat0 63
+wingchun       any  53 head   5 body  50 legs   0 sec 40.1 seat0 50
+muaythai       any  30 head   0 body  30 legs   0 sec 42.5 seat0 55
+taekwondo      any  70 head  60 body  10 legs   3 sec 28 seat0 30
+sambo          any  48 head   8 body  15 legs  30 sec 43 seat0 65
+bjj            any 100 head   0 body  83 legs  90 sec 33.4 seat0 38
+hapkido        any  95 head   0 body  43 legs  93 sec 31.6 seat0 63
+kali           any  98 head   0 body  95 legs  13 sec 31.5 seat0 53
+kravmaga       any  95 head   0 body  25 legs  95 sec 33.1 seat0 63
+mma            any  30 head  10 body  25 legs   0 sec 41.6 seat0 63
+FINALDONE

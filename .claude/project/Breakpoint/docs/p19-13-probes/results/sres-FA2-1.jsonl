@@ -1,0 +1,4 @@
+{"tag":"FA2-1","a":"kai","b":"kai","diff":"hard","from":1,"seeds":200,"seat0":111,"seat1":89,"draws":0,"meanSeconds":36.3}
+{"tag":"FA2-1","a":"kai","b":"kai_sway","diff":"hard","from":1,"seeds":200,"seat0":66,"seat1":134,"draws":0,"meanSeconds":32.3}
+{"tag":"FA2-1","a":"kai_sway","b":"kai","diff":"hard","from":1,"seeds":200,"seat0":138,"seat1":62,"draws":0,"meanSeconds":32}
+{"tag":"FA2-1","a":"kai_sway","b":"kai_sway","diff":"hard","from":1,"seeds":200,"seat0":102,"seat1":98,"draws":0,"meanSeconds":30.7}

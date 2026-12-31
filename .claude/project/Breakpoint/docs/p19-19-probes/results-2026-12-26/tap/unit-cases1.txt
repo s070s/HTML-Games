@@ -1,0 +1,30 @@
+== kickboxer K K(Round Kick 11) held 60
+  attackStart 1 0 Teep 9/3/15
+  hit 10 0 Teep 5.7 
+  attackStart 15 0 Round Kick 11/4/19
+  chargeStart 27 0
+  chargeRelease 69 0 2 Round Kick (charged)
+  hit 73 0 Round Kick (charged) 18.4 
+== kickboxer K K tap
+  attackStart 1 0 Teep 9/3/15
+  hit 10 0 Teep 5.7 
+  attackStart 15 0 Round Kick 11/4/19
+  hit 27 0 Round Kick 11.9 
+== kickboxer P P(Cross 8) held: no charge
+  attackStart 1 0 Jab 5/3/9
+  hit 7 0 Jab 4.8 
+  attackStart 12 0 Cross 8/3/13
+  hit 21 0 Cross 7.6 
+== kickboxer K held (Teep 9): no charge
+  attackStart 1 0 Teep 9/3/15
+  hit 10 0 Teep 5.7 
+== kickboxer K K K held at step 2 then 3 (string)
+  attackStart 1 0 Teep 9/3/15
+  hit 10 0 Teep 5.7 
+  attackStart 15 0 Round Kick 11/4/19
+  chargeStart 27 0
+  hit 30 0 Round Kick 11.9 
+  attackStart 60 0 Heavy Round Kick 17/5/30
+  chargeStart 78 0
+  chargeRelease 100 0 1 Heavy Round Kick (charged)
+  hit 105 0 Heavy Round Kick (charged) 22 

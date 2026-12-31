@@ -1,0 +1,7 @@
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: exit 0 after 73.2 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-14-125633-22284-node.log
+grid rev3-duel done

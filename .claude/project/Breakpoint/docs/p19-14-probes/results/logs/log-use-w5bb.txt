@@ -1,0 +1,24 @@
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: exit 0 after 88.1 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-14-133752-3864-node.log
+{"difficulty":"hard","style":"hapkido","runs":30,"minutes":6.1,"strikes":580,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"hard","style":"kali","runs":30,"minutes":6.1,"strikes":617,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"hard","style":"kravmaga","runs":30,"minutes":7.2,"strikes":597,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"hard","style":"mma","runs":30,"minutes":7.6,"strikes":613,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"boxer","runs":30,"minutes":6.5,"strikes":540,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"kickboxer","runs":30,"minutes":7.5,"strikes":575,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"karateka","runs":30,"minutes":7.5,"strikes":570,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"wrestler","runs":30,"minutes":8.4,"strikes":516,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"judoka","runs":30,"minutes":6.7,"strikes":455,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"brawler","runs":30,"minutes":7.7,"strikes":556,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"capoeira","runs":30,"minutes":7.3,"strikes":552,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"wingchun","runs":30,"minutes":7.7,"strikes":629,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"muaythai","runs":30,"minutes":7.2,"strikes":542,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"taekwondo","runs":30,"minutes":7.3,"strikes":636,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"sambo","runs":30,"minutes":7.8,"strikes":570,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"bjj","runs":30,"minutes":7.6,"strikes":561,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"hapkido","runs":30,"minutes":6.8,"strikes":563,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"kali","runs":30,"minutes":6.8,"strikes":621,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"kravmaga","runs":30,"minutes":7.5,"strikes":614,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}
+{"difficulty":"expert","style":"mma","runs":30,"minutes":7.9,"strikes":562,"setPerMin":0,"l1PerMin":0,"l2PerMin":0,"delayedPerMin":0,"delayedShare":0,"chgHits":0,"delHits":0,"cancel":0}

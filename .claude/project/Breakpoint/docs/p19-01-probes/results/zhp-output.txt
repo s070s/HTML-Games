@@ -1,0 +1,19 @@
+zgrid sd0.5 100 seeds 4863 ms
+-- Health x0.5, decay scaled by full health
+{"roundsWithEffectPct":30.2,"roundsPerFight":2.45,"victimWinShareBaseSameSeeds":29.5,"winnerFlippedInOneSided":2,"victimWinShare":29.5,"oneSidedFights":44,"tag":"sd0.5","n":100,"fightsWithEffect":59,"headFights":34,"bodyFights":30,"legsFights":2,"effectsPerFight":0.8,"fightersHit":37,"seat0Win":42,"seat1Win":58,"meanSec":15.96,"
+zgrid sd1 100 seeds 8941 ms
+-- Health x1, decay scaled by full health
+{"roundsWithEffectPct":15,"roundsPerFight":2.46,"victimWinShareBaseSameSeeds":24.1,"winnerFlippedInOneSided":4,"victimWinShare":17.2,"oneSidedFights":29,"tag":"sd1","n":100,"fightsWithEffect":33,"headFights":15,"bodyFights":20,"legsFights":2,"effectsPerFight":0.39,"fightersHit":18.5,"seat0Win":42,"seat1Win":58,"meanSec":36.81,"m
+zgrid sd1.5 100 seeds 16386 ms
+zgrid hb1.5 100 seeds 16174 ms
+zgrid hr1.5 100 seeds 16571 ms
+-- Health x1.5, decay scaled by full health
+{"roundsWithEffectPct":1.2,"roundsPerFight":2.58,"victimWinShareBaseSameSeeds":66.7,"winnerFlippedInOneSided":2,"victimWinShare":0,"oneSidedFights":3,"tag":"sd1.5","n":100,"fightsWithEffect":3,"headFights":1,"bodyFights":2,"legsFights":0,"effectsPerFight":0.03,"fightersHit":1.5,"seat0Win":49,"seat1Win":51,"meanSec":75.23,"medSec
+zgrid sd2 100 seeds 22721 ms
+-- Health x2, decay scaled by full health
+{"roundsWithEffectPct":0.8,"roundsPerFight":2.5,"victimWinShareBaseSameSeeds":0,"winnerFlippedInOneSided":0,"victimWinShare":0,"oneSidedFights":2,"tag":"sd2","n":100,"fightsWithEffect":2,"headFights":0,"bodyFights":2,"legsFights":0,"effectsPerFight":0.02,"fightersHit":1,"seat0Win":43,"seat1Win":57,"meanSec":108.67,"medSec":107,"
+HPDONE
+heavy: exit 0 after 21.8 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-13-193504-12348-node.log
+readout-free-390x844.png | row readout 24/24 tag readout 0/24 | samples with any overlap 0 null | tag over touch button 0 | errors 0
+readout-free-844x390.png | row readout 24/24 tag readout 0/24 | samples with any overlap 0 null | tag over touch button 0 | errors 0
+SHOTSDONE

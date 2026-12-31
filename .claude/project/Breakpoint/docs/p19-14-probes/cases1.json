@@ -1,0 +1,1 @@
+[{"title":"P@1 P@6 K@14","script":"if (t===1||t===6) it.punch = true; if (t===14) it.kick = true;"},{"title":"P@1 P@8 K@18","script":"if (t===1||t===8) it.punch = true; if (t===18) it.kick = true;"},{"title":"P@1 P@10 K@22","script":"if (t===1||t===10) it.punch = true; if (t===22) it.kick = true;"}]

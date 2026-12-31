@@ -1,0 +1,17 @@
+== kickboxer K, K held 30 (level 1 Round Kick), then K at t=75 inside the 48-tick window of the release
+  attackStart 1 0 Teep 9/3/15
+  hit 10 0 Teep 5.7 
+  attackStart 15 0 Round Kick 11/4/19
+  chargeStart 27 0
+  hit 37 0 Round Kick 11.9 
+  attackStart 75 0 Heavy Round Kick 17/5/30
+  hit 93 0 Heavy Round Kick 20 
+== kickboxer K, K held 70 (level 2), then K at t=85
+  attackStart 1 0 Teep 9/3/15
+  hit 10 0 Teep 5.7 
+  attackStart 15 0 Round Kick 11/4/19
+  chargeStart 27 0
+  chargeRelease 69 0 2 Round Kick (charged)
+  hit 73 0 Round Kick (charged) 18.4 
+  attackStart 102 0 Teep 9/3/15
+  hit 111 0 Teep 5.7 

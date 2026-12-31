@@ -1,0 +1,2 @@
+heavy: exit 0 after 802.1 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-14-123558-10196-node.log
+grid fin3-duel done

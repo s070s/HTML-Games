@@ -1,0 +1,348 @@
+[
+ {
+  "shot": "readout-free-390x844.png",
+  "size": "390x844",
+  "scene": "free fight 1v1",
+  "readout": "both: tiles in the pip row of each bar column (the right ones 1em in from the win pips, clear of the round pause button), the effect word in each name tag status; name tags kept under the HUD",
+  "samples": 24,
+  "samplesWithRowReadout": 24,
+  "samplesWithTagReadout": 0,
+  "samplesWithAnyOverlap": 0,
+  "firstOverlaps": null,
+  "touchTopRight": [
+   {
+    "id": "II",
+    "x": 335,
+    "y": 105,
+    "r": 382,
+    "b": 152
+   }
+  ],
+  "pauseButton": null,
+  "samplesTagOverTouchButton": 0,
+  "lastRowReadout": [
+   {
+    "side": "left",
+    "x": 51,
+    "r": 90,
+    "y": 95,
+    "b": 109,
+    "word": ""
+   },
+   {
+    "side": "right",
+    "x": 292,
+    "r": 331,
+    "y": 95,
+    "b": 109,
+    "word": ""
+   }
+  ],
+  "lastTags": [
+   {
+    "txt": "1PWINDED",
+    "zp": false,
+    "top": 312,
+    "bottom": 334,
+    "left": 52,
+    "right": 152
+   },
+   {
+    "txt": "CPUDIZZY",
+    "zp": false,
+    "top": 331,
+    "bottom": 353,
+    "left": 219,
+    "right": 313
+   }
+  ],
+  "errors": []
+ },
+ {
+  "shot": "readout-brawl-390x844.png",
+  "size": "390x844",
+  "scene": "brawl, 3 enemies",
+  "readout": "own: tiles in the pip row of the bar column; lock-on target: tiles and word in its name tag; name tags kept under the HUD",
+  "samples": 24,
+  "samplesWithRowReadout": 24,
+  "samplesWithTagReadout": 24,
+  "samplesWithAnyOverlap": 0,
+  "firstOverlaps": null,
+  "touchTopRight": [
+   {
+    "id": "II",
+    "x": 335,
+    "y": 105,
+    "r": 382,
+    "b": 152
+   }
+  ],
+  "pauseButton": null,
+  "samplesTagOverTouchButton": 0,
+  "lastRowReadout": [
+   {
+    "side": "left",
+    "x": 21,
+    "r": 60,
+    "y": 95,
+    "b": 109,
+    "word": ""
+   }
+  ],
+  "lastTags": [
+   {
+    "txt": "1PWINDED",
+    "zp": false,
+    "top": 346,
+    "bottom": 368,
+    "left": 138,
+    "right": 238
+   },
+   {
+    "txt": "CPUDIZZYHBL",
+    "zp": true,
+    "top": 368,
+    "bottom": 412,
+    "left": 162,
+    "right": 268
+   },
+   {
+    "txt": "CPU",
+    "zp": false,
+    "top": 310,
+    "bottom": 337,
+    "left": 278,
+    "right": 322
+   },
+   {
+    "txt": "CPU",
+    "zp": false,
+    "top": 328,
+    "bottom": 355,
+    "left": 91,
+    "right": 135
+   }
+  ],
+  "errors": []
+ },
+ {
+  "shot": "control-free-390x844.png",
+  "size": "390x844",
+  "scene": "free fight 1v1",
+  "readout": "none (control: the game as it is)",
+  "samples": 24,
+  "samplesWithRowReadout": 0,
+  "samplesWithTagReadout": 0,
+  "samplesWithAnyOverlap": 0,
+  "firstOverlaps": null,
+  "touchTopRight": [
+   {
+    "id": "II",
+    "x": 335,
+    "y": 105,
+    "r": 382,
+    "b": 152
+   }
+  ],
+  "pauseButton": null,
+  "samplesTagOverTouchButton": 0,
+  "lastRowReadout": [],
+  "lastTags": [
+   {
+    "txt": "1P",
+    "zp": false,
+    "top": 312,
+    "bottom": 334,
+    "left": 95,
+    "right": 127
+   },
+   {
+    "txt": "CPU",
+    "zp": false,
+    "top": 330,
+    "bottom": 352,
+    "left": 238,
+    "right": 282
+   }
+  ],
+  "errors": []
+ },
+ {
+  "shot": "readout-free-844x390.png",
+  "size": "844x390",
+  "scene": "free fight 1v1",
+  "readout": "both: tiles in the pip row of each bar column (the right ones 1em in from the win pips, clear of the round pause button), the effect word in each name tag status; name tags kept under the HUD",
+  "samples": 24,
+  "samplesWithRowReadout": 24,
+  "samplesWithTagReadout": 0,
+  "samplesWithAnyOverlap": 0,
+  "firstOverlaps": null,
+  "touchTopRight": [
+   {
+    "id": "II",
+    "x": 790,
+    "y": 105,
+    "r": 836,
+    "b": 152
+   }
+  ],
+  "pauseButton": null,
+  "samplesTagOverTouchButton": 0,
+  "lastRowReadout": [
+   {
+    "side": "left",
+    "x": 51,
+    "r": 90,
+    "y": 95,
+    "b": 109,
+    "word": ""
+   },
+   {
+    "side": "right",
+    "x": 746,
+    "r": 785,
+    "y": 95,
+    "b": 109,
+    "word": ""
+   }
+  ],
+  "lastTags": [
+   {
+    "txt": "1PWINDED",
+    "zp": false,
+    "top": 125,
+    "bottom": 147,
+    "left": 293,
+    "right": 393
+   },
+   {
+    "txt": "CPUDIZZY",
+    "zp": false,
+    "top": 125,
+    "bottom": 147,
+    "left": 440,
+    "right": 534
+   }
+  ],
+  "errors": []
+ },
+ {
+  "shot": "readout-brawl-844x390.png",
+  "size": "844x390",
+  "scene": "brawl, 3 enemies",
+  "readout": "own: tiles in the pip row of the bar column; lock-on target: tiles and word in its name tag; name tags kept under the HUD",
+  "samples": 24,
+  "samplesWithRowReadout": 24,
+  "samplesWithTagReadout": 24,
+  "samplesWithAnyOverlap": 0,
+  "firstOverlaps": null,
+  "touchTopRight": [
+   {
+    "id": "II",
+    "x": 790,
+    "y": 105,
+    "r": 836,
+    "b": 152
+   }
+  ],
+  "pauseButton": null,
+  "samplesTagOverTouchButton": 0,
+  "lastRowReadout": [
+   {
+    "side": "left",
+    "x": 21,
+    "r": 60,
+    "y": 95,
+    "b": 109,
+    "word": ""
+   }
+  ],
+  "lastTags": [
+   {
+    "txt": "1PWINDED",
+    "zp": false,
+    "top": 125,
+    "bottom": 147,
+    "left": 365,
+    "right": 465
+   },
+   {
+    "txt": "CPUDIZZYHBL",
+    "zp": true,
+    "top": 130,
+    "bottom": 174,
+    "left": 342,
+    "right": 448
+   },
+   {
+    "txt": "CPU",
+    "zp": false,
+    "top": 125,
+    "bottom": 152,
+    "left": 570,
+    "right": 614
+   },
+   {
+    "txt": "CPU",
+    "zp": false,
+    "top": 125,
+    "bottom": 152,
+    "left": 320,
+    "right": 364
+   }
+  ],
+  "errors": []
+ },
+ {
+  "shot": "control-free-844x390.png",
+  "size": "844x390",
+  "scene": "free fight 1v1",
+  "readout": "none (control: the game as it is)",
+  "samples": 24,
+  "samplesWithRowReadout": 0,
+  "samplesWithTagReadout": 0,
+  "samplesWithAnyOverlap": 24,
+  "firstOverlaps": {
+   "tagHits": [
+    {
+     "tag": "1P",
+     "with": "#modeinfo",
+     "ox": 3,
+     "oy": 9
+    }
+   ],
+   "rowHits": []
+  },
+  "touchTopRight": [
+   {
+    "id": "II",
+    "x": 790,
+    "y": 105,
+    "r": 836,
+    "b": 152
+   }
+  ],
+  "pauseButton": null,
+  "samplesTagOverTouchButton": 0,
+  "lastRowReadout": [],
+  "lastTags": [
+   {
+    "txt": "1P",
+    "zp": false,
+    "top": 89,
+    "bottom": 111,
+    "left": 324,
+    "right": 356
+   },
+   {
+    "txt": "CPU",
+    "zp": false,
+    "top": 103,
+    "bottom": 125,
+    "left": 463,
+    "right": 507
+   }
+  ],
+  "errors": []
+ }
+]

@@ -1,0 +1,385 @@
+{
+  "schema_version": "2.0",
+  "task_id": "BP-P18-61",
+  "tracking": {
+    "project_id": "Breakpoint",
+    "execution_order": 5060,
+    "status": "done",
+    "owner_required": false,
+    "depends_on": [
+      "BP-P17-10",
+      "BP-P18-14"
+    ],
+    "blocked_by": [],
+    "human_intervention": {
+      "required": false,
+      "reason": null,
+      "action_required": null,
+      "resume_condition": null
+    },
+    "execution_history": {
+      "attempt_count": 1,
+      "max_attempts": 3,
+      "last_attempt_at": "2026-11-10T19:15:31Z",
+      "last_error": null,
+      "resume_note": "Merged d6471de (docs only, Appendix C). Opus gate PASS after 3 rounds (held Sway probed; the Sway gain is the tap repricing; per-strike Sway cost 5/6/8). Probes in Breakpoint/docs/p18-61-probes/. Open for P14-04/05: AI-vs-AI Block share 29/23 at Hard/Expert (was 32/32); combo player 20-34 % under 25 % stamina (owner trade on CHAIN_PRICE_K)."
+    },
+    "git": {
+      "base_commit": "b74821b",
+      "completion_commit": "d6471de",
+      "branch": "bp-p18-61-decide"
+    },
+    "timestamps": {
+      "created_at": "2026-11-10T13:20:46Z",
+      "updated_at": "2026-11-10T23:01:36Z",
+      "completed_at": "2026-11-10T23:01:36Z"
+    },
+    "done_date": "2026-11-10",
+    "done_commit": "d6471de"
+  },
+  "task": {
+    "title": "DECIDE defence, stamina and momentum: hold-to-prepare Sway, The Beat, stamina costs and exhaustion, one Momentum budget",
+    "objective": "Decide in Appendix C, from P0-06 probes on main after P17-10 has landed, the one defence rule and the stamina and Momentum rules that BP-P18-52, BP-P18-62 and BP-P18-63 will build. Owner 2026-11-10: \"rework sway as its benefit comes only from a tap that is difficult to time. Maybe (my idea) hold the button to prepare for swaying and if attacks land you sway losing stamina\"; \"make stamina more meanignful, less stamina should result into weaker fighting/exhaustion. Balance the quantity and the refill so that its not abundant and it doesnt drain to 0 fast. Rework stamina expenditure for all actions\"; and the P18-14 pick of option B, The Beat: \"Perfect-timing defence as the signature: one window for Block and Sway, a 'PERFECT' ring and chime, streaks feed Momentum.\" No game code, test or fingerprint changes in this task; probes run in scratch.",
+    "source": {
+      "type": "user_request",
+      "reference": "Breakpoint/HANDOFF.md, section \"Owner input 2026-11-10 14:40-14:51\", the sway, stamina and P18-14 bullets; Beat Em Up/REFERENCE-breakpoint.md Appendix C \"P18-14 X-factor recommended\" option B and \"P18-33 stamina rebalance\""
+    }
+  },
+  "context": {
+    "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games",
+    "target_projects": [
+      "Beat Em Up/breakpoint.html",
+      "Beat Em Up/breakpoint-tests.js"
+    ],
+    "target_frameworks": [
+      "Single-file HTML5 game: vanilla JavaScript, WebGL (instanced meshes), Web Audio, no libraries, no build step"
+    ],
+    "sdk_version": null,
+    "background": "Breakpoint is a Modern Urban 3D fighting and brawler game in one HTML file (Beat Em Up/breakpoint.html, about 1.17 MB), played on touch, gamepad and keyboard. It has Arcade story, Survival, Training, Free Fight, Versus, Tournament and (planned) online modes, 32 preset fighters with distinct martial arts styles, a character creator and 8 levels. The simulation is a fixed 60 Hz tick with a seeded RNG so fights are replayable and, later, online-deterministic. 110 of 172 tasks are done; the open tasks follow the old tasklist's Path of 19 stages. The repo is the shared HTML Games repo (other games live in sibling folders and are not part of this project).",
+    "relevant_files": [
+      {
+        "path": "Beat Em Up/REFERENCE-breakpoint.md",
+        "purpose": "Appendix B / C / D record for this task (also in Beat Em Up/REFERENCE-breakpoint.md)"
+      }
+    ],
+    "existing_components": [
+      "Combat (block, sway, stamina, momentum)",
+      "AI (swayAim, swayRead, Press script)",
+      "P0-06 runner (SimRunner / BREAKPOINT.simulate)"
+    ]
+  },
+  "requirements": {
+    "functional": [
+      {
+        "id": "FR-001",
+        "description": "One defence rule for Block and Sway: a defence is perfect when it starts (by a press, or by Defend held into the free tick) at most 6 ticks before contact; Block and Sway share a 30-tick cooldown (a second press inside it reads TOO SOON); a held Sway dodges each incoming strike at a stamina cost per strike (hold to prepare, the sway happens when an attack would land); an empty tank makes the Sway fail like a broken guard. Name the input on touch, gamepad and keyboard using existing buttons only, the CPU's use of it (swayAim, swayRead), and the Training readouts."
+      },
+      {
+        "id": "FR-002",
+        "description": "The Beat (option B): the 6-tick window, the perfect-defence streak rules (Block and Sway perfects count the same; a hit taken resets it), the cues (a PERFECT ring in the ice-blue of P18-02, a rising chime on the P18-29 sound bank, a Coach line, a help line, a best-streak line on the results card, Reduced motion and Flashes respected) and the Momentum paid per streak step."
+      },
+      {
+        "id": "FR-003",
+        "description": "Stamina: a full cost table for every action (plain strikes by tier, strong moves, clinch, grab and hold, throws, items and weapon steps, block per hit, a held Sway per strike, sidestep, jump, run, getting up), the regeneration by state and its delay after each action, a graded exhaustion curve (the thresholds and what each does: weaker hits, slower moves; what an empty tank allows), and the player's stamina edge per difficulty (lower the Easy edge set by P18-33). Stamina must be neither abundant nor draining to 0 fast: a player who presses with sense should sometimes feel it, a masher must feel it all the time."
+      },
+      {
+        "id": "FR-004",
+        "description": "Targets, replacing P18-33's per-difficulty shares of a fight under 25 percent of the tank: two scripted targets on the P0-06 runner. A \"Press\" script (the existing P18-33 player script) spends 5 to 15 percent of a fight under 25 percent stamina. A \"Mash\" script (define its exact inputs per tick in the entry, for example alternate Punch and Kick every 6 ticks, never defend, no pauses) spends at least 50 percent of a fight exhausted and does less damage per second than the Press script."
+      },
+      {
+        "id": "FR-005",
+        "description": "One Momentum budget for perfects, Beat streaks and Street Chain pay (BP-P18-49) on top of damage dealt and taken: with every income source on, the boost starts 0.5 to 2 times per fighter per round (measure at all four difficulties; set the per-source rates in the entry so the total lands inside)."
+      },
+      {
+        "id": "FR-006",
+        "description": "Write build entries in Appendix C for BP-P18-52 (stamina), BP-P18-62 (hold-to-prepare Sway) and BP-P18-63 (The Beat), each with its self-test list and an estimated byte count, so the implement tasks need no further decisions."
+      }
+    ],
+    "non_functional": [],
+    "business_rules": [
+      {
+        "id": "BR-001",
+        "description": "The decision keeps what the owner already ruled: balanced (Block against Sway 45-55 percent, P14-05), no new on-screen buttons, no sim value read from a viewer setting, Reduced motion respected, Expert Sway aim 0.7 as set in P18-03/04, the P17-03 and P17-11 Sway clearance tests stay valid (the dodge geometry is not changed here)."
+      },
+      {
+        "id": "BR-002",
+        "description": "Owner 2026-11-07 (still stands): \"I stay all the time with no stamina and this defeats its purpose.\" The new curve must satisfy both notes: a Press player rarely sits under 25 percent, a Mash player is exhausted most of the time."
+      }
+    ]
+  },
+  "constraints": {
+    "scope": {
+      "in_scope": [
+        "The decision entry, the probes behind it (scratch scripts and copies with the candidate numbers; never merged) and the Mash script definition."
+      ],
+      "out_of_scope": [
+        "Any change to breakpoint.html, the tests or a fingerprint; building any of it (BP-P18-52, BP-P18-62, BP-P18-63); the CPU anti-mash behaviour (BP-P18-73); the final all-pairs balance (BP-P14-04)."
+      ]
+    },
+    "technical": [
+      "Keep the game one single HTML file, as small as possible. Size budget 4,000,000 bytes (owner 2026-11-07; was 1,200,000) counted with LF line endings and the BOM; the file was 1,169,704 on 2026-11-05. Only when optimizing hits a wall may it split into several files under an itch.io zip (owner rule 2026-11-02).",
+      "Edit Beat Em Up/breakpoint.html (CRLF + BOM) and Beat Em Up/breakpoint-tests.js (CRLF, no BOM) only with the Edit tool or node scripts that keep \\r\\n with an exact-count replace. Never run sed -i on them.",
+      "No external dependencies, no build step. Plain ASCII in code, data and text where possible.",
+      "Fixed 60 Hz simulation (FIXED_DT = 1/60), seeded RNG (makeRng); no Math.random and no viewer setting inside the simulation (online determinism).",
+      "Theme: Modern Urban; no sci-fi, fantasy, magic or supernatural content.",
+      "Mobile first: every feature must work on touch, gamepad and keyboard, with no new on-screen buttons unless a DECIDE approves them. Phone width checks at 390x844 and 844x390.",
+      "Tips and tutorials show once only and are saved in Progress.",
+      "Self-tests live in breakpoint-tests.js; the game hands them internals through testApi(). A changed behaviour needs its self-test. Never skip, weaken or delete a test to pass.",
+      "Measure balance with BREAKPOINT.simulate (P0-06 runner) against the P14-01 targets; performance with BREAKPOINT.benchmark (P0-04 method: viewport 640x360, CPU throttle 4, quality low).",
+      "Never kill processes by image name (taskkill /IM, pkill node); stop only PIDs this session started. Do not write wait loops that poll tasklist for node."
+    ],
+    "dependencies": {
+      "allow_new_dependencies": false,
+      "allowed_packages": [],
+      "forbidden_packages": [
+        "any npm, CDN or external script or library in the game file"
+      ]
+    },
+    "file_operations": {
+      "allow_creation": true,
+      "allow_modification": true,
+      "allow_deletion": false,
+      "restricted_paths": [
+        "Handoff.txt (repo root, owner's own, untracked: never commit or touch)",
+        ".env*",
+        "ClassTimeKiller/",
+        "Mech Flight Sim/",
+        "Finger Lickin Music/"
+      ]
+    },
+    "repository_rules": [
+      "Preserve existing functionality and public contracts unless explicitly instructed otherwise.",
+      "Preserve all pre-existing uncommitted changes.",
+      "Do not overwrite unrelated user changes.",
+      "Follow existing architecture and coding conventions.",
+      "Avoid unrelated refactoring and modifications.",
+      "Do not weaken, remove, or modify tests merely to make validation pass."
+    ],
+    "additional": [
+      "Per batch: a Sonnet implementer agent (effort high), then an Opus reviewer (effort high); findings go back to the implementer; re-review until PASS; then a browser self-test (Chrome, Playwright), then tick, commit by path, push.",
+      "Owner rule: keep things balanced. Test browsers stay unmuted and are closed right after the check.",
+      "Owner device checks come last: a task finished in code with its self-tests is ticked, and what the owner must try on a phone, gamepad or browser is added to the P16-03 list (BP-P16-03), never left as a reason to keep a task open.",
+      "Usage stop (owner, 2026-11-04 16:18): stop cleanly before 75% of weekly usage (all models); it read 53% then and resets 2026-11-07 12:00 local. Check get_usage between batches.",
+      "Commits: no AI attribution; grep added lines for code hidden after // ; push with git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -q origin main only after the owner's go for the job (standing go after each checked batch was given by the owner on this program).",
+      "Never commit the owner's untracked Handoff.txt at the repo root.",
+      "This is a DECIDE task: the only repo file it may change is REFERENCE-breakpoint.md (Appendix C)."
+    ]
+  },
+  "implementation": {
+    "guidance": [
+      "Start from the facts in Appendix C \"P18-33 stamina rebalance\" (tank 60 + 10 x Stamina attribute; costs per move, block, sway 10, sidestep 6, jump 4, run 7 per second; regeneration (12.5 + 1.5 x Recovery) per second with state shares; the delays 36 / 50 / 24 / 20 / 40 / 30 ticks; a perfect block refunds 6; the edge table) and re-read the open note there: a player who mashes without pausing is still at the bottom of the tank 67 percent of an Easy 1v3 and \"an empty tank still attacks, weaker\".",
+      "The constants named by BP-P18-52 are ATTACK_NO_REGEN, GUARD_NO_REGEN, RUN_DRAIN and the per-level player edge. Find them with `rg`.",
+      "Option B's first sketch is in Appendix C \"P18-14 X-factor recommended\" row B (about 1,400 bytes, cues exist from P18-04). The existing Sway is a tap whose window is aligned with Block; the owner finds it hard to time. Keep the Sway body animation and clearance; change only when and at what cost it triggers.",
+      "Method: run the P0-06 runner (`BREAKPOINT.simulate`, headless via the temp harness or Chrome) on main after P17-10 for the Press script and a new scratch Mash script at all four difficulties, 1v1 and brawl; record the current share under 25 percent, the share exhausted, damage per second and boosts per fighter-round. Then re-run with the candidate numbers on a scratch copy. Scratch folder: C:/Users/GS/AppData/Local/Temp/claude/bp-p1861/ (create it).",
+      "Entry name: \"P18-61 defence, stamina and momentum (decided <date>)\" after the P18-14 entries. The owner can change any number: say so and list which numbers are free choices."
+    ],
+    "rules": [
+      "Inspect the existing implementation before modifying files.",
+      "Prefer existing abstractions, components, and dependencies.",
+      "Implement the smallest complete change satisfying all requirements.",
+      "Follow existing error-handling, asynchronous programming, and dependency-injection conventions where applicable.",
+      "Avoid speculative functionality and unsupported assumptions.",
+      "Avoid unnecessary abstractions and complexity.",
+      "Keep changes directly related to the task objective."
+    ]
+  },
+  "acceptance_criteria": [
+    {
+      "id": "AC-001",
+      "requirement_ids": [
+        "FR-001"
+      ],
+      "description": "Appendix C has the one defence rule with the exact numbers (perfect when the defence starts, by press or by Defend held into the free tick, at most 6 ticks before contact; 30-tick cooldown for Block and Sway; a held Sway dodges at a stamina cost per strike; an empty tank fails like a broken guard), the input per device, the CPU rule and the Training readouts.",
+      "verification_method": "source_inspection"
+    },
+    {
+      "id": "AC-002",
+      "requirement_ids": [
+        "FR-002"
+      ],
+      "description": "Appendix C has The Beat's window, streak rules, cues and Momentum per step, readable by sight alone and by sound alone.",
+      "verification_method": "source_inspection"
+    },
+    {
+      "id": "AC-003",
+      "requirement_ids": [
+        "FR-003"
+      ],
+      "description": "Appendix C has the full stamina cost table, the regeneration and delays, the graded exhaustion curve and the per-difficulty player edge (with the Easy edge lowered), each backed by a probe number (before, and with the candidate numbers on a scratch copy).",
+      "verification_method": "manual_verification"
+    },
+    {
+      "id": "AC-004",
+      "requirement_ids": [
+        "FR-004"
+      ],
+      "description": "P18-33's per-difficulty shares are marked replaced by two scripted targets, and a probe shows the Press script under 25 percent stamina 5-15 percent of a fight and the Mash script exhausted at least 50 percent with less damage per second than Press, at all four difficulties.",
+      "verification_method": "manual_verification"
+    },
+    {
+      "id": "AC-005",
+      "requirement_ids": [
+        "FR-005"
+      ],
+      "description": "A probe with every Momentum income source on (damage, perfects, Beat streaks, Street Chain pay) shows the boost starting 0.5 to 2 times per fighter per round at all four difficulties.",
+      "verification_method": "manual_verification"
+    },
+    {
+      "id": "AC-006",
+      "requirement_ids": [
+        "FR-006"
+      ],
+      "description": "Build entries for BP-P18-52, BP-P18-62 and BP-P18-63 exist, each with its self-tests and byte counts; no game code, test or fingerprint was changed.",
+      "verification_method": "source_inspection"
+    }
+  ],
+  "validation": {
+    "commands": [
+      {
+        "command": "cd \"C:/Users/GS/Desktop/Dev/HTML Games/Beat Em Up\" && git status -sb",
+        "purpose": "confirm no game file changed (this task writes Appendix C only)",
+        "required": true
+      },
+      {
+        "command": "cd /c/Users/GS/AppData/Local/Temp/claude/bp6 && node extract.js \"C:/Users/GS/Desktop/Dev/HTML Games/Beat Em Up/breakpoint.html\" /tmp/claude/bpXX/x-out.js && BP_FILTER=\"<regex>\" timeout 900 node harness.js /tmp/claude/bpXX/x-out.js",
+        "purpose": "Fast headless self-test run (temp harness; if the folder is gone, recreate it: extract.js pulls the inline script, harness.js stubs the DOM and runs SelfTest, or use the browser run below). BP_FILTER is a regex without parentheses. A full run expects exactly 17 failures (16 'needs the main menu', 1 'blank faces').",
+        "required": false
+      },
+      {
+        "command": "preview_start {name:\"games\"} then Playwright: viewport 1280x720, goto http://localhost:8765/Beat%20Em%20Up/breakpoint.html?nocache=<new value>, wait 2500 ms, await window.BREAKPOINT.selfTest()",
+        "purpose": "Full browser self-test from the main menu; last run 497/497 passed, 0 skipped. Check the test count grew after adding tests (route breakpoint.html and breakpoint-tests.js with page.route if a stale cache shows). Close the browser and stop the preview server afterwards.",
+        "required": true
+      },
+      {
+        "command": "node -e \"const b=require('fs').readFileSync('C:/Users/GS/Desktop/Dev/HTML Games/Beat Em Up/breakpoint.html');console.log(Buffer.byteLength(b.toString('utf8').replace(/\\r\\n/g,'\\n')))\"",
+        "purpose": "Size in LF bytes with the BOM counted; must stay at or below 4000000.",
+        "required": true
+      }
+    ],
+    "checks": [
+      "Verify every functional requirement.",
+      "Verify every applicable non-functional requirement.",
+      "Verify all applicable business rules.",
+      "Verify every acceptance criterion.",
+      "Run relevant existing and newly added tests.",
+      "Verify that existing behavior has not regressed.",
+      "Inspect the final Git diff for unrelated modifications."
+    ],
+    "existing_test_failures": "Identify pre-existing failures separately from failures introduced by the implementation. Never conceal, ignore, or weaken failing tests.",
+    "unavailable_checks": "Report every required check that cannot be executed and explain why.",
+    "expected_result": "all_required_checks_pass"
+  },
+  "execution": {
+    "workflow": [
+      {
+        "step": "inspect",
+        "action": "Inspect repository structure, Git status, relevant files, project configuration, existing implementation, and tests."
+      },
+      {
+        "step": "analyze",
+        "action": "Identify requirements, business rules, dependencies, constraints, and potential edge cases."
+      },
+      {
+        "step": "plan",
+        "action": "Determine the smallest implementation satisfying the objective and acceptance criteria."
+      },
+      {
+        "step": "implement",
+        "action": "Implement the required changes while respecting repository conventions and scope boundaries."
+      },
+      {
+        "step": "test",
+        "action": "Add or update relevant tests and execute required validation commands."
+      },
+      {
+        "step": "verify",
+        "action": "Verify acceptance criteria, inspect the final diff, and distinguish new failures from pre-existing failures."
+      },
+      {
+        "step": "report",
+        "action": "Produce the required structured execution report with verification evidence."
+      }
+    ],
+    "failure_handling": {
+      "ambiguity_policy": "Use explicit requirements and repository evidence. Do not invent requirements. Report unresolved material ambiguities that prevent correct implementation.",
+      "preserve_existing_changes": true,
+      "inspect_errors_before_retrying": true,
+      "do_not_silently_skip_failed_checks": true,
+      "stop_on_unrecoverable_errors": true,
+      "stop_on_unavoidable_scope_violations": true,
+      "report_blockers": true,
+      "retry_policy": {
+        "max_attempts": 3,
+        "require_error_analysis_before_retry": true,
+        "prevent_identical_retries": true,
+        "preserve_attempt_history": true
+      }
+    }
+  },
+  "output": {
+    "format": "json",
+    "required_fields": {
+      "status": "completed",
+      "summary": "{{implementation_summary}}",
+      "modified_files": [
+        {
+          "path": "{{modified_file_path}}",
+          "change": "{{file_change_description}}"
+        }
+      ],
+      "acceptance_criteria_results": [
+        {
+          "criterion_id": "AC-001",
+          "status": "not_verified",
+          "evidence": "{{verification_evidence}}"
+        }
+      ],
+      "validation_results": [
+        {
+          "command": "{{executed_command}}",
+          "status": "not_executed",
+          "exit_code": null,
+          "details": "{{execution_details}}"
+        }
+      ],
+      "unresolved_issues": [
+        "{{unresolved_issue}}"
+      ],
+      "human_intervention": {
+        "required": false,
+        "reason": null,
+        "action_required": null,
+        "resume_condition": null
+      },
+      "execution_metadata": {
+        "attempt_count": 0,
+        "started_at": null,
+        "completed_at": null,
+        "base_commit": null,
+        "completion_commit": null,
+        "branch": null
+      }
+    },
+    "reporting_rules": [
+      "Return valid JSON without additional Markdown formatting.",
+      "Report only changes and results supported by actual execution evidence.",
+      "Never claim that a command, build, or test succeeded unless it was executed successfully.",
+      "Distinguish completed, blocked, and failed execution.",
+      "Report every failed or unexecuted required validation.",
+      "Identify pre-existing failures separately from implementation failures.",
+      "Include evidence for every acceptance criterion.",
+      "Do not omit unresolved issues.",
+      "Do not claim completion when mandatory acceptance criteria remain unsatisfied.",
+      "Update execution tracking using actual execution events.",
+      "Preserve execution evidence across retries and resumptions.",
+      "Never fabricate Git commits, timestamps, test results, or modified files.",
+      "Identify human intervention requirements explicitly.",
+      "Return null for unavailable metadata rather than inventing values."
+    ],
+    "status_definitions": {
+      "completed": "All mandatory requirements and acceptance criteria are satisfied, and all required validation checks pass.",
+      "blocked": "Execution cannot be completed because of an unresolved essential ambiguity, unavailable dependency, external blocker, or required human intervention.",
+      "failed": "Implementation or required validation failed and the task cannot be considered complete."
+    }
+  }
+}

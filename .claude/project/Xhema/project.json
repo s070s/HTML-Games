@@ -1,0 +1,25 @@
+{
+  "project_id": "Xhema",
+  "prefix": "XH",
+  "title": "Xhema - abstract conveyor combination puzzle (mobile casual, Android then iOS)",
+  "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games\\Xhema",
+  "target_projects": [],
+  "target_frameworks": ["TypeScript web game (Vite) wrapped as a native app by Capacitor; Android first, iOS later"],
+  "sdk_version": null,
+  "background": "A mobile casual puzzle for the Google Play and App Store: four conveyor belts carry parts that wrap around at the edges; belts change direction; the player turns parts and combines parts; successful combinations rise into a fixed layer where adjacent parts chain for bonus points. It has a progression system with in-app purchases. The owner's GDD is SPEC.md section 1; the open design details are settled by the questionnaire in XH-REQ-01. The repo folder C:\\Users\\GS\\Desktop\\Dev\\HTML Games\\Xhema holds the game's code (HTML Games git repo).",
+  "technical": [
+    "Stack decided 2026-12-09: TypeScript, HTML, CSS; Capacitor for the Android and iOS apps (docs/ENGINE-DECISION.md). Versions, layout and commands are fixed in XH-REQ-02.",
+    "Do not add dependencies or run installs without asking."
+  ],
+  "additional": [
+    "Nothing may be assumed: every requirement and design choice is agreed with the owner before any code.",
+    "Tasks, spec and resume point live only in C:\\Users\\GS\\Desktop\\Dev\\HTML Games\\.claude\\project\\Xhema; the repo holds code and reference docs.",
+    "No CI/CD of any kind (no GitHub Actions, pipelines or automated deploys); every check runs locally (owner's global rule ci=off).",
+    "Git (owner, 2026-12-10): the code lives in the HTML Games repo (C:\\Users\\GS\\Desktop\\Dev\\HTML Games, GitHub s070s/HTML-Games) in the folder Xhema/. Work on main, commit by path as s070s; messages 'Xhema: <plain words>' for code, 'Xhema docs: <plain words>' for documents only; no AI attribution; push only after the owner's go. Mark tasks done with tasks.mjs set ... --commit <sha>.",
+    "Test-first: for every feature, first list the edge cases and failure scenarios, then write the tests, then implement until they pass."
+  ],
+  "allowed_packages": [],
+  "forbidden_packages": [],
+  "restricted_paths": [".env*", "any secrets or credential files"],
+  "validation_commands": []
+}

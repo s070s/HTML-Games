@@ -1,0 +1,4 @@
+heavy: exit 0 after 21.9 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-10-224153-22808-node.log
+MODE base EDIT false only Sway pose exit 0
+PASS 11 / 11 in 22 s; 0 known headless limits, 0 other failures
+slowest: 8766 ms Sway pose (P17-11): a slip hit on any recovery tick does not | 6029 ms Sway pose (P3-11): on every i-frame tick the drawn head and  | 1944 ms Sway pose (P17-11): on every level a drawn sway - back, and  | 1591 ms Sway pose (P3-11): the drawn l

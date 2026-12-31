@@ -1,0 +1,4 @@
+{"tag":"base-1","a":"kai","b":"kai","diff":"hard","from":1,"seeds":200,"seat0":112,"seat1":88,"draws":0,"meanSeconds":36.6}
+{"tag":"base-1","a":"kai","b":"kai_sway","diff":"hard","from":1,"seeds":200,"seat0":67,"seat1":133,"draws":0,"meanSeconds":32.4}
+{"tag":"base-1","a":"kai_sway","b":"kai","diff":"hard","from":1,"seeds":200,"seat0":142,"seat1":58,"draws":0,"meanSeconds":33.2}
+{"tag":"base-1","a":"kai_sway","b":"kai_sway","diff":"hard","from":1,"seeds":200,"seat0":107,"seat1":93,"draws":0,"meanSeconds":30.7}

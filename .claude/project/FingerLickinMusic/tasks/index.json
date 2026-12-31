@@ -1,0 +1,1894 @@
+{
+  "resume_task_id": "FLM-FIX-01",
+  "resume_label": "next task",
+  "tasks": [
+    {
+      "task_id": "FLM-T00.01",
+      "execution_order": 10,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "End-to-end table of contents and plan validation"
+    },
+    {
+      "task_id": "FLM-T00.02",
+      "execution_order": 20,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Architecture and technology decision record"
+    },
+    {
+      "task_id": "FLM-T00.03",
+      "execution_order": 30,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Failure definitions, interface contracts and timeline protocol"
+    },
+    {
+      "task_id": "FLM-T00.04",
+      "execution_order": 40,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Quantitative performance targets"
+    },
+    {
+      "task_id": "FLM-T00.05",
+      "execution_order": 50,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Risk register and severity classification"
+    },
+    {
+      "task_id": "FLM-T00.06",
+      "execution_order": 60,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Requirements-to-test traceability matrix"
+    },
+    {
+      "task_id": "FLM-T00.07",
+      "execution_order": 70,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Planning approval gate"
+    },
+    {
+      "task_id": "FLM-T00.08",
+      "execution_order": 80,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Repository preconditions, implementation branch and folders"
+    },
+    {
+      "task_id": "FLM-T00.09",
+      "execution_order": 90,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Development ledger and status files"
+    },
+    {
+      "task_id": "FLM-T01.01",
+      "execution_order": 100,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Source tree, shell.html and module skeleton"
+    },
+    {
+      "task_id": "FLM-T01.02",
+      "execution_order": 110,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Single-file dependency and packaging budget"
+    },
+    {
+      "task_id": "FLM-T01.03",
+      "execution_order": 120,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "M-01 Core: namespace, event bus, tracked timers and listeners, log, utilities"
+    },
+    {
+      "task_id": "FLM-T01.04",
+      "execution_order": 130,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Capability detection, error reporting and diagnostics export"
+    },
+    {
+      "task_id": "FLM-T01.05",
+      "execution_order": 140,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Automated quality gates and regression testing"
+    },
+    {
+      "task_id": "FLM-T01.06",
+      "execution_order": 150,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "M-26 UI framework: screen stack, widgets, dialogs, toasts, theme tokens and responsive layout"
+    },
+    {
+      "task_id": "FLM-T01.07",
+      "execution_order": 160,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Accessibility requirements"
+    },
+    {
+      "task_id": "FLM-T01.08",
+      "execution_order": 170,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Settings persistence subset and schema validation"
+    },
+    {
+      "task_id": "FLM-T01.09",
+      "execution_order": 180,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Mode manager, teardown contract and leak counters"
+    },
+    {
+      "task_id": "FLM-T01.10",
+      "execution_order": 190,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Boot sequence, capability gate and standalone operation"
+    },
+    {
+      "task_id": "FLM-T01.11",
+      "execution_order": 200,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Main menu, first launch, settings, help, about and diagnostics screens"
+    },
+    {
+      "task_id": "FLM-T01.12",
+      "execution_order": 210,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Status discipline and Phase 01 gate"
+    },
+    {
+      "task_id": "FLM-T02.01",
+      "execution_order": 220,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "M-02 Theory: pitch classes, spelling, scale and chord tables, GM names"
+    },
+    {
+      "task_id": "FLM-T02.02",
+      "execution_order": 230,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "M-03 Model: Song, Track, events, ordering, pairing and validation"
+    },
+    {
+      "task_id": "FLM-T02.03",
+      "execution_order": 240,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "TempoMap, MeterMap, KeyMap and musical position conversion"
+    },
+    {
+      "task_id": "FLM-T02.04",
+      "execution_order": 250,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "M-04 Transport state machine, audio-clock anchoring and positionAt"
+    },
+    {
+      "task_id": "FLM-T02.05",
+      "execution_order": 260,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Seek, loop, count-in, speed and tempo-change rules"
+    },
+    {
+      "task_id": "FLM-T02.06",
+      "execution_order": 270,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Unified musical engine and event architecture"
+    },
+    {
+      "task_id": "FLM-T02.07",
+      "execution_order": 280,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Timing, scheduling, and drift test plan"
+    },
+    {
+      "task_id": "FLM-T02.08",
+      "execution_order": 290,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Shared transport bar"
+    },
+    {
+      "task_id": "FLM-T02.09",
+      "execution_order": 300,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Phase 02 gate"
+    },
+    {
+      "task_id": "FLM-T03.01",
+      "execution_order": 310,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "M-07 Input core: keyboard source, InputEvent normalization and audio-time anchor"
+    },
+    {
+      "task_id": "FLM-T03.02",
+      "execution_order": 320,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Pointer, touch pad, gamepad and optional Web MIDI sources"
+    },
+    {
+      "task_id": "FLM-T03.03",
+      "execution_order": 330,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Input lifecycle and simultaneous-press tests"
+    },
+    {
+      "task_id": "FLM-T03.04",
+      "execution_order": 340,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Configurable controls, remapping and the Help and Controls entry"
+    },
+    {
+      "task_id": "FLM-T03.05",
+      "execution_order": 350,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "M-08 Mapper: profiles A-F and musical actions"
+    },
+    {
+      "task_id": "FLM-T03.06",
+      "execution_order": 360,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Notes, intervals, chords, scales, holds and sustain in the mapper"
+    },
+    {
+      "task_id": "FLM-T03.07",
+      "execution_order": 370,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "M-09 Judge: judgment windows, timing comparison and calibration applied once"
+    },
+    {
+      "task_id": "FLM-T03.08",
+      "execution_order": 380,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Score, combo, accuracy and deterministic replay"
+    },
+    {
+      "task_id": "FLM-T03.09",
+      "execution_order": 390,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Calibration settings and DLG-Calibration input step"
+    },
+    {
+      "task_id": "FLM-T03.10",
+      "execution_order": 400,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Instrument-mode gameplay binding with a test chart"
+    },
+    {
+      "task_id": "FLM-T03.11",
+      "execution_order": 410,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Deferred register (Phase 03)"
+    },
+    {
+      "task_id": "FLM-T03.12",
+      "execution_order": 420,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Phase 03 gate"
+    },
+    {
+      "task_id": "FLM-T04.01",
+      "execution_order": 430,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "M-05 AudioContext lifecycle, unlock gesture and audio state machine"
+    },
+    {
+      "task_id": "FLM-T04.02",
+      "execution_order": 440,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Bus graph, channel strips, master limiter, metronome and volume controls"
+    },
+    {
+      "task_id": "FLM-T04.03",
+      "execution_order": 450,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "VoiceAllocator, polyphony caps and note stealing"
+    },
+    {
+      "task_id": "FLM-T04.04",
+      "execution_order": 460,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Lookahead Scheduler on the audio clock"
+    },
+    {
+      "task_id": "FLM-T04.05",
+      "execution_order": 470,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Note lifecycle, sustain pedal, panic and release guarantees"
+    },
+    {
+      "task_id": "FLM-T04.06",
+      "execution_order": 480,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "M-06 Instruments: definitions, family templates, voices and drum kit"
+    },
+    {
+      "task_id": "FLM-T04.07",
+      "execution_order": 490,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Audio fidelity and General MIDI coverage strategy"
+    },
+    {
+      "task_id": "FLM-T04.08",
+      "execution_order": 500,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Audio lifecycle and recovery matrix"
+    },
+    {
+      "task_id": "FLM-T04.09",
+      "execution_order": 510,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Audio diagnostics, latency estimate and calibration listen step"
+    },
+    {
+      "task_id": "FLM-T04.10",
+      "execution_order": 520,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "M-30 built-in demo arrangements, tutorial data and catalog registration"
+    },
+    {
+      "task_id": "FLM-T04.11",
+      "execution_order": 530,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Deferred register (Phase 04)"
+    },
+    {
+      "task_id": "FLM-FIX-01",
+      "execution_order": 540,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T04.11"
+      ],
+      "title": "Apply the approved plan patches OI-50 and D113 and prove every instrument sounds"
+    },
+    {
+      "task_id": "FLM-OWN-01",
+      "execution_order": 550,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [],
+      "title": "Owner: this account's usage limit and the push rule"
+    },
+    {
+      "task_id": "FLM-OWN-02",
+      "execution_order": 560,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [],
+      "title": "Owner: confirm settings row input.keys.more (D38)"
+    },
+    {
+      "task_id": "FLM-OWN-03",
+      "execution_order": 570,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [],
+      "title": "Owner: approve the Part 7.11 text catalog patch for S-INP-09 (D52), S-AUD-01..05 (D88) and the calibration listen texts (T04.09)"
+    },
+    {
+      "task_id": "FLM-OWN-04",
+      "execution_order": 580,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [],
+      "title": "Owner: delete the locked browser profile folders %TEMP%\\claude\\flm-profile-*"
+    },
+    {
+      "task_id": "FLM-T04.12",
+      "execution_order": 590,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T04.01",
+        "FLM-T04.02",
+        "FLM-T04.03",
+        "FLM-T04.04",
+        "FLM-T04.05",
+        "FLM-T04.06",
+        "FLM-T04.07",
+        "FLM-T04.08",
+        "FLM-T04.09",
+        "FLM-T04.10",
+        "FLM-T04.11",
+        "FLM-FIX-01"
+      ],
+      "title": "Phase 04 gate"
+    },
+    {
+      "task_id": "FLM-T05.01",
+      "execution_order": 600,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T04.12"
+      ],
+      "title": "M-18 renderer initialization, tier selection and WebGL fallback chain"
+    },
+    {
+      "task_id": "FLM-T05.02",
+      "execution_order": 610,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T05.01"
+      ],
+      "title": "Scene graph, camera, lights, materials and draw batching"
+    },
+    {
+      "task_id": "FLM-T05.03",
+      "execution_order": 620,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T05.02",
+        "FLM-T04.04"
+      ],
+      "title": "Quality tiers, automatic downgrade and render-loop independence"
+    },
+    {
+      "task_id": "FLM-T05.04",
+      "execution_order": 630,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T05.02"
+      ],
+      "title": "M-19 Rig: skeleton, procedural mesh, attachment points and two-bone IK"
+    },
+    {
+      "task_id": "FLM-T05.05",
+      "execution_order": 640,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T05.04",
+        "FLM-T04.06"
+      ],
+      "title": "M-20 per-instrument animation controllers and Animation.Mixer"
+    },
+    {
+      "task_id": "FLM-T05.06",
+      "execution_order": 650,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T05.05"
+      ],
+      "title": "Abstract visualizers, beat and section indicators, reduced motion"
+    },
+    {
+      "task_id": "FLM-T05.07",
+      "execution_order": 660,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T05.05",
+        "FLM-T05.06"
+      ],
+      "title": "M-21 Stage: composition, performer slots, props, effects and camera presets"
+    },
+    {
+      "task_id": "FLM-T05.08",
+      "execution_order": 670,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T05.07"
+      ],
+      "title": "StageDirector camera direction and solo emphasis"
+    },
+    {
+      "task_id": "FLM-T05.09",
+      "execution_order": 680,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T05.07",
+        "FLM-T03.07"
+      ],
+      "title": "Note highway in the 3D tiers and on Flat2D"
+    },
+    {
+      "task_id": "FLM-T05.10",
+      "execution_order": 690,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T05.03",
+        "FLM-T05.08",
+        "FLM-T05.09",
+        "FLM-T03.10"
+      ],
+      "title": "Instrument-specific animation and stage direction"
+    },
+    {
+      "task_id": "FLM-T05.11",
+      "execution_order": 700,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T05.10"
+      ],
+      "title": "Rendering degradation and resource-cleanup tests"
+    },
+    {
+      "task_id": "FLM-T05.12",
+      "execution_order": 710,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T05.01",
+        "FLM-T05.02",
+        "FLM-T05.03",
+        "FLM-T05.04",
+        "FLM-T05.05",
+        "FLM-T05.06",
+        "FLM-T05.07",
+        "FLM-T05.08",
+        "FLM-T05.09",
+        "FLM-T05.10",
+        "FLM-T05.11"
+      ],
+      "title": "Phase 05 gate"
+    },
+    {
+      "task_id": "FLM-T06.01",
+      "execution_order": 720,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T05.12"
+      ],
+      "title": "Free Play key, scale, tempo and meter settings"
+    },
+    {
+      "task_id": "FLM-T06.02",
+      "execution_order": 730,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T06.01"
+      ],
+      "title": "Metronome and count-in for live play"
+    },
+    {
+      "task_id": "FLM-T06.03",
+      "execution_order": 740,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T06.01",
+        "FLM-T06.02"
+      ],
+      "title": "Live mapper for Free Play: profiles, octave, register, length, velocity, sustain"
+    },
+    {
+      "task_id": "FLM-T06.04",
+      "execution_order": 750,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T06.03"
+      ],
+      "title": "Live input-to-sound latency and held-note release"
+    },
+    {
+      "task_id": "FLM-T06.05",
+      "execution_order": 760,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T06.02",
+        "FLM-T06.03",
+        "FLM-T06.04"
+      ],
+      "title": "Recorder core, RecordingTake and take replay"
+    },
+    {
+      "task_id": "FLM-T06.06",
+      "execution_order": 770,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T06.01",
+        "FLM-T06.03",
+        "FLM-T06.05"
+      ],
+      "title": "SCR-FreePlay screen and the freeplay mode"
+    },
+    {
+      "task_id": "FLM-T06.07",
+      "execution_order": 780,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T06.01",
+        "FLM-T06.02",
+        "FLM-T06.03",
+        "FLM-T06.04",
+        "FLM-T06.05",
+        "FLM-T06.06"
+      ],
+      "title": "Phase 6 gate"
+    },
+    {
+      "task_id": "FLM-T07.01",
+      "execution_order": 790,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T06.07"
+      ],
+      "title": "SMF reader: header, chunks, VLQ, running status and division"
+    },
+    {
+      "task_id": "FLM-T07.02",
+      "execution_order": 800,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T07.01"
+      ],
+      "title": "SMF events into the Song model: notes, controllers, programs, meta and maps"
+    },
+    {
+      "task_id": "FLM-T07.03",
+      "execution_order": 810,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T07.02"
+      ],
+      "title": "Import pipeline: validation, identification, normalization, limits and audio files"
+    },
+    {
+      "task_id": "FLM-T07.04",
+      "execution_order": 820,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T07.01",
+        "FLM-T07.02",
+        "FLM-T07.03"
+      ],
+      "title": "MIDI parser edge-case corpus"
+    },
+    {
+      "task_id": "FLM-T07.05",
+      "execution_order": 830,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T07.03"
+      ],
+      "title": "Data-driven instruments and extensible import adapters"
+    },
+    {
+      "task_id": "FLM-T07.06",
+      "execution_order": 840,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T07.02",
+        "FLM-T07.05"
+      ],
+      "title": "Imported song playback: tempo map, polyphony, seek by bar and beat, loop"
+    },
+    {
+      "task_id": "FLM-T07.07",
+      "execution_order": 850,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T07.06"
+      ],
+      "title": "Imported events drive instrument animation and the band"
+    },
+    {
+      "task_id": "FLM-T07.08",
+      "execution_order": 860,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T07.03",
+        "FLM-T07.06"
+      ],
+      "title": "Import inspection and automatic chart generation"
+    },
+    {
+      "task_id": "FLM-T07.09",
+      "execution_order": 870,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T07.03",
+        "FLM-T07.08"
+      ],
+      "title": "Import entry points, Song Library and catalog registration"
+    },
+    {
+      "task_id": "FLM-T07.10",
+      "execution_order": 880,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T07.01",
+        "FLM-T07.02",
+        "FLM-T07.03",
+        "FLM-T07.04",
+        "FLM-T07.05",
+        "FLM-T07.06",
+        "FLM-T07.07",
+        "FLM-T07.08",
+        "FLM-T07.09"
+      ],
+      "title": "Phase 7 gate"
+    },
+    {
+      "task_id": "FLM-T08.01",
+      "execution_order": 890,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T07.10"
+      ],
+      "title": "Four-button mapping and adaptive difficulty"
+    },
+    {
+      "task_id": "FLM-T08.02",
+      "execution_order": 900,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T08.01"
+      ],
+      "title": "Scoring boundary-condition tests"
+    },
+    {
+      "task_id": "FLM-T08.03",
+      "execution_order": 910,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T08.02"
+      ],
+      "title": "Note highway readability, feedback and non-color cues"
+    },
+    {
+      "task_id": "FLM-T08.04",
+      "execution_order": 920,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T08.01",
+        "FLM-T08.02",
+        "FLM-T08.03"
+      ],
+      "title": "Instrument Mode runs: backing tracks, target part, speed and practice tools"
+    },
+    {
+      "task_id": "FLM-T08.05",
+      "execution_order": 930,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T08.04"
+      ],
+      "title": "Quick Play and Instrument Mode selection"
+    },
+    {
+      "task_id": "FLM-T08.06",
+      "execution_order": 940,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T08.04"
+      ],
+      "title": "Performance summaries, SCR-Results and result history"
+    },
+    {
+      "task_id": "FLM-T08.07",
+      "execution_order": 950,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T08.04",
+        "FLM-T08.05",
+        "FLM-T08.06",
+        "FLM-T06.05"
+      ],
+      "title": "Onboarding and contextual interface design"
+    },
+    {
+      "task_id": "FLM-T08.08",
+      "execution_order": 960,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T08.01",
+        "FLM-T08.02",
+        "FLM-T08.03",
+        "FLM-T08.04",
+        "FLM-T08.05",
+        "FLM-T08.06",
+        "FLM-T08.07"
+      ],
+      "title": "Phase 8 gate"
+    },
+    {
+      "task_id": "FLM-T09.01",
+      "execution_order": 970,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T08.08"
+      ],
+      "title": "Project schema v1, validation, serialization and size accounting"
+    },
+    {
+      "task_id": "FLM-T09.02",
+      "execution_order": 980,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.01"
+      ],
+      "title": "Non-destructive studio editing"
+    },
+    {
+      "task_id": "FLM-T09.03",
+      "execution_order": 990,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.01"
+      ],
+      "title": "Storage engine: safe write, routing, storage modes and verified saves"
+    },
+    {
+      "task_id": "FLM-T09.04",
+      "execution_order": 1000,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.03"
+      ],
+      "title": "Project library: open, rename, delete, backups, tab lock and save conflicts"
+    },
+    {
+      "task_id": "FLM-T09.05",
+      "execution_order": 1010,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.02",
+        "FLM-T09.04"
+      ],
+      "title": "Studio session and track lifecycle"
+    },
+    {
+      "task_id": "FLM-T09.06",
+      "execution_order": 1020,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.05",
+        "FLM-T06.05"
+      ],
+      "title": "Recording workflow, overdub and loop recording"
+    },
+    {
+      "task_id": "FLM-T09.07",
+      "execution_order": 1030,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.03",
+        "FLM-T09.06"
+      ],
+      "title": "Recording integrity and project recovery tests"
+    },
+    {
+      "task_id": "FLM-T09.08",
+      "execution_order": 1040,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.02",
+        "FLM-T09.05"
+      ],
+      "title": "Piano roll, quantize, markers, sections and arrangement overview"
+    },
+    {
+      "task_id": "FLM-T09.09",
+      "execution_order": 1050,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.05"
+      ],
+      "title": "Mixer: volume, pan, mute, solo, peak and clipping"
+    },
+    {
+      "task_id": "FLM-T09.10",
+      "execution_order": 1060,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.03",
+        "FLM-T09.06",
+        "FLM-T07.02"
+      ],
+      "title": "Exports: MIDI, project file and WAV mix"
+    },
+    {
+      "task_id": "FLM-T09.11",
+      "execution_order": 1070,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.03",
+        "FLM-T09.06",
+        "FLM-T09.07"
+      ],
+      "title": "Autosave, recovery, and fault injection"
+    },
+    {
+      "task_id": "FLM-T09.12",
+      "execution_order": 1080,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.03",
+        "FLM-T09.04",
+        "FLM-T09.11"
+      ],
+      "title": "Storage quota and project migration tests"
+    },
+    {
+      "task_id": "FLM-T09.13",
+      "execution_order": 1090,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.05",
+        "FLM-T09.11"
+      ],
+      "title": "Unsaved-work guards, destructive confirmations and mode transitions"
+    },
+    {
+      "task_id": "FLM-T09.14",
+      "execution_order": 1100,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.01",
+        "FLM-T09.02",
+        "FLM-T09.03",
+        "FLM-T09.04",
+        "FLM-T09.05",
+        "FLM-T09.06",
+        "FLM-T09.07",
+        "FLM-T09.08",
+        "FLM-T09.09",
+        "FLM-T09.10",
+        "FLM-T09.11",
+        "FLM-T09.12",
+        "FLM-T09.13"
+      ],
+      "title": "Phase 9 gate"
+    },
+    {
+      "task_id": "FLM-T10.01",
+      "execution_order": 1110,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T09.14"
+      ],
+      "title": "CharacterConfig schema, options catalog and validation"
+    },
+    {
+      "task_id": "FLM-T10.02",
+      "execution_order": 1120,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T10.01"
+      ],
+      "title": "Rig and animation compatibility of every appearance"
+    },
+    {
+      "task_id": "FLM-T10.03",
+      "execution_order": 1130,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T10.01",
+        "FLM-T10.02"
+      ],
+      "title": "Presets, randomize and character and settings files"
+    },
+    {
+      "task_id": "FLM-T10.04",
+      "execution_order": 1140,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T10.02",
+        "FLM-T10.03"
+      ],
+      "title": "SCR-Characters editor and the customize mode"
+    },
+    {
+      "task_id": "FLM-T10.05",
+      "execution_order": 1150,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T10.04",
+        "FLM-T09.03"
+      ],
+      "title": "Live character edits, persistence and project integration"
+    },
+    {
+      "task_id": "FLM-T10.06",
+      "execution_order": 1160,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T08.06",
+        "FLM-T10.04"
+      ],
+      "title": "Player progression and performance history"
+    },
+    {
+      "task_id": "FLM-T10.07",
+      "execution_order": 1170,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T10.01",
+        "FLM-T10.02",
+        "FLM-T10.03",
+        "FLM-T10.04",
+        "FLM-T10.05",
+        "FLM-T10.06"
+      ],
+      "title": "Phase 10 gate"
+    },
+    {
+      "task_id": "FLM-T11.01",
+      "execution_order": 1180,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T10.07",
+        "FLM-T02.09",
+        "FLM-T01.12"
+      ],
+      "title": "Dance chart model, constants and validation"
+    },
+    {
+      "task_id": "FLM-T11.02",
+      "execution_order": 1190,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.01",
+        "FLM-T08.08"
+      ],
+      "title": "Dance chart generator and difficulty settings"
+    },
+    {
+      "task_id": "FLM-T11.03",
+      "execution_order": 1200,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.01",
+        "FLM-T03.12",
+        "FLM-T08.08"
+      ],
+      "title": "Step input mapping and dance layouts"
+    },
+    {
+      "task_id": "FLM-T11.04",
+      "execution_order": 1210,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.01",
+        "FLM-T11.02",
+        "FLM-T11.03",
+        "FLM-T08.08"
+      ],
+      "title": "Dance scoring through the shared Judge"
+    },
+    {
+      "task_id": "FLM-T11.05",
+      "execution_order": 1220,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.04",
+        "FLM-T05.12",
+        "FLM-T10.07"
+      ],
+      "title": "Choreography controller"
+    },
+    {
+      "task_id": "FLM-T11.06",
+      "execution_order": 1230,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.01",
+        "FLM-T11.02",
+        "FLM-T09.14"
+      ],
+      "title": "Custom dance chart import, export and persistence"
+    },
+    {
+      "task_id": "FLM-T11.07",
+      "execution_order": 1240,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.04",
+        "FLM-T05.12",
+        "FLM-T08.08"
+      ],
+      "title": "Dance highway, receptors and stage themes"
+    },
+    {
+      "task_id": "FLM-T11.08",
+      "execution_order": 1250,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.02",
+        "FLM-T11.03",
+        "FLM-T11.04",
+        "FLM-T11.05",
+        "FLM-T11.06",
+        "FLM-T11.07",
+        "FLM-T08.08",
+        "FLM-T10.07"
+      ],
+      "title": "Dance-mode gameplay and choreography"
+    },
+    {
+      "task_id": "FLM-T11.09",
+      "execution_order": 1260,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.04",
+        "FLM-T11.08",
+        "FLM-T08.08"
+      ],
+      "title": "Practice panel for instrument and dance runs"
+    },
+    {
+      "task_id": "FLM-T11.10",
+      "execution_order": 1270,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.04",
+        "FLM-T11.07",
+        "FLM-T11.08",
+        "FLM-T11.09",
+        "FLM-T10.07"
+      ],
+      "title": "Dance and practice progression, challenges and cosmetic unlocks"
+    },
+    {
+      "task_id": "FLM-T11.11",
+      "execution_order": 1280,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.01",
+        "FLM-T11.10",
+        "FLM-T01.12"
+      ],
+      "title": "Dance-chart validation tests"
+    },
+    {
+      "task_id": "FLM-T11.12",
+      "execution_order": 1290,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.08"
+      ],
+      "title": "Deferred register (Phase 11)"
+    },
+    {
+      "task_id": "FLM-T11.13",
+      "execution_order": 1300,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.01",
+        "FLM-T11.12"
+      ],
+      "title": "Phase 11 gate"
+    },
+    {
+      "task_id": "FLM-T12.01",
+      "execution_order": 1310,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T11.13",
+        "FLM-T01.12"
+      ],
+      "title": "ZIP reader and inflate"
+    },
+    {
+      "task_id": "FLM-T12.02",
+      "execution_order": 1320,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T12.01",
+        "FLM-T02.09"
+      ],
+      "title": "MusicXML structure: parts, measures, notes, durations, chords and ties"
+    },
+    {
+      "task_id": "FLM-T12.03",
+      "execution_order": 1330,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T12.02"
+      ],
+      "title": "MusicXML expression, tempo, repeats, transposition and warnings"
+    },
+    {
+      "task_id": "FLM-T12.04",
+      "execution_order": 1340,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T12.03",
+        "FLM-T02.09"
+      ],
+      "title": "Guitar Pro reader: versions, structure, tuning, capo and durations"
+    },
+    {
+      "task_id": "FLM-T12.05",
+      "execution_order": 1350,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T12.04"
+      ],
+      "title": "Guitar Pro note effects and warnings"
+    },
+    {
+      "task_id": "FLM-T12.06",
+      "execution_order": 1360,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T12.03",
+        "FLM-T12.05",
+        "FLM-T07.10"
+      ],
+      "title": "MusicXML and Guitar Pro adapters in the import pipeline"
+    },
+    {
+      "task_id": "FLM-T12.07",
+      "execution_order": 1370,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T12.06",
+        "FLM-T08.08",
+        "FLM-T09.14"
+      ],
+      "title": "Audio file adapter and backing audio tracks"
+    },
+    {
+      "task_id": "FLM-T12.08",
+      "execution_order": 1380,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T12.01",
+        "FLM-T12.07",
+        "FLM-T07.10"
+      ],
+      "title": "MusicXML and Guitar Pro compatibility matrix"
+    },
+    {
+      "task_id": "FLM-T12.09",
+      "execution_order": 1390,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T12.06",
+        "FLM-T12.08"
+      ],
+      "title": "Deferred register (Phase 12)"
+    },
+    {
+      "task_id": "FLM-T12.10",
+      "execution_order": 1400,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T12.01",
+        "FLM-T12.09"
+      ],
+      "title": "Phase 12 gate"
+    },
+    {
+      "task_id": "FLM-T13.01",
+      "execution_order": 1410,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T12.10",
+        "FLM-T02.09",
+        "FLM-T04.12",
+        "FLM-T08.08"
+      ],
+      "title": "Multiplayer modes and synchronization architecture"
+    },
+    {
+      "task_id": "FLM-T13.02",
+      "execution_order": 1420,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T13.01"
+      ],
+      "title": "Message validation, size caps, ordering and rate limits"
+    },
+    {
+      "task_id": "FLM-T13.03",
+      "execution_order": 1430,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T13.02",
+        "FLM-T01.12"
+      ],
+      "title": "Invite and answer codes, WebRTC signaling and the STUN option"
+    },
+    {
+      "task_id": "FLM-T13.04",
+      "execution_order": 1440,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T13.03",
+        "FLM-T04.12"
+      ],
+      "title": "Clock synchronization and the shared timeline"
+    },
+    {
+      "task_id": "FLM-T13.05",
+      "execution_order": 1450,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T13.04",
+        "FLM-T10.07",
+        "FLM-T08.08"
+      ],
+      "title": "Room lifecycle, lobby, identity, ready states and chart selection"
+    },
+    {
+      "task_id": "FLM-T13.06",
+      "execution_order": 1460,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T13.05",
+        "FLM-T08.08"
+      ],
+      "title": "Host-authoritative judging, per-player scores and results"
+    },
+    {
+      "task_id": "FLM-T13.07",
+      "execution_order": 1470,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T13.06",
+        "FLM-T04.12"
+      ],
+      "title": "Pause, resume, reconnection, departure, expiry and cleanup"
+    },
+    {
+      "task_id": "FLM-T13.08",
+      "execution_order": 1480,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T13.07",
+        "FLM-T01.12"
+      ],
+      "title": "Relay server and the Online edition"
+    },
+    {
+      "task_id": "FLM-T13.09",
+      "execution_order": 1490,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T13.03",
+        "FLM-T13.08",
+        "FLM-T01.12"
+      ],
+      "title": "SCR-Multiplayer, privacy statement and standalone fallback"
+    },
+    {
+      "task_id": "FLM-T13.10",
+      "execution_order": 1500,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T13.01",
+        "FLM-T13.09",
+        "FLM-T01.12"
+      ],
+      "title": "Multiplayer synchronization and security tests"
+    },
+    {
+      "task_id": "FLM-T13.11",
+      "execution_order": 1510,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T13.07",
+        "FLM-T13.09"
+      ],
+      "title": "Deferred register (Phase 13)"
+    },
+    {
+      "task_id": "FLM-T13.12",
+      "execution_order": 1520,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T13.01",
+        "FLM-T13.11"
+      ],
+      "title": "Phase 13 gate"
+    },
+    {
+      "task_id": "FLM-T14.01",
+      "execution_order": 1530,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T13.12",
+        "FLM-T04.12"
+      ],
+      "title": "General MIDI instrument coverage and fidelity review"
+    },
+    {
+      "task_id": "FLM-T14.02",
+      "execution_order": 1540,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T14.01",
+        "FLM-T09.14",
+        "FLM-T12.10"
+      ],
+      "title": "Voice allocation, polyphony and resource limits"
+    },
+    {
+      "task_id": "FLM-T14.03",
+      "execution_order": 1550,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T14.02",
+        "FLM-T09.14"
+      ],
+      "title": "Global reverb and the effects chain"
+    },
+    {
+      "task_id": "FLM-T14.04",
+      "execution_order": 1560,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T14.02",
+        "FLM-T05.12"
+      ],
+      "title": "Rendering optimization and graceful degradation"
+    },
+    {
+      "task_id": "FLM-T14.05",
+      "execution_order": 1570,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T14.01",
+        "FLM-T14.04",
+        "FLM-T01.12"
+      ],
+      "title": "Startup and loading budgets"
+    },
+    {
+      "task_id": "FLM-T14.06",
+      "execution_order": 1580,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T14.04",
+        "FLM-T14.05",
+        "FLM-T03.12",
+        "FLM-T04.12"
+      ],
+      "title": "Mobile performance profiles"
+    },
+    {
+      "task_id": "FLM-T14.07",
+      "execution_order": 1590,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T14.02",
+        "FLM-T14.04",
+        "FLM-T14.06",
+        "FLM-T05.12"
+      ],
+      "title": "Memory, cleanup and long-session stability"
+    },
+    {
+      "task_id": "FLM-T14.08",
+      "execution_order": 1600,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T14.01",
+        "FLM-T14.03"
+      ],
+      "title": "Deferred register (Phase 14)"
+    },
+    {
+      "task_id": "FLM-T14.09",
+      "execution_order": 1610,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T14.01",
+        "FLM-T14.08"
+      ],
+      "title": "Phase 14 gate"
+    },
+    {
+      "task_id": "FLM-T15.01",
+      "execution_order": 1620,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T14.09"
+      ],
+      "title": "Full automated suite on the release-candidate build"
+    },
+    {
+      "task_id": "FLM-T15.02",
+      "execution_order": 1630,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T15.01",
+        "FLM-T09.14"
+      ],
+      "title": "Fault-injection strategy"
+    },
+    {
+      "task_id": "FLM-T15.03",
+      "execution_order": 1640,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T15.01",
+        "FLM-T15.02"
+      ],
+      "title": "Dependency failure and offline tests"
+    },
+    {
+      "task_id": "FLM-OWN-XT",
+      "execution_order": 1650,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "FLM-T15.03"
+      ],
+      "title": "Owner: run the device and other-browser tests (XT and LT rows) and report results"
+    },
+    {
+      "task_id": "FLM-T15.04",
+      "execution_order": 1660,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T15.03",
+        "FLM-T12.10",
+        "FLM-OWN-XT"
+      ],
+      "title": "Browser and standalone-file compatibility matrix"
+    },
+    {
+      "task_id": "FLM-T15.05",
+      "execution_order": 1670,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T15.04",
+        "FLM-T03.12",
+        "FLM-OWN-XT"
+      ],
+      "title": "Desktop and mobile controls on devices"
+    },
+    {
+      "task_id": "FLM-T15.06",
+      "execution_order": 1680,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T15.04",
+        "FLM-T15.05",
+        "FLM-T14.09",
+        "FLM-OWN-XT"
+      ],
+      "title": "Device performance and timing measurements"
+    },
+    {
+      "task_id": "FLM-T15.07",
+      "execution_order": 1690,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T15.04",
+        "FLM-T15.05",
+        "FLM-T15.06",
+        "FLM-T01.12",
+        "FLM-OWN-XT"
+      ],
+      "title": "Layout, accessibility and live manual test campaign"
+    },
+    {
+      "task_id": "FLM-T15.08",
+      "execution_order": 1700,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T15.01",
+        "FLM-T15.07"
+      ],
+      "title": "Phase 15 gate"
+    },
+    {
+      "task_id": "FLM-T16.01",
+      "execution_order": 1710,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T15.08",
+        "FLM-T01.12"
+      ],
+      "title": "Final build and packaging verification"
+    },
+    {
+      "task_id": "FLM-T16.02",
+      "execution_order": 1720,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T16.01"
+      ],
+      "title": "Independent validation of the delivered file"
+    },
+    {
+      "task_id": "FLM-T16.03",
+      "execution_order": 1730,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T16.01",
+        "FLM-T16.02"
+      ],
+      "title": "Complete acceptance suite and status update"
+    },
+    {
+      "task_id": "FLM-T16.04",
+      "execution_order": 1740,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T16.03",
+        "FLM-T15.02"
+      ],
+      "title": "Final failure-recovery acceptance review"
+    },
+    {
+      "task_id": "FLM-T16.05",
+      "execution_order": 1750,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T16.01"
+      ],
+      "title": "License and dependency inventory"
+    },
+    {
+      "task_id": "FLM-T16.06",
+      "execution_order": 1760,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T16.03",
+        "FLM-T16.05",
+        "FLM-T12.08",
+        "FLM-T15.04"
+      ],
+      "title": "Final compatibility and limitations documentation"
+    },
+    {
+      "task_id": "FLM-T16.07",
+      "execution_order": 1770,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T16.03",
+        "FLM-T16.04",
+        "FLM-T16.05",
+        "FLM-T16.06"
+      ],
+      "title": "Final report, known issues and status"
+    },
+    {
+      "task_id": "FLM-T16.08",
+      "execution_order": 1780,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T16.06",
+        "FLM-T13.08"
+      ],
+      "title": "Launch, usage and relay deployment instructions"
+    },
+    {
+      "task_id": "FLM-T16.09",
+      "execution_order": 1790,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T16.03",
+        "FLM-T16.04",
+        "FLM-T16.06",
+        "FLM-T16.07"
+      ],
+      "title": "Final product-quality acceptance review"
+    },
+    {
+      "task_id": "FLM-T16.10",
+      "execution_order": 1800,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "FLM-T16.01",
+        "FLM-T16.09"
+      ],
+      "title": "Final delivery"
+    },
+    {
+      "task_id": "FLM-ITCH-01",
+      "execution_order": 1810,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Upload Finger Lickin Music to itch.io with butler"
+    }
+  ]
+}

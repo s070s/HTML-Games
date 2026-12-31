@@ -1,0 +1,12 @@
+hold easy        S60: win 100 / 12/min             FA2: win 100 / 26/min             FH: win 98 / 10/min               FB2: win 100 / 12/min             
+hold normal      S60: win 100 / 12/min             FA2: win 100 / 34/min             FH: win 10 / 17/min               FB2: win 40 / 13/min              
+holdonly easy    S60: win 20 / 0/min / slip 100%   FA2: win 0 / 58/min / slip 0%     FH: win 0 / 12/min / slip 51%     FB2: win 0 / 3/min / slip 86%     
+holdonly normal  S60: win 3 / 1/min / slip 99%     FA2: win 0 / 66/min / slip 0%     FH: win 0 / 16/min / slip 45%     FB2: win 0 / 10/min / slip 67%    
+mash easy        S60: win 100 / 19/min             FA2: win 100 / 19/min             FH: win 100 / 19/min              FB2: win 100 / 20/min             
+mash normal      S60: win 50 / 34/min              FA2: win 50 / 34/min              FH: win 50 / 34/min               FB2: win 50 / 34/min              
+press easy       S60: win 100 / 17/min             FA2: win 100 / 17/min             FH: win 100 / 17/min              FB2: win 100 / 17/min             
+press normal     S60: win 98 / 22/min              FA2: win 98 / 22/min              FH: win 98 / 22/min               FB2: win 98 / 22/min              
+swhold easy      S60: win 100 / 17/min             FA2: win 100 / 17/min             FH: win 100 / 17/min              FB2: win 100 / 17/min             
+swhold normal    S60: win 100 / 23/min             FA2: win 100 / 23/min             FH: win 100 / 23/min              FB2: win 98 / 23/min              
+swpress easy     S60: win 100 / 18/min             FA2: win 100 / 18/min             FH: win 100 / 18/min              FB2: win 100 / 17/min             
+swpress normal   S60: win 100 / 26/min             FA2: win 100 / 26/min             FH: win 100 / 26/min              FB2: win 100 / 24/min             

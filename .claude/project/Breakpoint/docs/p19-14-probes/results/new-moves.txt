@@ -1,0 +1,41 @@
+**Charged attacks** (hold the last press of the string; the plain move is what a tap plays; levels count 12 and 30 ticks from the set tick)
+
+| Style | Hold | Plain move (tap) | Charged move (limb) | Level 1 (hold 12) | Level 2 (hold 30) |
+|---|---|---|---|---|---|
+| Boxing | P P P | Hook (Mid, 12/4/21, 13 dmg, 10.4 stam, stagger) | **Sunday Punch** (RA) | 5/4/21, 15.6 dmg, +3.6 stam, reach 1.3, hit 0 / block -11 | 4/4/21, 19.5 dmg, +7.3 stam, reach 1.3, knockdown, hit +2 / block -11 |
+| Kickboxing | P P K | Heavy Push Kick (Mid, 15/4/25, 12 dmg, 12.6 stam, stagger) | **Cannon Teep** (LL) | 5/4/25, 14.4 dmg, +4.4 stam, reach 1.7, hit -2 / block -14 | 4/4/25, 18 dmg, +8.8 stam, reach 1.8, knockdown, hit 0 / block -14 |
+| Karate | P P K | Kekomi Front Kick (Mid, 15/4/25, 12 dmg, 12.6 stam, stagger) | **Kime Thrust Kick** (LL) | 5/4/25, 14.4 dmg, +4.4 stam, reach 1.7, hit -2 / block -14 | 4/4/25, 18 dmg, +8.8 stam, reach 1.8, knockdown, hit 0 / block -14 |
+| Wrestling | P K | Shoulder Charge (Mid, 15/4/25, 12 dmg, 12.6 stam, stagger) | **Spear** (RA) | 5/4/25, 14.4 dmg, +4.4 stam, reach 1.2, hit -2 / block -14 | 4/4/25, 18 dmg, +8.8 stam, reach 1.3, knockdown, hit 0 / block -14 |
+| Judo | P P | Push-Out (Mid, 15/4/25, 12 dmg, 12.6 stam, stagger) | **Osoto Drive** (LA) | 5/4/25, 14.4 dmg, +4.4 stam, reach 1.4, hit -2 / block -14 | 4/4/25, 18 dmg, +8.8 stam, reach 1.4, knockdown, hit 0 / block -14 |
+| Street Brawler | P P P | Haymaker (Mid, 12/4/21, 13 dmg, 10.4 stam, stagger) | **Sledge Right** (RA) | 5/4/21, 15.6 dmg, +3.6 stam, reach 1.3, hit 0 / block -11 | 4/4/21, 19.5 dmg, +7.3 stam, reach 1.3, knockdown, hit +2 / block -11 |
+| Capoeira | K K P | Heavy Bencao (Mid, 15/4/25, 12 dmg, 12.6 stam, stagger) | **Meia-Lua de Compasso** (RL) | 5/4/25, 14.4 dmg, +4.4 stam, reach 1.7, hit -2 / block -14 | 4/4/25, 18 dmg, +8.8 stam, reach 1.8, knockdown, hit 0 / block -14 |
+| Wing Chun | P P K | Heavy Thrust Kick (Mid, 15/4/25, 12 dmg, 12.6 stam, stagger) | **Pressing Thrust Kick** (LL) | 5/4/25, 14.4 dmg, +4.4 stam, reach 1.7, hit -2 / block -14 | 4/4/25, 18 dmg, +8.8 stam, reach 1.8, stagger, hit 0 / block -14 |
+| Muay Thai | K P P | Heavy Uppercut (Mid, 16/4/27, 15 dmg, 13.8 stam, launch) | **Khao Dot Knee** (RL) | 5/4/27, 18 dmg, +4.8 stam, reach 1.2, hit -4 / block -16 | 4/4/27, 22.5 dmg, +9.7 stam, reach 1.2, launch, hit -2 / block -16 |
+| Taekwondo | K K P | Chagi Push Kick (Mid, 15/4/25, 12 dmg, 12.6 stam, stagger) | **Hook Heel Kick** (RL) | 5/4/25, 14.4 dmg, +4.4 stam, reach 1.7, hit -2 / block -14 | 4/4/25, 18 dmg, +8.8 stam, reach 1.8, knockdown, hit 0 / block -14 |
+| Sambo | P P K | Boot Push (Mid, 15/4/25, 12 dmg, 12.6 stam, stagger) | **Crushing Boot** (LL) | 5/4/25, 14.4 dmg, +4.4 stam, reach 1.7, hit -2 / block -14 | 4/4/25, 18 dmg, +8.8 stam, reach 1.8, knockdown, hit 0 / block -14 |
+| Brazilian Jiu-Jitsu | P K | Guard Push (Mid, 15/4/25, 12 dmg, 12.6 stam, stagger) | **Hip-Bump Drive** (LA) | 5/4/25, 14.4 dmg, +4.4 stam, reach 1.4, hit -2 / block -14 | 4/4/25, 18 dmg, +8.8 stam, reach 1.5, knockdown, hit 0 / block -14 |
+| Hapkido | P P P | Palm Smash (Mid, 12/4/21, 13 dmg, 10.4 stam, stagger) | **Double Palm Smash** (RA) | 5/4/21, 15.6 dmg, +3.6 stam, reach 1.3, hit 0 / block -11 | 4/4/21, 19.5 dmg, +7.3 stam, reach 1.3, knockdown, hit +2 / block -11 |
+| Kali / Eskrima | P P K | Redonda (Mid, 12/4/21, 13 dmg, 10.4 stam, stagger) | **Cross-Body Redonda** (RA) | 5/4/21, 15.6 dmg, +3.6 stam, reach 1.3, hit 0 / block -11 | 4/4/21, 19.5 dmg, +7.3 stam, reach 1.3, knockdown, hit +2 / block -11 |
+| Krav Maga | P P P | Hammer Fist (Mid, 12/4/21, 13 dmg, 10.4 stam, stagger) | **Hammer Slam** (RA) | 5/4/21, 15.6 dmg, +3.6 stam, reach 1.3, hit 0 / block -11 | 4/4/21, 19.5 dmg, +7.3 stam, reach 1.3, knockdown, hit +2 / block -11 |
+| MMA | P P K | Oblique Kick (Mid, 15/4/25, 12 dmg, 12.6 stam, stagger) | **Piston Kick** (LL) | 5/4/25, 14.4 dmg, +4.4 stam, reach 1.7, hit -2 / block -14 | 4/4/25, 18 dmg, +8.8 stam, reach 1.8, knockdown, hit 0 / block -14 |
+
+**Delayed strings** (the last press, made after the fighter has stood still for 10 ticks with the stick let go, while the string is open; the plain step is what a quicker press plays)
+
+| Style | String | Plain step (quick press) | Delayed move | Data | Hit / block |
+|---|---|---|---|---|---|
+| Boxing | P P | Cross (High, t2, 8 start, 7 dmg, hit +1 / block -6) | **Check Hook** | Mid, RA, t2, 7/3/15, 7 dmg, 6.9 stam, reach 1.25, hit | hit +1 / block -7 |
+| Kickboxing | P K | Switch Kick (High, t2, 10 start, 10 dmg, hit 0 / block -9) | **Rhythm Kick** | High, LL, t2, 8/3/15, 8 dmg, 6.9 stam, reach 1.45, hit | hit +1 / block -7 |
+| Karate | P K | Side Thrust Kick (Mid, t2, 9 start, 8 dmg, hit 0 / block -8) | **Ura Mawashi Kick** | High, RL, t2, 9/3/16, 8 dmg, 6.9 stam, reach 1.45, hit | hit 0 / block -8 |
+| Wrestling | P P | Underhook Smash (Mid, t3, 12 start, 13 dmg, hit -2 / block -11) | **Duck-Under** | Low, LL, t3, 10/4/24, 10 dmg, 10.4 stam, reach 1.3, knockdown | hit -5 / block -15 |
+| Judo | P K | Lift-Up (Mid, t3, 16 start, 15 dmg, hit -6 / block -16) | **Sleeve Drag** | High, LA, t3, 11/3/22, 10 dmg, 10.4 stam, reach 1.3, stagger | hit -2 / block -12 |
+| Street Brawler | P P | Big Right (High, t2, 8 start, 7 dmg, hit +1 / block -6) | **Sucker Punch** | Mid, RA, t2, 7/3/15, 7 dmg, 6.9 stam, reach 1.2, hit | hit +1 / block -7 |
+| Capoeira | P K | Armada (High, t2, 12 start, 11 dmg, hit 0 / block -7) | **Rabo de Arraia** | Low, LL, t2, 9/4/19, 10 dmg, 6.9 stam, reach 1.5, hit | hit 0 / block -8 |
+| Wing Chun | P P | Trap Strike (High, t2, 6 start, 6 dmg, hit +3 / block -4) | **Lap Sau Palm** | Mid, LA, t2, 6/3/14, 6.5 dmg, 6.9 stam, reach 1.3, hit | hit +2 / block -6 |
+| Muay Thai | P P | Cross (High, t2, 8 start, 7 dmg, hit +1 / block -6) | **Spinning Elbow** | Mid, RA, t2, 8/3/16, 7.5 dmg, 6.9 stam, reach 1.15, hit | hit 0 / block -8 |
+| Taekwondo | P K | Jump Round Kick (High, t2, 13 start, 10 dmg, hit -1 / block -11) | **Bandal Chagi** | Mid, RL, t2, 9/3/17, 8 dmg, 6.9 stam, reach 1.5, hit | hit -1 / block -9 |
+| Sambo | P P | Cross (High, t2, 8 start, 7 dmg, hit +1 / block -6) | **Lapel Smash** | Mid, LA, t2, 7/3/15, 7 dmg, 6.9 stam, reach 1.3, hit | hit +1 / block -7 |
+| Brazilian Jiu-Jitsu | P P | Overhook Smash (Mid, t3, 12 start, 13 dmg, hit -2 / block -11) | **Collar Drag** | High, LA, t3, 10/3/20, 10 dmg, 10.4 stam, reach 1.3, stagger | hit 0 / block -10 |
+| Hapkido | P P | Palm Cross (High, t2, 8 start, 7 dmg, hit +1 / block -6) | **Back-Hand Whip** | Mid, RA, t2, 7/3/15, 7 dmg, 6.9 stam, reach 1.2, hit | hit +1 / block -7 |
+| Kali / Eskrima | P P | Angle 1 (High, t2, 8 start, 7 dmg, hit 0 / block -7) | **Abanico** | Mid, RA, t2, 7/3/14, 6.5 dmg, 6.9 stam, reach 1.35, hit | hit +2 / block -6 |
+| Krav Maga | P P | Parry Strike (Mid, t2, 6 start, 6 dmg, hit +1 / block -6) | **Palm Heel Strike** | High, RA, t2, 6/3/14, 6.5 dmg, 6.9 stam, reach 1.25, hit | hit +2 / block -6 |
+| MMA | P K | Oblique Kick (Mid, t3, 15 start, 12 dmg, hit -4 / block -14) | **Switch Knee** | Mid, RL, t2, 9/3/17, 7.5 dmg, 6.9 stam, reach 1.2, hit | hit -1 / block -9 |

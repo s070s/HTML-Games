@@ -1,0 +1,2104 @@
+{
+  "resume_task_id": "BP-P19-19",
+  "resume_label": "in progress",
+  "tasks": [
+    {
+      "task_id": "BP-P0-01",
+      "execution_order": 10,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Create a tagged baseline commit of the current game before changes"
+    },
+    {
+      "task_id": "BP-P0-02",
+      "execution_order": 20,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Full audit of the current build"
+    },
+    {
+      "task_id": "BP-P0-03",
+      "execution_order": 30,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Fix all Critical and High findings from P0-02 that do not depend on later phases"
+    },
+    {
+      "task_id": "BP-P0-04",
+      "execution_order": 40,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Define the low-spec performance method"
+    },
+    {
+      "task_id": "BP-P0-05",
+      "execution_order": 50,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Add a developer performance overlay"
+    },
+    {
+      "task_id": "BP-P0-06",
+      "execution_order": 60,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Extend the self-test with a headless \"AI vs AI\" match runner using fixed seeds"
+    },
+    {
+      "task_id": "BP-P0-07",
+      "execution_order": 70,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Fix the findings routed to P0-07 in Appendix D"
+    },
+    {
+      "task_id": "BP-P1-01",
+      "execution_order": 80,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "RESEARCH: For each reference franchise / game, list mechanics relevant to this game:..."
+    },
+    {
+      "task_id": "BP-P1-02",
+      "execution_order": 90,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Normalize the research into one reference table"
+    },
+    {
+      "task_id": "BP-P1-03",
+      "execution_order": 100,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: select the \"best ideas not already implemented\". Rule: accept only mechanics..."
+    },
+    {
+      "task_id": "BP-P1-04",
+      "execution_order": 110,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "RESEARCH + DECIDE"
+    },
+    {
+      "task_id": "BP-P1-05",
+      "execution_order": 120,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: content counts - styles, preset fighters, levels / arenas, weapons, hazards,..."
+    },
+    {
+      "task_id": "BP-P1-06",
+      "execution_order": 130,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: list of new preset fighters (one or more per style), each with name, style,..."
+    },
+    {
+      "task_id": "BP-P1-07",
+      "execution_order": 140,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Theme audit of existing content"
+    },
+    {
+      "task_id": "BP-P1-08",
+      "execution_order": 150,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "RESEARCH: Tournament format in Dragon Ball Budokai and Budokai Tenkaichi series..."
+    },
+    {
+      "task_id": "BP-P1-09",
+      "execution_order": 160,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "RESEARCH: how other browser and console fighting games do online play (delay-based vs..."
+    },
+    {
+      "task_id": "BP-P2-01",
+      "execution_order": 170,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: final action list. Required changes from the ideas file: remove `dash`..."
+    },
+    {
+      "task_id": "BP-P2-02",
+      "execution_order": 180,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Remove dash: DASH state, `DASH_COST`, transitions, AI use, touch DASH button, gamepad..."
+    },
+    {
+      "task_id": "BP-P2-03",
+      "execution_order": 190,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Bump `KEYS_REVISION` and migrate saved key bindings"
+    },
+    {
+      "task_id": "BP-P2-04",
+      "execution_order": 200,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Touch layout redesign"
+    },
+    {
+      "task_id": "BP-P2-05",
+      "execution_order": 210,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Gamepad layout for the new action list"
+    },
+    {
+      "task_id": "BP-P2-06",
+      "execution_order": 220,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Keyboard layout for the new action list for P1 and P2"
+    },
+    {
+      "task_id": "BP-P2-07",
+      "execution_order": 230,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Quick-start onboarding"
+    },
+    {
+      "task_id": "BP-P2-08",
+      "execution_order": 240,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Update Controls screen, help text, `ACTION_LABELS`, `GAMEPAD_LABELS`, `TOUCH_LABELS`"
+    },
+    {
+      "task_id": "BP-P2-09",
+      "execution_order": 250,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Optional auto-assist input setting"
+    },
+    {
+      "task_id": "BP-P2-10",
+      "execution_order": 260,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Attack strings on every device"
+    },
+    {
+      "task_id": "BP-P3-01",
+      "execution_order": 270,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Defense choice per character"
+    },
+    {
+      "task_id": "BP-P3-02",
+      "execution_order": 280,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Define Block rules"
+    },
+    {
+      "task_id": "BP-P3-03",
+      "execution_order": 290,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Grab attacks: in a grab, Punch = elbow strike, Kick = knee strike. Distinct animations..."
+    },
+    {
+      "task_id": "BP-P3-04",
+      "execution_order": 300,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: submissions design with minimal inputs (proposal: start from a grab or a..."
+    },
+    {
+      "task_id": "BP-P3-05",
+      "execution_order": 310,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement submissions per P3-04"
+    },
+    {
+      "task_id": "BP-P3-06",
+      "execution_order": 320,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Optional heavy tackle"
+    },
+    {
+      "task_id": "BP-P3-07",
+      "execution_order": 330,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Falling: on unstable or elevated surfaces, a character with no support falls (gravity,..."
+    },
+    {
+      "task_id": "BP-P3-08",
+      "execution_order": 340,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Re-tune hitstop, juggle limit, combo reset and frame data for the new action list"
+    },
+    {
+      "task_id": "BP-P3-09",
+      "execution_order": 350,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Automatic momentum boost"
+    },
+    {
+      "task_id": "BP-P3-10",
+      "execution_order": 360,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Combo audit and redesign for balance"
+    },
+    {
+      "task_id": "BP-P3-11",
+      "execution_order": 370,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Sway that looks right"
+    },
+    {
+      "task_id": "BP-P4-01",
+      "execution_order": 380,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Support N fighters in one scene"
+    },
+    {
+      "task_id": "BP-P4-02",
+      "execution_order": 390,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Enemy group AI"
+    },
+    {
+      "task_id": "BP-P4-03",
+      "execution_order": 400,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Lock-on system"
+    },
+    {
+      "task_id": "BP-P4-04",
+      "execution_order": 410,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Without lock-on"
+    },
+    {
+      "task_id": "BP-P4-05",
+      "execution_order": 420,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Lock-on indicator"
+    },
+    {
+      "task_id": "BP-P4-06",
+      "execution_order": 430,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Camera for multiple fighters"
+    },
+    {
+      "task_id": "BP-P4-07",
+      "execution_order": 440,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Local co-op (up to 4 players) in brawler levels: shared camera, friendly-fire rule..."
+    },
+    {
+      "task_id": "BP-P4-08",
+      "execution_order": 450,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Match setup (owner, 2026-10-29): choose the number of opponents, whether each slot is..."
+    },
+    {
+      "task_id": "BP-P4-09",
+      "execution_order": 460,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Camera never leaves the room"
+    },
+    {
+      "task_id": "BP-P5-01",
+      "execution_order": 470,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Build the style data model"
+    },
+    {
+      "task_id": "BP-P5-02",
+      "execution_order": 480,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Animations per style"
+    },
+    {
+      "task_id": "BP-P5-03",
+      "execution_order": 490,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Rework the 7 existing move styles into the new style list"
+    },
+    {
+      "task_id": "BP-P5-04",
+      "execution_order": 500,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "New preset fighters from P1-06"
+    },
+    {
+      "task_id": "BP-P5-05",
+      "execution_order": 510,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Non-combat animations"
+    },
+    {
+      "task_id": "BP-P5-06",
+      "execution_order": 520,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Attack animation audit and rework"
+    },
+    {
+      "task_id": "BP-P5-07",
+      "execution_order": 530,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Weapon attack animations"
+    },
+    {
+      "task_id": "BP-P5-08",
+      "execution_order": 540,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Submissions made clear"
+    },
+    {
+      "task_id": "BP-P6-01",
+      "execution_order": 550,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: customization items per slot (tops, bottoms, shoes, gloves / wraps, headwear,..."
+    },
+    {
+      "task_id": "BP-P6-02",
+      "execution_order": 560,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement the items with shared mesh generators to limit file size"
+    },
+    {
+      "task_id": "BP-P6-03",
+      "execution_order": 570,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Fitness triangle"
+    },
+    {
+      "task_id": "BP-P6-04",
+      "execution_order": 580,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Age slider: affects look (hair color, posture, face) and gameplay per the same DECIDE..."
+    },
+    {
+      "task_id": "BP-P6-05",
+      "execution_order": 590,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Gender option"
+    },
+    {
+      "task_id": "BP-P6-06",
+      "execution_order": 600,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Face from photo"
+    },
+    {
+      "task_id": "BP-P6-07",
+      "execution_order": 610,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Add texture support to the renderer for faces only"
+    },
+    {
+      "task_id": "BP-P6-08",
+      "execution_order": 620,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Pre-drawn faces"
+    },
+    {
+      "task_id": "BP-P6-09",
+      "execution_order": 630,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Facial expression system"
+    },
+    {
+      "task_id": "BP-P6-10",
+      "execution_order": 640,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Story settings in the creator"
+    },
+    {
+      "task_id": "BP-P6-11",
+      "execution_order": 650,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Bump share code version and custom store version; migrate old custom fighters and..."
+    },
+    {
+      "task_id": "BP-P7-01",
+      "execution_order": 660,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: weapon and item list (Modern Urban only: example types bottle, pipe, bat,..."
+    },
+    {
+      "task_id": "BP-P7-02",
+      "execution_order": 670,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Pick-up rule: crouch near an item to pick it up (as in the ideas file). DECIDE how..."
+    },
+    {
+      "task_id": "BP-P7-03",
+      "execution_order": 680,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Use input (owner decision, Phase 3: no hold): Use near an item while empty-handed =..."
+    },
+    {
+      "task_id": "BP-P7-04",
+      "execution_order": 690,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Weapon combat"
+    },
+    {
+      "task_id": "BP-P7-05",
+      "execution_order": 700,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Hazards: environment dangers (DECIDE list, example types: electric panel, hot surface,..."
+    },
+    {
+      "task_id": "BP-P7-06",
+      "execution_order": 710,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Pick up hazards and objects where approved in P7-01"
+    },
+    {
+      "task_id": "BP-P7-07",
+      "execution_order": 720,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Weapon models rework"
+    },
+    {
+      "task_id": "BP-P8-01",
+      "execution_order": 730,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: new level list (Modern Urban only), count from P1-05, each with layout,..."
+    },
+    {
+      "task_id": "BP-P8-02",
+      "execution_order": 740,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Rework the 3 existing arenas"
+    },
+    {
+      "task_id": "BP-P8-03",
+      "execution_order": 750,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Build the new levels from P8-01"
+    },
+    {
+      "task_id": "BP-P8-04",
+      "execution_order": 760,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Verticality: scaffolds, stages, balconies, stairs; breakable floors / stages that..."
+    },
+    {
+      "task_id": "BP-P8-05",
+      "execution_order": 770,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "1v1 variants of levels"
+    },
+    {
+      "task_id": "BP-P8-06",
+      "execution_order": 780,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Debris and destructible budget per quality preset"
+    },
+    {
+      "task_id": "BP-P9-01",
+      "execution_order": 790,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: system rules matrix - which materials, objects, hazards, characters and states..."
+    },
+    {
+      "task_id": "BP-P9-02",
+      "execution_order": 800,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement the matrix as shared systems"
+    },
+    {
+      "task_id": "BP-P9-03",
+      "execution_order": 810,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Persistent state within a level"
+    },
+    {
+      "task_id": "BP-P9-04",
+      "execution_order": 820,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Theme fixes from P1-07"
+    },
+    {
+      "task_id": "BP-P10-01",
+      "execution_order": 830,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: lists of Countries, Origins, Goals (counts from P1-05, varied), each with..."
+    },
+    {
+      "task_id": "BP-P10-02",
+      "execution_order": 840,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: Arcade story structure: shared stages plus beats / events that change by..."
+    },
+    {
+      "task_id": "BP-P10-03",
+      "execution_order": 850,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement the story system"
+    },
+    {
+      "task_id": "BP-P10-04",
+      "execution_order": 860,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Mini cutscenes"
+    },
+    {
+      "task_id": "BP-P10-05",
+      "execution_order": 870,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Progression and unlocks"
+    },
+    {
+      "task_id": "BP-P10-06",
+      "execution_order": 880,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Arcade uses brawler levels"
+    },
+    {
+      "task_id": "BP-P10-07",
+      "execution_order": 890,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Fight results grade"
+    },
+    {
+      "task_id": "BP-P10-08",
+      "execution_order": 900,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Continue Arcade"
+    },
+    {
+      "task_id": "BP-P11-01",
+      "execution_order": 910,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Tournament mode modeled on the Budokai / Budokai Tenkaichi tournaments"
+    },
+    {
+      "task_id": "BP-P11-03",
+      "execution_order": 920,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Bracket screen readable on mobile"
+    },
+    {
+      "task_id": "BP-P13-01",
+      "execution_order": 930,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: feedback list, strong and diegetic (on the characters and the world), keeping..."
+    },
+    {
+      "task_id": "BP-P13-03",
+      "execution_order": 940,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Settings to reduce intense effects"
+    },
+    {
+      "task_id": "BP-P14-01",
+      "execution_order": 950,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Define the balance targets"
+    },
+    {
+      "task_id": "BP-P17-03",
+      "execution_order": 960,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Sway: sway sideways (left and right) as well as back; reduce the spine angle; make the..."
+    },
+    {
+      "task_id": "BP-P17-04",
+      "execution_order": 970,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Move list: one move list for the current fighter and style only, showing only moves..."
+    },
+    {
+      "task_id": "BP-P17-05",
+      "execution_order": 980,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Remove design and developer notes from all player-facing text"
+    },
+    {
+      "task_id": "BP-P17-06",
+      "execution_order": 990,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Crouch and context-sensitive actions are hard to use, especially on mobile"
+    },
+    {
+      "task_id": "BP-P17-07",
+      "execution_order": 1000,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Items placed on tables and other surfaces sink into them"
+    },
+    {
+      "task_id": "BP-P17-08",
+      "execution_order": 1010,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Arena bounds: remove restrictive bounds (Night Club; the yellow borders on the..."
+    },
+    {
+      "task_id": "BP-P17-11",
+      "execution_order": 1020,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Sway polish (review lows of 9e796fe): the head snaps for one tick when a slip is hit..."
+    },
+    {
+      "task_id": "BP-P17-12",
+      "execution_order": 1030,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Sofa: items placed on or dropped onto a sofa rest 0.29 m above its seat, because the..."
+    },
+    {
+      "task_id": "BP-P17-13",
+      "execution_order": 1040,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Items thrown at car roofs and racks drop beside them instead of landing on top"
+    },
+    {
+      "task_id": "BP-P17-14",
+      "execution_order": 1050,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Move list: the \"carrying\" hint for a crate does not say that Use throws it."
+    },
+    {
+      "task_id": "BP-P17-15",
+      "execution_order": 1060,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Self-test runner"
+    },
+    {
+      "task_id": "BP-P17-16",
+      "execution_order": 1070,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Simulated Arcade fights"
+    },
+    {
+      "task_id": "BP-P18-34",
+      "execution_order": 1080,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "CPU item throws"
+    },
+    {
+      "task_id": "BP-P18-39",
+      "execution_order": 1090,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Tournament fighter choice"
+    },
+    {
+      "task_id": "BP-P18-41",
+      "execution_order": 1100,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Tournament fighter screen for everyone"
+    },
+    {
+      "task_id": "BP-P18-40",
+      "execution_order": 1110,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Critical issue sweep"
+    },
+    {
+      "task_id": "BP-P18-33",
+      "execution_order": 1120,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Stamina rebalance across the game"
+    },
+    {
+      "task_id": "BP-P18-38",
+      "execution_order": 1130,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Submissions on the ground"
+    },
+    {
+      "task_id": "BP-P18-25_P18-32",
+      "execution_order": 1140,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Thrown fighters hit others"
+    },
+    {
+      "task_id": "BP-P18-36",
+      "execution_order": 1150,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Crowd camera and body stacking"
+    },
+    {
+      "task_id": "BP-P18-44",
+      "execution_order": 1160,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Fighting on raised ground"
+    },
+    {
+      "task_id": "BP-P17-01",
+      "execution_order": 1170,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-40"
+      ],
+      "title": "Audit the whole game for the issues the owner listed on 2026-10-31 and others of the..."
+    },
+    {
+      "task_id": "BP-STRIP-GHA",
+      "execution_order": 1179,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Strip GitHub Actions completely"
+    },
+    {
+      "task_id": "BP-P17-02",
+      "execution_order": 1180,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P17-01"
+      ],
+      "title": "Animations: tone down exaggerated poses and swings overall; every attack's limb..."
+    },
+    {
+      "task_id": "BP-P17-09",
+      "execution_order": 1190,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P17-01"
+      ],
+      "title": "DECIDE: make styles distinct. Each style gets its own signature moves and motion..."
+    },
+    {
+      "task_id": "BP-P17-17",
+      "execution_order": 1195,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Second comment-only trim before P17-10"
+    },
+    {
+      "task_id": "BP-P17-18",
+      "execution_order": 1196,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE: touch crouch by stick-down"
+    },
+    {
+      "task_id": "BP-P17-19",
+      "execution_order": 1197,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P17-18"
+      ],
+      "title": "Implement P17-18"
+    },
+    {
+      "task_id": "BP-P18-55",
+      "execution_order": 1205,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "RESEARCH a move list system (Tekken, Virtua Fighter and others) and write a short spec for refactoring ours"
+    },
+    {
+      "task_id": "BP-P18-02",
+      "execution_order": 1210,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE the combat timing rules in one place"
+    },
+    {
+      "task_id": "BP-P18-57",
+      "execution_order": 1215,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "RESEARCH the real techniques of the 16 fighting styles (official sources) for reworking their animations"
+    },
+    {
+      "task_id": "BP-P18-03_P18-04",
+      "execution_order": 1220,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-02"
+      ],
+      "title": "Implement P18-02 and make the timing readable"
+    },
+    {
+      "task_id": "BP-P18-01",
+      "execution_order": 1230,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Movement speed"
+    },
+    {
+      "task_id": "BP-P18-18",
+      "execution_order": 1240,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE the merge"
+    },
+    {
+      "task_id": "BP-P18-19",
+      "execution_order": 1250,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-18"
+      ],
+      "title": "Implement P18-18"
+    },
+    {
+      "task_id": "BP-P18-05",
+      "execution_order": 1260,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-19"
+      ],
+      "title": "Difficulty in every mode with a CPU"
+    },
+    {
+      "task_id": "BP-P18-42",
+      "execution_order": 1270,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-18"
+      ],
+      "title": "DECIDE the Free Fight fight rules"
+    },
+    {
+      "task_id": "BP-P18-43",
+      "execution_order": 1280,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-42",
+        "BP-P18-19"
+      ],
+      "title": "Implement P18-42 in Free Fight"
+    },
+    {
+      "task_id": "BP-P18-45",
+      "execution_order": 1285,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-43"
+      ],
+      "title": "Tournament ring-out row (the Tournament part of P18-42)"
+    },
+    {
+      "task_id": "BP-P18-46",
+      "execution_order": 1286,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Maximal performance optimization: profile and plan"
+    },
+    {
+      "task_id": "BP-P18-20_P18-37",
+      "execution_order": 1290,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE Arcade and Survival brawls and the Arcade goons"
+    },
+    {
+      "task_id": "BP-P18-21",
+      "execution_order": 1300,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-20_P18-37"
+      ],
+      "title": "Implement P18-20 + P18-37 with AI for allies and enemies"
+    },
+    {
+      "task_id": "BP-P18-06",
+      "execution_order": 1310,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE unique abilities per fighter"
+    },
+    {
+      "task_id": "BP-P18-22",
+      "execution_order": 1350,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "RESEARCH Urban Reign's group special attacks"
+    },
+    {
+      "task_id": "BP-P18-23",
+      "execution_order": 1360,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-22"
+      ],
+      "title": "DECIDE our group attack system from P18-22, in our own design"
+    },
+    {
+      "task_id": "BP-P18-12",
+      "execution_order": 1380,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE more environment interaction"
+    },
+    {
+      "task_id": "BP-P18-50",
+      "execution_order": 1386,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Gamepad: no crouch from the stick; a duck button instead"
+    },
+    {
+      "task_id": "BP-P18-54",
+      "execution_order": 1386.5,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Rework the Arcade story from scratch on fighting-game tropes (Tekken, Urban Reign and others)"
+    },
+    {
+      "task_id": "BP-P18-51",
+      "execution_order": 1387,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-54"
+      ],
+      "title": "Rewrite the Story and Arcade text so it sounds written by a person"
+    },
+    {
+      "task_id": "BP-P18-53",
+      "execution_order": 1389,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Hit freeze in fights with more than two fighters"
+    },
+    {
+      "task_id": "BP-P18-13",
+      "execution_order": 1390,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-12"
+      ],
+      "title": "Implement P18-12"
+    },
+    {
+      "task_id": "BP-P18-16",
+      "execution_order": 1400,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Start side: let the player choose left or right as the side they start on in a level..."
+    },
+    {
+      "task_id": "BP-P18-17",
+      "execution_order": 1410,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Audit menu selection"
+    },
+    {
+      "task_id": "BP-P18-11",
+      "execution_order": 1420,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Giorgi (the owner's \"Giorgiy\"): add a Soviet-style ushanka to the headwear (today 10:..."
+    },
+    {
+      "task_id": "BP-P18-10",
+      "execution_order": 1430,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Fighter models"
+    },
+    {
+      "task_id": "BP-P18-35",
+      "execution_order": 1440,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-21"
+      ],
+      "title": "Story dialogue"
+    },
+    {
+      "task_id": "BP-P18-27",
+      "execution_order": 1450,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE accessibility as part of the game's identity"
+    },
+    {
+      "task_id": "BP-P18-48",
+      "execution_order": 1455,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-27"
+      ],
+      "title": "Implement P18-27 accessibility"
+    },
+    {
+      "task_id": "BP-P18-14",
+      "execution_order": 1460,
+      "status": "done",
+      "owner_required": true,
+      "depends_on": [
+        "BP-P18-27"
+      ],
+      "title": "RESEARCH and DECIDE the X-factor"
+    },
+    {
+      "task_id": "BP-P18-26",
+      "execution_order": 1470,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "RESEARCH a mobile release and free-to-play"
+    },
+    {
+      "task_id": "BP-P18-15",
+      "execution_order": 1480,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-26"
+      ],
+      "title": "RESEARCH the Steam price"
+    },
+    {
+      "task_id": "BP-P13-02",
+      "execution_order": 1490,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement the feedback list of P13-01"
+    },
+    {
+      "task_id": "BP-P18-28",
+      "execution_order": 1500,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P13-02"
+      ],
+      "title": "Sound design pass"
+    },
+    {
+      "task_id": "BP-P18-30",
+      "execution_order": 1520,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Graphics polish pass"
+    },
+    {
+      "task_id": "BP-P18-31",
+      "execution_order": 1530,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-30"
+      ],
+      "title": "Implement P18-30"
+    },
+    {
+      "task_id": "BP-P12-05",
+      "execution_order": 1580,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Determinism audit"
+    },
+    {
+      "task_id": "BP-P12-04",
+      "execution_order": 1590,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "CSP: run the real CSP under WebRTC in current browsers. No change is expected, because..."
+    },
+    {
+      "task_id": "BP-P12-01",
+      "execution_order": 1600,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P12-05",
+        "BP-P12-04"
+      ],
+      "title": "Signaling by copy-paste, no server"
+    },
+    {
+      "task_id": "BP-P12-02",
+      "execution_order": 1610,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P12-05",
+        "BP-P12-04"
+      ],
+      "title": "Netcode: delay-based lockstep on the fixed 60 Hz simulation, relayed by the host...."
+    },
+    {
+      "task_id": "BP-P12-03",
+      "execution_order": 1620,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P12-02",
+        "BP-P12-01"
+      ],
+      "title": "Up to 4 peers"
+    },
+    {
+      "task_id": "BP-P12-07",
+      "execution_order": 1650,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P12-01"
+      ],
+      "title": "Document limits"
+    },
+    {
+      "task_id": "BP-ITCH-01",
+      "execution_order": 1730,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Upload Breakpoint to itch.io with butler (sets up butler and the push script for all four games)"
+    },
+    {
+      "task_id": "BP-P18-29",
+      "execution_order": 5000,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-28"
+      ],
+      "title": "Implement P18-28 within the performance budget"
+    },
+    {
+      "task_id": "BP-P12-06",
+      "execution_order": 5010,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P12-03"
+      ],
+      "title": "Online lobby UI"
+    },
+    {
+      "task_id": "BP-P17-10",
+      "execution_order": 5020,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P17-09",
+        "BP-P17-02"
+      ],
+      "title": "Implement P17-09"
+    },
+    {
+      "task_id": "BP-P18-66",
+      "execution_order": 5030,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE blades, guns, blunt weapons and armed goons"
+    },
+    {
+      "task_id": "BP-P12-08",
+      "execution_order": 5040,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P12-03",
+        "BP-P17-10"
+      ],
+      "title": "Deterministic sim math in every browser engine (Appendix D J01): a phone and a PC can play online together"
+    },
+    {
+      "task_id": "BP-P18-64",
+      "execution_order": 5050,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P17-10"
+      ],
+      "title": "AUDIT collisions, hitboxes and hurtboxes (the \"floating through\" report)"
+    },
+    {
+      "task_id": "BP-P18-61",
+      "execution_order": 5060,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P17-10",
+        "BP-P18-14"
+      ],
+      "title": "DECIDE defence, stamina and momentum: hold-to-prepare Sway, The Beat, stamina costs and exhaustion, one Momentum budget"
+    },
+    {
+      "task_id": "BP-P18-69",
+      "execution_order": 5070,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P12-06"
+      ],
+      "title": "AUDIT and DECIDE a mobile-first menu layout (landscape and portrait)"
+    },
+    {
+      "task_id": "BP-P18-70",
+      "execution_order": 5080,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-69"
+      ],
+      "title": "Implement the mobile-first menu layout (BP-P18-69)"
+    },
+    {
+      "task_id": "BP-P18-60",
+      "execution_order": 5090,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-29"
+      ],
+      "title": "Intro: tap-to-start card, 6 s logo reveal and Hikari Samurai.mid as the main track playing on into the main menu"
+    },
+    {
+      "task_id": "BP-P18-65",
+      "execution_order": 5100,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-64",
+        "BP-P12-08"
+      ],
+      "title": "Fix the collision, hitbox and hurtbox findings (BP-P18-64)"
+    },
+    {
+      "task_id": "BP-P19-11",
+      "execution_order": 5101,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "AUDIT online play end to end: why the two-code link is hard and fails between friends"
+    },
+    {
+      "task_id": "BP-P19-12",
+      "execution_order": 5102,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P19-11"
+      ],
+      "title": "Fix online play: one short room code, links across networks, every audit finding"
+    },
+    {
+      "task_id": "BP-P19-13",
+      "execution_order": 5103,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-62"
+      ],
+      "title": "DECIDE and build the Sway rework: a short prepare window with feedback, or a much higher stamina price"
+    },
+    {
+      "task_id": "BP-P19-16",
+      "execution_order": 5104,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P19-13"
+      ],
+      "title": "DECIDE and build a stamina drain that is felt: low and empty stamina a little less lenient, the game still easy to play"
+    },
+    {
+      "task_id": "BP-P18-74",
+      "execution_order": 5105,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Fix: the online-link self-tests time out inside the full self-test run"
+    },
+    {
+      "task_id": "BP-P18-75",
+      "execution_order": 5106,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Free Fight: player 1 can be a CPU, so a fight can be all CPUs (bot-only fights to watch)"
+    },
+    {
+      "task_id": "BP-P19-14",
+      "execution_order": 5106,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P19-13"
+      ],
+      "title": "DECIDE new moves for every style: hold-button (charged) attacks and delayed (pause) combo strings"
+    },
+    {
+      "task_id": "BP-P19-17",
+      "execution_order": 5106,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Rework the intro scene: an underground fight floor, fighter silhouettes brawling to the beat, moody dark lighting, realistic cracks that build up and a final shatter into the menu"
+    },
+    {
+      "task_id": "BP-P19-18",
+      "execution_order": 5106.5,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Stage soundtrack from the Owner's three MIDI loops, rotated with no track twice in a row"
+    },
+    {
+      "task_id": "BP-P18-76",
+      "execution_order": 5107,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Fix: button labels follow the fighter's style (Boxing has no kick, so no button says Kick)"
+    },
+    {
+      "task_id": "BP-P19-15",
+      "execution_order": 5107,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P19-14"
+      ],
+      "title": "Build the new charged attacks, delayed strings and their animations for every style"
+    },
+    {
+      "task_id": "BP-P18-77",
+      "execution_order": 5108,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "AUDIT + fix z-fighting and similar rendering artifacts on all 8 levels"
+    },
+    {
+      "task_id": "BP-P18-52",
+      "execution_order": 5110,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-61",
+        "BP-P18-65"
+      ],
+      "title": "Build BP-P18-61's stamina rules: costs, refill, exhaustion, player edge"
+    },
+    {
+      "task_id": "BP-P18-78",
+      "execution_order": 5110,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Fix: the HUD level line runs over the stamina and Momentum bars, and Training shows keyboard keys on touch"
+    },
+    {
+      "task_id": "BP-P18-62",
+      "execution_order": 5120,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-52"
+      ],
+      "title": "Implement hold-to-prepare Sway (BP-P18-61)"
+    },
+    {
+      "task_id": "BP-P19-01",
+      "execution_order": 5121,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-62",
+        "BP-P18-52"
+      ],
+      "title": "DECIDE body-zone strain (head, body, legs)"
+    },
+    {
+      "task_id": "BP-P19-02",
+      "execution_order": 5122,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P19-01"
+      ],
+      "title": "Build body-zone strain"
+    },
+    {
+      "task_id": "BP-FIX-TOUCH-IOS",
+      "execution_order": 5123,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Touch hold on iPhone: a held Punch or Kick does not charge in Safari"
+    },
+    {
+      "task_id": "BP-P19-03",
+      "execution_order": 5123,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Hit-reaction pack (animation, visual only)"
+    },
+    {
+      "task_id": "BP-P19-04",
+      "execution_order": 5124,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-65"
+      ],
+      "title": "DECIDE walls as part of a combo (wall splat), juggle scaling and the wall spring"
+    },
+    {
+      "task_id": "BP-P19-05",
+      "execution_order": 5125,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P19-04",
+        "BP-P19-03"
+      ],
+      "title": "Build wall splat"
+    },
+    {
+      "task_id": "BP-P19-10",
+      "execution_order": 5126,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P19-02",
+        "BP-P18-21",
+        "BP-P18-35"
+      ],
+      "title": "Arcade stage objectives"
+    },
+    {
+      "task_id": "BP-P19-19",
+      "execution_order": 5127,
+      "status": "doing",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P19-15",
+        "BP-FIX-TOUCH-IOS"
+      ],
+      "title": "DECIDE: charge every strike (string steps and single attacks)"
+    },
+    {
+      "task_id": "BP-P19-20",
+      "execution_order": 5128,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P19-19",
+        "BP-P19-05"
+      ],
+      "title": "Build charge every strike (BP-P19-19)"
+    },
+    {
+      "task_id": "BP-FIX-ANIM-NAMES",
+      "execution_order": 5129,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P19-05"
+      ],
+      "title": "Moves that do not look like their names (Pranee's Spinning Elbow does not spin)"
+    },
+    {
+      "task_id": "BP-MUSIC-CS-SWAP",
+      "execution_order": 5130,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Swap the Construction Site loop MIDI for the owner's final file"
+    },
+    {
+      "task_id": "BP-P18-63",
+      "execution_order": 5130,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-62",
+        "BP-P18-29"
+      ],
+      "title": "Implement The Beat (X-factor B): perfect-defence streak, PERFECT ring and chime"
+    },
+    {
+      "task_id": "BP-P19-06",
+      "execution_order": 5131,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-63",
+        "BP-P18-62"
+      ],
+      "title": "DECIDE counter catch and get-up options"
+    },
+    {
+      "task_id": "BP-P19-08",
+      "execution_order": 5132,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P19-06",
+        "BP-P19-03"
+      ],
+      "title": "Build get-up roll and wake-up kick"
+    },
+    {
+      "task_id": "BP-P11-02",
+      "execution_order": 5140,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P12-03",
+        "BP-P12-06"
+      ],
+      "title": "Tournament with multiple humans"
+    },
+    {
+      "task_id": "BP-P18-56",
+      "execution_order": 5150,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-55",
+        "BP-P17-10",
+        "BP-P18-62"
+      ],
+      "title": "Implement P18-55: refactor the Move list (pause, Training demo and combo trials, fighter select and creator previews)"
+    },
+    {
+      "task_id": "BP-P18-49",
+      "execution_order": 5160,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-61",
+        "BP-P18-29",
+        "BP-P18-14"
+      ],
+      "title": "Implement P18-14: Street Chain, the X-factor (owner pick C, 2026-11-10)"
+    },
+    {
+      "task_id": "BP-P18-07",
+      "execution_order": 5170,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-06",
+        "BP-P17-10",
+        "BP-P18-63"
+      ],
+      "title": "Implement P18-06"
+    },
+    {
+      "task_id": "BP-P18-08",
+      "execution_order": 5180,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-07",
+        "BP-P18-61"
+      ],
+      "title": "DECIDE the ultimate ability"
+    },
+    {
+      "task_id": "BP-P18-09",
+      "execution_order": 5190,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-08"
+      ],
+      "title": "Implement P18-08"
+    },
+    {
+      "task_id": "BP-P18-24",
+      "execution_order": 5200,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-23",
+        "BP-P18-21",
+        "BP-P18-65"
+      ],
+      "title": "Implement P18-23"
+    },
+    {
+      "task_id": "BP-P18-67",
+      "execution_order": 5210,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-66",
+        "BP-P18-65",
+        "BP-P18-56"
+      ],
+      "title": "Implement the new weapons: blades, blunt weapons and guns (BP-P18-66)"
+    },
+    {
+      "task_id": "BP-P18-68",
+      "execution_order": 5220,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-67"
+      ],
+      "title": "Goons that come equipped (BP-P18-66 loadout table)"
+    },
+    {
+      "task_id": "BP-P18-73",
+      "execution_order": 5230,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-52",
+        "BP-P18-68"
+      ],
+      "title": "Anti-mash CPU and a harder Easy Arcade (auto lock-on stays)"
+    },
+    {
+      "task_id": "BP-P19-07",
+      "execution_order": 5231,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P19-06",
+        "BP-P18-63",
+        "BP-P18-56",
+        "BP-P18-73"
+      ],
+      "title": "Build the counter catch"
+    },
+    {
+      "task_id": "BP-P18-71",
+      "execution_order": 5240,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-66",
+        "BP-P18-61"
+      ],
+      "title": "AUDIT and DECIDE progression: more unlocks and reasons to earn them"
+    },
+    {
+      "task_id": "BP-P18-72",
+      "execution_order": 5250,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-71",
+        "BP-P18-70",
+        "BP-P18-49",
+        "BP-P18-63"
+      ],
+      "title": "Implement progression: unlocks and reasons to earn them (BP-P18-71)"
+    },
+    {
+      "task_id": "BP-P18-47",
+      "execution_order": 5260,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-46",
+        "BP-P18-73"
+      ],
+      "title": "Maximal performance optimization: implement the P18-46 plan"
+    },
+    {
+      "task_id": "BP-P14-02",
+      "execution_order": 5270,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-24",
+        "BP-P18-09",
+        "BP-P18-49",
+        "BP-P18-63",
+        "BP-P18-68",
+        "BP-P18-72",
+        "BP-P18-73",
+        "BP-P19-02",
+        "BP-P19-05",
+        "BP-P19-07",
+        "BP-P19-08",
+        "BP-P19-10",
+        "BP-P19-13",
+        "BP-P19-15",
+        "BP-P19-16",
+        "BP-P19-20"
+      ],
+      "title": "For every option that affects gameplay, write benefits, drawbacks and explicit use"
+    },
+    {
+      "task_id": "BP-P14-03",
+      "execution_order": 5280,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P14-02"
+      ],
+      "title": "Smart testing plan"
+    },
+    {
+      "task_id": "BP-P14-04",
+      "execution_order": 5290,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P14-03"
+      ],
+      "title": "Run the plan with the P0-06 runner; fix outliers by data"
+    },
+    {
+      "task_id": "BP-P14-05",
+      "execution_order": 5300,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P14-04"
+      ],
+      "title": "Tune AI difficulty levels for 1v1 and groups, with the one-sided damage bonus option..."
+    },
+    {
+      "task_id": "BP-P18-58",
+      "execution_order": 5310,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-57",
+        "BP-P17-10",
+        "BP-P18-62",
+        "BP-P18-65"
+      ],
+      "title": "Rework the style animations to real techniques (BP-P18-57), first half (8 styles) of the 16 styles"
+    },
+    {
+      "task_id": "BP-P19-09",
+      "execution_order": 5311,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Locomotion and ground-state animation pack (animation, visual only)"
+    },
+    {
+      "task_id": "BP-P18-59",
+      "execution_order": 5320,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P18-58"
+      ],
+      "title": "Rework the style animations to real techniques (BP-P18-57), second half (8 styles) of the 16 styles"
+    },
+    {
+      "task_id": "BP-P15-01",
+      "execution_order": 5330,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P14-05",
+        "BP-P18-47",
+        "BP-P18-59"
+      ],
+      "title": "Profile with the P0-04 method after all content is in"
+    },
+    {
+      "task_id": "BP-P15-02",
+      "execution_order": 5340,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P15-01"
+      ],
+      "title": "Optimize the hot paths found in P15-01"
+    },
+    {
+      "task_id": "BP-P15-03",
+      "execution_order": 5350,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P15-02"
+      ],
+      "title": "Reduce file size"
+    },
+    {
+      "task_id": "BP-P16-01",
+      "execution_order": 5360,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P15-03"
+      ],
+      "title": "Repeat the full audit"
+    },
+    {
+      "task_id": "BP-P16-02",
+      "execution_order": 5370,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P16-01"
+      ],
+      "title": "Save migration test"
+    },
+    {
+      "task_id": "BP-P16-04",
+      "execution_order": 5380,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "BP-P16-01"
+      ],
+      "title": "Update in-game help, About and credits; bump `VERSION`"
+    },
+    {
+      "task_id": "BP-P16-03",
+      "execution_order": 5390,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "BP-P16-04",
+        "BP-P16-02"
+      ],
+      "title": "Device test matrix and owner checks"
+    }
+  ]
+}

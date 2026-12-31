@@ -1,0 +1,39 @@
+MISMATCH boxer P hold 7 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h8:0:jab:4.8|120.00
+MISMATCH boxer P hold 7 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h8:0:jab:4.8|120.00
+MISMATCH boxer P hold 8 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h9:0:jab:4.8|120.00
+MISMATCH boxer P hold 8 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h9:0:jab:4.8|120.00
+MISMATCH boxer PP hold 7 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h8:0:jab:4.8|120.00
+MISMATCH boxer PP hold 7 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h8:0:jab:4.8|120.00
+MISMATCH boxer PP hold 8 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h9:0:jab:4.8|120.00
+MISMATCH boxer PP hold 8 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h9:0:jab:4.8|120.00
+MISMATCH boxer PK hold 7 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h8:0:jab:4.8|120.00
+MISMATCH boxer PK hold 7 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h8:0:jab:4.8|120.00
+MISMATCH boxer PK hold 8 foe 1.3 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h9:0:jab:4.8|120.00
+MISMATCH boxer PK hold 8 foe 1 
+  base a1:0:jab,s1:116.5000,h7:0:jab:4.8|120.00 
+  cand a1:0:jab,s1:116.5000,C7,h9:0:jab:4.8|120.00
+per hold (ticks): runs / differ from base / charged in cand / charged in base {"1":[84,0,0,0],"2":[84,0,0,0],"3":[84,0,0,0],"4":[84,0,0,0],"5":[84,0,0,0],"6":[84,0,0,0],"7":[84,42,42,0],"8":[84,52,52,0]}
+earliest hold that differs, by position: {"7":["boxer P","boxer PP","boxer PK","boxer PPP","boxer PPK","boxer PKP","kickboxer P","kickboxer PP","kickboxer PK","kickboxer PPP","kickboxer PPK","kickboxer PKP","karateka P","karateka PP","karateka PK","karateka PPP","karateka PPK","karateka PKP","wrestler P","wrestler PP","wrestler PK"],"8":["boxer KPP","boxer KKP","boxer KKK","kickboxer KPP","kickboxer KKP"]}
+tap check: 672 runs, mismatches 94 runs that charged 94

@@ -1,0 +1,40 @@
+MISMATCH karateka KK hold 13 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,h28:0:roundhouse:11.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,C28:KK,h29:0:roundhouse:11.9|120.00
+MISMATCH karateka KK hold 13 foe 1 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,h28:0:roundhouse:11.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,C28:KK,h29:0:roundhouse:11.9|120.00
+MISMATCH karateka KK hold 14 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,h29:0:roundhouse:11.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,C29:KK,h31:0:roundhouse:11.9|120.00
+MISMATCH karateka KK hold 14 foe 1 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,h29:0:roundhouse:11.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,C29:KK,h31:0:roundhouse:11.9|120.00
+MISMATCH karateka KKP hold 13 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,h28:0:roundhouse:11.9,a35:0:power_jab,s35:101.2800,h45:0:power_jab:7.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,C28:KK,h29:0:roundhouse:11.9,a36:0:power_jab,s36:101.2800,h46:0:power_jab:7.9|120
+MISMATCH karateka KKP hold 13 foe 1 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,h28:0:roundhouse:11.9,a35:0:power_jab,s35:101.2800,h45:0:power_jab:7.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,C28:KK,h29:0:roundhouse:11.9,a36:0:power_jab,s36:101.2800,h46:0:power_jab:7.9|120
+MISMATCH karateka KKP hold 14 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,h29:0:roundhouse:11.9,a36:0:power_jab,s36:101.2800,h46:0:power_jab:7.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,C29:KK,h31:0:roundhouse:11.9,a38:0:power_jab,s38:101.2800,h48:0:power_jab:7.9|120
+MISMATCH karateka KKP hold 14 foe 1 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,h29:0:roundhouse:11.9,a36:0:power_jab,s36:101.2800,h46:0:power_jab:7.9|120.00 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,C29:KK,h31:0:roundhouse:11.9,a38:0:power_jab,s38:101.2800,h48:0:power_jab:7.9|120
+MISMATCH karateka KKK hold 13 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,h28:0:roundhouse:11.9,a35:0:heavy_roundhouse,s35:93.0000,h53:0:heavy_roundhouse:1 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,C28:KK,h29:0:roundhouse:11.9,a36:0:heavy_roundhouse,s36:93.0000,h54:0:heavy_round
+MISMATCH karateka KKK hold 13 foe 1 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,h28:0:roundhouse:11.9,a35:0:heavy_roundhouse,s35:93.0000,h53:0:heavy_roundhouse:1 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a16:0:roundhouse,s16:105.6000,C28:KK,h29:0:roundhouse:11.9,a36:0:heavy_roundhouse,s36:93.0000,h54:0:heavy_round
+MISMATCH karateka KKK hold 14 foe 1.3 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,h29:0:roundhouse:11.9,a36:0:heavy_roundhouse,s36:93.0000,h54:0:heavy_roundhouse:1 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,C29:KK,h31:0:roundhouse:11.9,a38:0:heavy_roundhouse,s38:93.0000,h56:0:heavy_round
+MISMATCH karateka KKK hold 14 foe 1 
+  base a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,h29:0:roundhouse:11.9,a36:0:heavy_roundhouse,s36:93.0000,h54:0:heavy_roundhouse:1 
+  cand a1:0:front_kick,s1:114.2000,h10:0:front_kick:5.7,a17:0:roundhouse,s17:105.6000,C29:KK,h31:0:roundhouse:11.9,a38:0:heavy_roundhouse,s38:93.0000,h56:0:heavy_round
+per hold (ticks): runs / differ from base / charged in cand / charged in base {"1":[36,0,0,0],"2":[36,0,0,0],"3":[36,0,0,0],"4":[36,0,0,0],"5":[36,0,0,0],"6":[36,0,0,0],"7":[36,0,0,0],"8":[36,0,0,0],"9":[36,0,0,0],"10":[36,0,0,0],"11":[36,0,0,0],"12":[36,0,0,0],"13":[36,8,8,0],"14":[36,10,10,0]}
+earliest hold that differs, by position: {"13":["karateka KK","karateka KKP","karateka KKK","wrestler KK"],"14":["wrestler PP"]}
+tap check: 504 runs, mismatches 18 runs that charged 18
+runs where a step before the last press charged: 8 karateka KKP, karateka KKK

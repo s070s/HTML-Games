@@ -1,0 +1,19 @@
+normal N=20 cpu-s=202 band 35-65
+boxer     43.0
+kickboxer 55.7
+karateka  42.0
+wrestler  42.0
+judoka    45.3
+brawler   47.3
+capoeira  53.3
+wingchun  52.0
+muaythai  51.0
+taekwondo 51.0
+sambo     58.7
+bjj       48.3
+hapkido   52.3
+kali      44.0
+kravmaga  54.7
+mma       59.3
+pairs out by more than 1 sd (11 pts): boxer|wingchun 20, sambo|bjj 80
+mirror mean (seat A win rate): 0.469

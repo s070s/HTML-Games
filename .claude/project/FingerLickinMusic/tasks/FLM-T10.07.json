@@ -1,0 +1,359 @@
+{
+  "schema_version": "2.0",
+  "task_id": "FLM-T10.07",
+  "tracking": {
+    "project_id": "FingerLickinMusic",
+    "execution_order": 1170,
+    "status": "todo",
+    "owner_required": false,
+    "depends_on": [
+      "FLM-T10.01",
+      "FLM-T10.02",
+      "FLM-T10.03",
+      "FLM-T10.04",
+      "FLM-T10.05",
+      "FLM-T10.06"
+    ],
+    "blocked_by": [],
+    "human_intervention": {
+      "required": false,
+      "reason": null,
+      "action_required": null,
+      "resume_condition": null
+    },
+    "execution_history": {
+      "attempt_count": 0,
+      "max_attempts": 3,
+      "last_attempt_at": null,
+      "last_error": null,
+      "resume_note": null
+    },
+    "git": {
+      "base_commit": null,
+      "completion_commit": null,
+      "branch": null
+    },
+    "timestamps": {
+      "created_at": "2026-11-05T18:14:47Z",
+      "updated_at": "2026-11-05T18:14:47Z",
+      "completed_at": null
+    },
+    "done_date": null,
+    "done_commit": null
+  },
+  "task": {
+    "title": "Phase 10 gate",
+    "objective": "Close Phase 10: run the gate commands, review the risk register, record the LEDGER gate entry and update `docs/STATUS.md` for every row covered in T10.01-T10.06. (Plan T10.07, Phase 10 \"Character customization\", step 7 of 7.)",
+    "source": {
+      "type": "technical_design",
+      "reference": "docs/IMPLEMENTATION-PLAN.md lines 30522-30536 (T10.07); Part 11"
+    }
+  },
+  "context": {
+    "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games",
+    "target_projects": [
+      "Finger Lickin Music"
+    ],
+    "target_frameworks": [
+      "Browser game: one self-contained HTML file (FingerLickinMusic.html) built from src/shell.html and src/NN-*.js by node tools/build.mjs; plain JavaScript (ES2020), Web Audio synthesis, own WebGL renderer with 2D fallback, WebRTC multiplayer; no libraries; Node tools (.mjs, built-ins only); tests run in headless Chrome through tools/lib-cdp.mjs"
+    ],
+    "sdk_version": "Node 24.22.1 (the plan expects Node 22 or newer)",
+    "background": "Finger Lickin Music is a single-file browser music game: four-button rhythm play, Free Play, a multitrack Studio, MIDI / MusicXML / Guitar Pro import, a procedural 3D band, Dance Mode and optional peer-to-peer multiplayer, all synthesized in the browser with no libraries and no network requests. It is built from docs/IMPLEMENTATION-PLAN.md (plan 1.0.0, 174 T sections in 17 phases, 1,988 requirement rows) on main. Phases 01 to 03 are gated and committed; Phase 04 (audio engine) is built through T04.11 and its gate (T04.12) is OPEN because the performance budgets PT-004 and PT-012 tickWorkMaxMs fail under host load. State is tracked in TASKS.md; docs/LEDGER.md (decisions, measurements) and docs/STATUS.md (requirement statuses, known defects) stay in the repo and must be kept current.",
+    "relevant_files": [
+      {
+        "path": "Finger Lickin Music/tools/build.mjs",
+        "purpose": "named by the T section; exists, change it as the deliverables say"
+      },
+      {
+        "path": "Finger Lickin Music/tools/selftest.mjs",
+        "purpose": "named by the T section; exists, change it as the deliverables say"
+      },
+      {
+        "path": "Finger Lickin Music/tools/perf.mjs",
+        "purpose": "named by the T section; exists, change it as the deliverables say"
+      },
+      {
+        "path": "Finger Lickin Music/docs/STATUS.md",
+        "purpose": "update R-ID statuses, header and sections 2/5/6/7 for this task"
+      },
+      {
+        "path": "Finger Lickin Music/docs/LEDGER.md",
+        "purpose": "add decisions, assumptions and open issues of this task (newest entry first)"
+      }
+    ],
+    "existing_components": [
+      "M-22",
+      "M-25"
+    ]
+  },
+  "requirements": {
+    "functional": [
+      {
+        "id": "FR-001",
+        "description": "Close Phase 10: run the gate commands, review the risk register, record the LEDGER gate entry and update `docs/STATUS.md` for every row covered in T10.01-T10.06."
+      },
+      {
+        "id": "FR-002",
+        "description": "LEDGER gate entry with the Part 12.1.5 summary lines (steps 1-5), the 13.3 risk review block (RISK-46 retiring), STATUS.md rows of Phase 10, the commit `Finger Lickin Music: Phase 10 - character customization` and `RESUME: T11.01`."
+      }
+    ],
+    "non_functional": [],
+    "business_rules": []
+  },
+  "constraints": {
+    "scope": {
+      "in_scope": [
+        "Only the deliverables of this T section; later T sections are not implemented early (Part 0.4 Step 4.4)."
+      ],
+      "out_of_scope": [
+        "Other games in the repo; the owner's untracked Handoff.txt; pushing without the owner's go."
+      ]
+    },
+    "technical": [
+      "Source is Finger Lickin Music/src/shell.html plus src/NN-name.js (load order = file-name order; a module uses only lower-numbered modules plus the event bus); node tools/build.mjs joins them into FingerLickinMusic.html (shipped, committed) and FingerLickinMusic.test.html (with self-tests, gitignored). Never hand-edit the built files.",
+      "Zero runtime dependencies and no network requests at build, test or run time (ADR-02); the shipped file must work from file://. Owner size rule 2026-11-02: as small as possible, one single file; plan envelopes: 1.25 MB at the Phase 05 gate, 2.20 MB at Phase 09, 2.50 MB hard limit (OI-45); D108: 2.5 MB approved by the owner.",
+      "New files: UTF-8 with BOM, LF line endings, ASCII content only (no em dashes, curly quotes or arrows). JS: 2-space indent, 'use strict' in each module IIFE, semicolons, ES2020 at most, no ES modules in the browser bundle, each module attaches exactly one namespace to FLM. Node tools are .mjs with built-ins only. Quote every path (the folder name has spaces).",
+      "Use the names of plan Parts 4 and 5 exactly (modules, types, event topics, screens, status words Implemented / Partial / Blocked / Unimplemented / Deferred). Error codes come from Part 10.6 (E-*) and Part 8.8 (W-*).",
+      "Musical time is integer ticks at PPQ 960; the audio clock is master; the render loop only reads Transport.positionAt(audioNow). Calibration is applied once, in Rhythm.Judge. Animation derives from scheduled sched.noteOn / sched.noteOff events.",
+      "Regression policy (Part 12.1.7): every defect found after its feature's tests first passed is recorded in STATUS.md section 6 before it is fixed; the fix lands with a regression test (next free UT/IT/FT/TT/FI id, title ending '(regression)') that fails on the old code. Regression tests are never removed. Never weaken or skip a test, never raise a timeout or a budget to pass.",
+      "Foundation guard: after any change to M-01..M-09 run node tools/selftest.mjs --group core --group model --group transport --group audio --group rhythm (about 40 s). A clean T section also needs build exit 0, the named groups at their minimum counts, STATUS.md and LEDGER current, and nothing described as done beyond what passing tests show.",
+      "Tests run in headless Chrome at C:/Program Files/Google/Chrome/Application/chrome.exe (or env FLM_CHROMIUM) through tools/lib-cdp.mjs because Node playwright is not installed (decision D1). Timing-sensitive checks (PT-004, PT-012, IT-040, TT-023, UT-07-04) only count on a quiet machine; use heavy.mjs for heavy runs and the flake-triage skill for flakes."
+    ],
+    "dependencies": {
+      "allow_new_dependencies": false,
+      "allowed_packages": [],
+      "forbidden_packages": [
+        "any npm package or external script, font, image, sound bank or library (ADR-02: zero dependencies; no package.json and no node_modules inside Finger Lickin Music/)"
+      ]
+    },
+    "file_operations": {
+      "allow_creation": true,
+      "allow_modification": true,
+      "allow_deletion": false,
+      "restricted_paths": [
+        "Handoff.txt (owner's untracked file at the repo root: never stage or commit)",
+        "Beat Em Up/",
+        "ClassTimeKiller/",
+        "Mech Flight Sim/",
+        "Finger Lickin Music/FingerLickinMusic.test.html (generated, gitignored)",
+        "Finger Lickin Music/docs/SPECIFICATION.txt (the verbatim source specification: never edit)",
+        "%TEMP%\\claude\\flm-profile-* (leftover locked browser profiles: the owner deletes them)"
+      ]
+    },
+    "repository_rules": [
+      "Preserve existing functionality and public contracts unless explicitly instructed otherwise.",
+      "Preserve all pre-existing uncommitted changes.",
+      "Do not overwrite unrelated user changes.",
+      "Follow existing architecture and coding conventions.",
+      "Avoid unrelated refactoring and modifications.",
+      "Do not weaken, remove, or modify tests merely to make validation pass."
+    ],
+    "additional": [
+      "Work on main only, in the folder Finger Lickin Music/ only; commit by path. Commit messages: 'Finger Lickin Music: <plain words>' for code, 'Finger Lickin Music docs: <plain words>' for documents only. No AI attribution. Never stage the owner's untracked Handoff.txt at the repo root.",
+      "Per T section: update docs/STATUS.md (R-ID statuses, header, sections 2/5/6/7) and add decisions, assumptions and open issues to docs/LEDGER.md (newest entry first); at a phase gate write the full gate entry and make one gate commit. TASKS.md replaces the old RESUME line.",
+      "Push: the LEDGER records a standing go after each checked batch (2026-10-29) while the old resume note says not authorized; ask the owner once at the start of a session (FLM-OWN-01). Push command that works: git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin main.",
+      "Test browsers stay unmuted: say in one line that game audio may play before long runs. Never kill processes by image name (taskkill /IM, pkill, Stop-Process -Name); stop only your own PIDs.",
+      "Heavy runs (--all, --all --slow, perf.mjs) one at a time on a quiet PC; no parallel test runs while a performance gate is measured.",
+      "Independent T sections may run in parallel agents on disjoint files; verify each with your own --all run. Implementation work: a Sonnet implementer (effort high) then an Opus reviewer (effort high) for integration work.",
+      "Device and other-browser tests (XT, LT) are owner-run and come last (FLM-OWN-XT); never keep a task open only for a device check, list it for the owner instead."
+    ]
+  },
+  "implementation": {
+    "guidance": [
+      "Plan: docs/IMPLEMENTATION-PLAN.md lines 30522-30536 (T10.07: Phase 10 \"Character customization\", step 7 of 7).",
+      "Requirement rows covered (Part 15 / STATUS.md): R-B27-13; modules M-22, M-25.",
+      "Open items from the plan: none.",
+      "Reading order (Part 0.3): read the Part 6 module section of each module named (6.N for M-NN) in full, plus the Part 7 screens, Part 8 tables and Part 5 types the T section names, immediately before coding. Re-read Part 0.4 to 0.7 and the 0.5 checklist at the start of a phase.",
+      "Procedure (Part 0.4 Step 4): implement exactly this T section's deliverables, build, run the named self-test groups, update STATUS.md (R-ID statuses, header) and the LEDGER (decisions, assumptions, open issues; its RESUME line is replaced by this task list), commit by path with the prefix \"Finger Lickin Music: \" naming the T section. Clean T section definition: Part 3.9.",
+      "Phase 10 gate (Part 11.0) exit criteria: groups `character`, `progress`; IT-022 to IT-024, IT-053; RISK-46 reviewed",
+      "Regression suite for this gate: as Phase 07. Walk the 0.5 checklist and Appendix C, write the LEDGER gate entry and STATUS sections 1 to 7, and make one gate commit."
+    ],
+    "rules": [
+      "Inspect the existing implementation before modifying files.",
+      "Prefer existing abstractions, components, and dependencies.",
+      "Implement the smallest complete change satisfying all requirements.",
+      "Follow existing error-handling, asynchronous programming, and dependency-injection conventions where applicable.",
+      "Avoid speculative functionality and unsupported assumptions.",
+      "Avoid unnecessary abstractions and complexity.",
+      "Keep changes directly related to the task objective."
+    ]
+  },
+  "acceptance_criteria": [
+    {
+      "id": "AC-001",
+      "requirement_ids": [
+        "FR-001",
+        "FR-002"
+      ],
+      "description": "Verification of the plan holds: `node tools/build.mjs` exit 0; `node tools/selftest.mjs --all` exit 0 with groups `character` and `progress` and IT-022, IT-023, IT-024, IT-053, FT-104 binding; `node tools/selftest.mjs --smoke` exit 0; `node tools/perf.mjs --repeat 3` within the default-set thresholds; AT-R-B27-13.",
+      "verification_method": "integration_test"
+    },
+    {
+      "id": "AC-002",
+      "requirement_ids": [
+        "FR-001",
+        "FR-002"
+      ],
+      "description": "node tools/build.mjs exits 0 with no problem lines, the named self-test groups pass with at least the minimum test counts of Part 6.N.8, and node tools/selftest.mjs --all stays green (no earlier test weakened or skipped).",
+      "verification_method": "build"
+    },
+    {
+      "id": "AC-003",
+      "requirement_ids": [
+        "FR-001",
+        "FR-002"
+      ],
+      "description": "STATUS.md shows the status of every requirement row this task covers (R-B27-13; modules M-22, M-25.) using only the five status words, the LEDGER is current, and nothing is described as done beyond what the passing tests show.",
+      "verification_method": "source_inspection"
+    }
+  ],
+  "validation": {
+    "commands": [
+      {
+        "command": "node tools/selftest.mjs --all",
+        "purpose": "full regression at the gate",
+        "required": true
+      },
+      {
+        "command": "node tools/build.mjs",
+        "purpose": "Build FingerLickinMusic.html and the test build (run from Finger Lickin Music/); must exit 0 with no problem lines",
+        "required": true
+      },
+      {
+        "command": "node tools/selftest.mjs --all --timeout 240",
+        "purpose": "Full regression in headless Chrome (run from Finger Lickin Music/); last known 775/775 over 25 groups (774/775 under load: IT-040)",
+        "required": true
+      },
+      {
+        "command": "node tools/selftest.mjs --smoke",
+        "purpose": "Open the shipped file and fail on any error; expect SMOKE OK",
+        "required": true
+      }
+    ],
+    "checks": [
+      "Verify every functional requirement.",
+      "Verify every applicable non-functional requirement.",
+      "Verify all applicable business rules.",
+      "Verify every acceptance criterion.",
+      "Run relevant existing and newly added tests.",
+      "Verify that existing behavior has not regressed.",
+      "Inspect the final Git diff for unrelated modifications."
+    ],
+    "existing_test_failures": "Identify pre-existing failures separately from failures introduced by the implementation. Never conceal, ignore, or weaken failing tests.",
+    "unavailable_checks": "Report every required check that cannot be executed and explain why.",
+    "expected_result": "all_required_checks_pass"
+  },
+  "execution": {
+    "workflow": [
+      {
+        "step": "inspect",
+        "action": "Inspect repository structure, Git status, relevant files, project configuration, existing implementation, and tests."
+      },
+      {
+        "step": "analyze",
+        "action": "Identify requirements, business rules, dependencies, constraints, and potential edge cases."
+      },
+      {
+        "step": "plan",
+        "action": "Determine the smallest implementation satisfying the objective and acceptance criteria."
+      },
+      {
+        "step": "implement",
+        "action": "Implement the required changes while respecting repository conventions and scope boundaries."
+      },
+      {
+        "step": "test",
+        "action": "Add or update relevant tests and execute required validation commands."
+      },
+      {
+        "step": "verify",
+        "action": "Verify acceptance criteria, inspect the final diff, and distinguish new failures from pre-existing failures."
+      },
+      {
+        "step": "report",
+        "action": "Produce the required structured execution report with verification evidence."
+      }
+    ],
+    "failure_handling": {
+      "ambiguity_policy": "Use explicit requirements and repository evidence. Do not invent requirements. Report unresolved material ambiguities that prevent correct implementation.",
+      "preserve_existing_changes": true,
+      "inspect_errors_before_retrying": true,
+      "do_not_silently_skip_failed_checks": true,
+      "stop_on_unrecoverable_errors": true,
+      "stop_on_unavoidable_scope_violations": true,
+      "report_blockers": true,
+      "retry_policy": {
+        "max_attempts": 3,
+        "require_error_analysis_before_retry": true,
+        "prevent_identical_retries": true,
+        "preserve_attempt_history": true
+      }
+    }
+  },
+  "output": {
+    "format": "json",
+    "required_fields": {
+      "status": "completed",
+      "summary": "{{implementation_summary}}",
+      "modified_files": [
+        {
+          "path": "{{modified_file_path}}",
+          "change": "{{file_change_description}}"
+        }
+      ],
+      "acceptance_criteria_results": [
+        {
+          "criterion_id": "AC-001",
+          "status": "not_verified",
+          "evidence": "{{verification_evidence}}"
+        }
+      ],
+      "validation_results": [
+        {
+          "command": "{{executed_command}}",
+          "status": "not_executed",
+          "exit_code": null,
+          "details": "{{execution_details}}"
+        }
+      ],
+      "unresolved_issues": [
+        "{{unresolved_issue}}"
+      ],
+      "human_intervention": {
+        "required": false,
+        "reason": null,
+        "action_required": null,
+        "resume_condition": null
+      },
+      "execution_metadata": {
+        "attempt_count": 0,
+        "started_at": null,
+        "completed_at": null,
+        "base_commit": null,
+        "completion_commit": null,
+        "branch": null
+      }
+    },
+    "reporting_rules": [
+      "Return valid JSON without additional Markdown formatting.",
+      "Report only changes and results supported by actual execution evidence.",
+      "Never claim that a command, build, or test succeeded unless it was executed successfully.",
+      "Distinguish completed, blocked, and failed execution.",
+      "Report every failed or unexecuted required validation.",
+      "Identify pre-existing failures separately from implementation failures.",
+      "Include evidence for every acceptance criterion.",
+      "Do not omit unresolved issues.",
+      "Do not claim completion when mandatory acceptance criteria remain unsatisfied.",
+      "Update execution tracking using actual execution events.",
+      "Preserve execution evidence across retries and resumptions.",
+      "Never fabricate Git commits, timestamps, test results, or modified files.",
+      "Identify human intervention requirements explicitly.",
+      "Return null for unavailable metadata rather than inventing values."
+    ],
+    "status_definitions": {
+      "completed": "All mandatory requirements and acceptance criteria are satisfied, and all required validation checks pass.",
+      "blocked": "Execution cannot be completed because of an unresolved essential ambiguity, unavailable dependency, external blocker, or required human intervention.",
+      "failed": "Implementation or required validation failed and the task cannot be considered complete."
+    }
+  }
+}

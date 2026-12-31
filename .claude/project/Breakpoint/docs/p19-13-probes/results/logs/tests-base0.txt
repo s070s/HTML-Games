@@ -1,0 +1,3 @@
+listeners before/after: 40 / 40
+PASS 51 / 51 in 71 s; 0 known headless limits, 0 other failures
+slowest: 20403 ms Timing (P18-03): the Sway window is the Block window: perfec | 13347 ms Sway hold (P18-62): the CPU plans the plain aim inside the s | 10664 ms Sway pose (P17-11): a slip hit on any recovery tick does not | 7275 ms Sway pose (P3-11): on every i-frame tick the drawn head and  | 2252 ms Sway pose (P17-11): on every level a drawn sway - back, and 

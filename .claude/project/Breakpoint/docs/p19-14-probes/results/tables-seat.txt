@@ -1,0 +1,7 @@
+| Pairing (Hard, 200 fights each, seat 0 wins) | today 1 to 200 / 6001 to 6200 | decided 1 to 200 / 6001 to 6200 | stress model (the CPU charges and pauses on purpose) 1 to 200 / 6001 to 6200 |
+|---|---|---|---|
+| Block mirror | 112 / 106 | 112 / 106 | 92 / 104 |
+| Block (seat 0) vs Sway | 67 / 59 | 67 / 59 | 40 / 52 |
+| Sway (seat 0) vs Block | 142 / 139 | 142 / 139 | 157 / 155 |
+| Sway mirror | 107 / 78 | 107 / 78 | 101 / 99 |
+| **seat 0 wins of 800 / 800** | **428 = 53.5 % / 382 = 47.8 %** | **428 = 53.5 % / 382 = 47.8 %** | **390 = 48.8 % / 410 = 51.3 %** |

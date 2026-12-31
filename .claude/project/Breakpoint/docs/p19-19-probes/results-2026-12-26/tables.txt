@@ -1,0 +1,160 @@
+cells loaded 240 
+
+## identity
+switches off v unpatched, duel: identical 0 different 0 
+decided v unpatched, nobody holds, duel: identical 6 different 0 
+tap cells (held 1, 4, 8), duel: identical 0 different 0 
+mash with every button held, duel: identical 0 different 2 |F0|mashhold|hard |F1|mashhold|hard
+switches off v unpatched, arc: identical 0 different 0 
+decided v unpatched, nobody holds, arc: identical 3 different 0 
+tap cells (held 1, 4, 8), arc: identical 0 different 0 
+mash with every button held, arc: identical 0 different 1 |A3|mashhold|hard
+
+## KAI cells, unpatched > decided
+| cell | win % | dps dealt | taken/s | fight s | set | released L1/L2 | charged hits | charged share of all damage % |
+|---|---|---|---|---|---|---|---|---|
+| F0 press | 55 > 55 | 4.3 > 4.3 | 4.23 > 4.23 | 56 > 56 | 0 > 0 | 0/0 > 0/0 | 0 > 0 | 0 > 0 |
+| F0 mash | 0 > 0 | 4.16 > 4.16 | 7.8 > 7.8 | 30.7 > 30.7 | 0 > 0 | 0/0 > 0/0 | 0 > 0 | 0 > 0 |
+| F0 ai | 56 > 56 | 5.66 > 5.66 | 5.25 > 5.25 | 42.1 > 42.1 | 0 > 0 | 0/0 > 0/0 | 0 > 0 | 0 > 0 |
+| F0 holdall | 42 > 41 | 3.99 > 4 | 4.38 > 4.41 | 58.2 > 57.1 | 545 > 777 | 31/49 > 67/93 | 63 > 89 | 1.1 > 1.6 |
+| F0 smartall | 41 > 45 | 3.8 > 3.83 | 4.18 > 4.11 | 59.3 > 60.7 | 453 > 636 | 17/41 > 29/63 | 49 > 73 | 0.8 > 1.2 |
+| F0 holdall1 | 49 > 53 | 4.31 > 4.37 | 4.45 > 4.45 | 54.6 > 54.5 | 548 > 766 | 309/0 > 411/0 | 202 > 276 | 3.9 > 5 |
+| F0 smartall1 | 42 > 50 | 3.87 > 3.97 | 4.23 > 4.16 | 59.2 > 59.3 | 459 > 659 | 81/0 > 174/0 | 77 > 149 | 1.1 > 2.1 |
+| F1 press | 36 > 36 | 3.29 > 3.29 | 3.6 > 3.6 | 138.1 > 138.1 | 0 > 0 | 0/0 > 0/0 | 0 > 0 | 0 > 0 |
+| F1 mash | 0 > 0 | 2.17 > 2.17 | 5.36 > 5.36 | 86.9 > 86.9 | 0 > 0 | 0/0 > 0/0 | 0 > 0 | 0 > 0 |
+| F1 ai | 10 > 10 | 3.69 > 3.69 | 4.65 > 4.65 | 103.5 > 103.5 | 0 > 0 | 0/0 > 0/0 | 0 > 0 | 0 > 0 |
+| F1 holdall | 31 > 31 | 3.22 > 3.23 | 3.64 > 3.67 | 138 > 136.2 | 767 > 1351 | 46/133 > 130/260 | 128 > 215 | 1.2 > 1.9 |
+| F1 smartall | 29 > 27 | 3.1 > 3.07 | 3.58 > 3.5 | 139.4 > 142.6 | 645 > 1084 | 34/91 > 66/166 | 105 > 179 | 0.9 > 1.4 |
+| F1 holdall1 | 41 > 45 | 3.4 > 3.4 | 3.65 > 3.6 | 137.1 > 137 | 749 > 1440 | 471/0 > 766/0 | 354 > 554 | 3.2 > 4.7 |
+| F1 smartall1 | 33 > 28 | 3.15 > 3.11 | 3.57 > 3.55 | 137.9 > 140.1 | 658 > 1097 | 180/0 > 389/0 | 172 > 320 | 1.2 > 2.3 |
+| A3 press | 63 > 63 | 3.82 > 3.82 | 2.1 > 2.1 | 34.5 > 34.5 | 0 > 0 | 0/0 > 0/0 | 0 > 0 | 0 > 0 |
+| A3 mash | 2 > 2 | 1.26 > 1.26 | 1.71 > 1.71 | 64.9 > 64.9 | 0 > 0 | 0/0 > 0/0 | 0 > 0 | 0 > 0 |
+| A3 ai | 30 > 30 | 3.04 > 3.04 | 2.4 > 2.4 | 39.2 > 39.2 | 0 > 0 | 0/0 > 0/0 | 0 > 0 | 0 > 0 |
+| A3 holdall | 70 > 66 | 4 > 3.97 | 2.12 > 2.16 | 33.6 > 33.7 | 275 > 796 | 132/131 > 154/237 | 213 > 279 | 8 > 10.9 |
+| A3 smartall | 71 > 68 | 4.03 > 3.97 | 2.11 > 2.16 | 33.4 > 33.7 | 268 > 780 | 128/130 > 143/235 | 211 > 276 | 7.9 > 10.6 |
+| A3 holdall1 | 64 > 63 | 4.02 > 4.19 | 2.18 > 2.26 | 33.2 > 31.9 | 356 > 814 | 339/0 > 438/0 | 266 > 337 | 8.6 > 11.3 |
+| A3 smartall1 | 65 > 67 | 4.03 > 4.21 | 2.15 > 2.19 | 33.2 > 31.8 | 343 > 792 | 331/0 > 435/0 | 263 > 331 | 8.6 > 11.2 |
+
+## mash with every button held (unpatched > decided)
+| cell | win % | dps dealt | taken/s | fight s | set | released L1/L2 | charged hits | charged share of all damage % |
+|---|---|---|---|---|---|---|---|---|
+| F0 mashhold | 0 > 0 | 4.14 > 4.35 | 7.82 > 8.34 | 30.6 > 28.7 | 7 > 744 | 0/0 > 0/30 | 0 > 11 | 0 > 0.2 |
+| F1 mashhold | 0 > 0 | 2.17 > 2.25 | 5.35 > 5.6 | 87 > 83.2 | 7 > 847 | 0/0 > 0/63 | 0 > 18 | 0 > 0.2 |
+| A3 mashhold | 2 > 0 | 1.26 > 1.29 | 1.71 > 1.83 | 64.9 > 62 | 0 > 272 | 0/0 > 0/132 | 0 > 15 | 0 > 0.4 |
+
+## per difficulty F0 v MARA
+| cell | win % | dps dealt | taken/s | fight s | set | released L1/L2 | charged hits | charged share of all damage % |
+|---|---|---|---|---|---|---|---|---|
+| easy holdall | 100 > 100 | 7.45 > 6.59 | 2.51 > 2.87 | 30.6 > 35 | 471 > 1280 | 56/160 > 213/227 | 193 > 374 | 6.3 > 9.2 |
+| easy smartall | 100 > 100 | 8.12 > 7.12 | 1.97 > 2.27 | 27.9 > 32 | 239 > 912 | 20/137 > 116/199 | 149 > 274 | 5.1 > 7.4 |
+| easy holdall1 | 100 > 100 | 7.27 > 6.66 | 2.72 > 2.75 | 31.3 > 34.3 | 553 > 1283 | 333/0 > 527/0 | 277 > 423 | 6.6 > 9.1 |
+| easy smartall1 | 100 > 100 | 7.95 > 7.12 | 2.19 > 2.28 | 28.4 > 31.8 | 282 > 936 | 206/0 > 373/0 | 195 > 316 | 4.9 > 6.9 |
+| normal holdall | 97 > 96 | 6.21 > 5.65 | 3.33 > 3.56 | 38.9 > 44 | 444 > 1157 | 92/142 > 129/181 | 205 > 251 | 4.8 > 5.3 |
+| normal smartall | 98 > 98 | 6.17 > 5.78 | 3.08 > 3.17 | 39.2 > 42.2 | 339 > 944 | 64/82 > 95/119 | 145 > 210 | 3.3 > 4.3 |
+| normal holdall1 | 98 > 95 | 6.37 > 5.74 | 3.35 > 3.56 | 37.3 > 42.8 | 465 > 1174 | 303/0 > 408/0 | 255 > 333 | 5.1 > 5.8 |
+| normal smartall1 | 98 > 98 | 6.43 > 6.02 | 3.02 > 3.14 | 36.5 > 39.3 | 339 > 903 | 214/0 > 301/0 | 211 > 290 | 4.3 > 5.6 |
+| expert holdall | 23 > 20 | 3.01 > 3 | 3.9 > 3.97 | 65.4 > 64.4 | 266 > 541 | 17/67 > 70/138 | 63 > 129 | 1.1 > 2.4 |
+| expert smartall | 28 > 26 | 2.98 > 2.95 | 3.74 > 3.81 | 67.3 > 66.2 | 228 > 488 | 19/38 > 23/70 | 52 > 73 | 0.9 > 1.2 |
+| expert holdall1 | 25 > 26 | 3.08 > 3.11 | 3.94 > 3.95 | 64.6 > 64.3 | 260 > 563 | 154/0 > 294/0 | 117 > 217 | 2.1 > 3.7 |
+| expert smartall1 | 33 > 31 | 3.03 > 3.1 | 3.75 > 3.81 | 66.5 > 65.2 | 227 > 515 | 69/0 > 219/0 | 65 > 179 | 1 > 2.8 |
+
+## variant t3m (decided > variant)
+| cell | win % | dps dealt | taken/s | fight s | set | released L1/L2 | charged hits | charged share of all damage % |
+|---|---|---|---|---|---|---|---|---|
+| F0 holdall | (missing) |
+| F0 smartall | (missing) |
+| F0 smartall1 | (missing) |
+| A3 holdall | (missing) |
+| A3 smartall | (missing) |
+| A3 smartall1 | (missing) |
+| BRUTUS holdall1 | (missing) |
+| BRUTUS smartall1 | (missing) |
+
+## variant gl2m (decided > variant)
+| cell | win % | dps dealt | taken/s | fight s | set | released L1/L2 | charged hits | charged share of all damage % |
+|---|---|---|---|---|---|---|---|---|
+| F0 holdall | (missing) |
+| F0 smartall | (missing) |
+| F0 smartall1 | (missing) |
+| A3 holdall | (missing) |
+| A3 smartall | (missing) |
+| A3 smartall1 | (missing) |
+| BRUTUS holdall1 | (missing) |
+| BRUTUS smartall1 | (missing) |
+
+## styles v MARA (Sway)
+| style | tap win | hold L2 win | hold L1 win | careful L2 win | careful L1 win | share L2 | share L1 | share careful L2 / L1 |
+|---|---|---|---|---|---|---|---|---|
+| boxer | 63 | 65 > 73 | 59 > 64 | 71 | 62 | 0.2 > 2 | 0.1 > 0.2 | 2.4 / 0.1 |
+| kickboxer | 13 | 13 > 8 | 13 > 14 | 9 | 13 | 0 > 3 | 0 > 7 | 2.2 / 5.5 |
+| karateka | 36 | 37 > 25 | 36 > 46 | 23 | 35 | 0 > 2.2 | 0 > 6.2 | 1.3 / 4.7 |
+| wrestler | (missing) |
+| judoka | (missing) |
+| brawler | (missing) |
+| capoeira | (missing) |
+| wingchun | (missing) |
+| muaythai | (missing) |
+| taekwondo | (missing) |
+| sambo | (missing) |
+| bjj | (missing) |
+| hapkido | (missing) |
+| kali | (missing) |
+| kravmaga | (missing) |
+| mma | (missing) |
+wins of 3200: {"b0":223,"b1":228,"b3":216,"d1":212,"d2":205,"d3":246,"d4":219}
+
+## styles v BRUTUS (Block)
+| style | tap win | hold L2 win | hold L1 win | careful L2 win | careful L1 win | share L2 | share L1 | share careful L2 / L1 |
+|---|---|---|---|---|---|---|---|---|
+| boxer | 89 | 96 > 97 | 93 > 91 | 95 | 91 | 6.7 > 8 | 0.3 > 0.3 | 2.5 / 0.3 |
+| kickboxer | 38 | 38 > 69 | 39 > 52 | 62 | 46 | 0.1 > 14.4 | 0 > 2 | 8.9 / 1.7 |
+| karateka | (missing) |
+| wrestler | (missing) |
+| judoka | (missing) |
+| brawler | (missing) |
+| capoeira | (missing) |
+| wingchun | (missing) |
+| muaythai | (missing) |
+| taekwondo | (missing) |
+| sambo | (missing) |
+| bjj | (missing) |
+| hapkido | (missing) |
+| kali | (missing) |
+| kravmaga | (missing) |
+| mma | (missing) |
+wins of 3200: {"b0":253,"b1":268,"b3":262,"d1":331,"d2":312,"d3":284,"d4":272}
+
+## styles three goons
+| style | tap win | hold L2 win | hold L1 win | careful L2 win | careful L1 win | share L2 | share L1 | share careful L2 / L1 |
+|---|---|---|---|---|---|---|---|---|
+| boxer | 88 | 89 > 86 | 90 > 87 | 94 | 87 | 2.9 > 5.9 | 1.5 > 2.2 | 5.3 / 2 |
+| kickboxer | 68 | 68 > 70 | 67 > 70 | 65 | 66 | 0 > 15.4 | 0 > 6.9 | 14 / 6.3 |
+| karateka | (missing) |
+| wrestler | (missing) |
+| judoka | (missing) |
+| brawler | (missing) |
+| capoeira | (missing) |
+| wingchun | (missing) |
+| muaythai | (missing) |
+| taekwondo | (missing) |
+| sambo | (missing) |
+| bjj | (missing) |
+| hapkido | (missing) |
+| kali | (missing) |
+| kravmaga | (missing) |
+| mma | (missing) |
+wins of 3200: {"b0":311,"b1":313,"b3":314,"d1":312,"d2":316,"d3":312,"d4":305}
+
+highest shares 15.4 kickboxer three goons rot1; 14.4 kickboxer v BRUTUS (Block) rot1; 14 kickboxer three goons rot2; 8.9 kickboxer v BRUTUS (Block) rot2; 8 boxer v BRUTUS (Block) rot1; 7 kickboxer v MARA (Sway) rot3; 6.9 kickboxer three goons rot3; 6.7 boxer v BRUTUS (Block) UNPATCHED rot1; 6.3 kickboxer three goons rot4; 6.2 karateka v MARA (Sway) rot3; 5.9 boxer three goons rot1; 5.5 kickboxer v MARA (Sway) rot4; 5.3 boxer three goons rot2; 4.7 karateka v MARA (Sway) rot4; 3 kickboxer v MARA (Sway) rot1; 2.9 boxer three goons UNPATCHED rot1; 2.5 boxer v BRUTUS (Block) rot2; 2.4 boxer v MARA (Sway) rot2; 2.2 kickboxer v MARA (Sway) rot2; 2.2 karateka v MARA (Sway) rot1; 2.2 boxer three goons rot3; 2 boxer v MARA (Sway) rot1; 2 kickboxer v BRUTUS (Block) rot3; 2 boxer three goons rot4 
+over 15: 1 of 42
+
+## tap
+kai runs 4872 
+ hold: [runs, differ, charged, charged in unpatched] {"1":[348,0,0,0],"2":[348,0,0,0],"3":[348,0,0,0],"4":[348,0,0,0],"5":[348,0,0,0],"6":[348,0,0,0],"7":[348,0,0,0],"8":[348,0,0,0],"9":[348,0,0,0],"10":[348,0,0,0],"11":[348,0,0,0],"12":[348,4,4,0],"13":[348,50,50,0],"14":[348,82,92,10]} 
+ positions by earliest hold that differs {"12":2,"13":23,"14":16}
+sp10 runs 4872 
+ hold: [runs, differ, charged, charged in unpatched] {"1":[348,0,0,0],"2":[348,0,0,0],"3":[348,0,0,0],"4":[348,0,0,0],"5":[348,0,0,0],"6":[348,0,0,0],"7":[348,0,0,0],"8":[348,0,0,0],"9":[348,0,0,0],"10":[348,0,0,0],"11":[348,4,4,0],"12":[348,50,50,0],"13":[348,80,90,10],"14":[348,76,86,10]} 
+ positions by earliest hold that differs {"11":2,"12":23,"13":16,"14":7}
+single runs 0 
+ hold: [runs, differ, charged, charged in unpatched] {} 
+ positions by earliest hold that differs {}

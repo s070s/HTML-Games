@@ -1,0 +1,291 @@
+{
+  "schema_version": "2.0",
+  "task_id": "XH-REQ-01",
+  "tracking": {
+    "project_id": "Xhema",
+    "execution_order": 10,
+    "status": "done",
+    "owner_required": false,
+    "depends_on": [],
+    "blocked_by": [],
+    "human_intervention": {
+      "required": false,
+      "reason": null,
+      "action_required": null,
+      "resume_condition": null
+    },
+    "execution_history": {
+      "attempt_count": 0,
+      "max_attempts": 3,
+      "last_attempt_at": null,
+      "last_error": null,
+      "resume_note": "Questionnaire answered 2026-12-09; SPEC.md and docs/PROGRESSION.md locked"
+    },
+    "git": {
+      "base_commit": null,
+      "completion_commit": null,
+      "branch": null
+    },
+    "timestamps": {
+      "created_at": "2026-12-09T21:11:28Z",
+      "updated_at": "2026-12-09T21:38:17Z",
+      "completed_at": "2026-12-09T21:38:17Z"
+    },
+    "done_date": "2026-12-09",
+    "done_commit": null
+  },
+  "task": {
+    "title": "Get the Xhema brief and clarify every requirement with the owner",
+    "objective": "Get the owner's description of Xhema, read any material they point to, and agree every requirement, scope boundary, stack choice and open item with the owner, so the requirements are fixed with no assumptions left. Record the answers in SPEC.md.",
+    "source": {
+      "type": "user_request",
+      "reference": "Owner message 2026-12-09 (prepare handoffs folder for Xhema); SPEC.md section 10"
+    }
+  },
+  "context": {
+    "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games\\Xhema",
+    "target_projects": [],
+    "target_frameworks": [
+      "TypeScript web game (Vite) wrapped as a native app by Capacitor; Android first, iOS later"
+    ],
+    "sdk_version": null,
+    "background": "A mobile casual puzzle for the Google Play and App Store: four conveyor belts carry parts that wrap around at the edges; belts change direction; the player turns parts and combines parts; successful combinations rise into a fixed layer where adjacent parts chain for bonus points. It has a progression system with in-app purchases. The owner's GDD is SPEC.md section 1; the open design details are settled by the questionnaire in XH-REQ-01. The repo folder C:\\Users\\GS\\Desktop\\Dev\\HTML Games\\Xhema holds the game's code (HTML Games git repo).",
+    "relevant_files": [
+      {
+        "path": "C:\\Users\\GS\\Desktop\\handoffs\\Xhema\\SPEC.md",
+        "purpose": "record the brief and every answer"
+      },
+      {
+        "path": "C:\\Users\\GS\\Desktop\\handoffs\\Xhema\\HANDOFF.md",
+        "purpose": "update State and Owner rules"
+      }
+    ],
+    "existing_components": []
+  },
+  "requirements": {
+    "functional": [
+      {
+        "id": "FR-001",
+        "description": "The owner's brief and every material they name are read; every gap, conflict or unstated choice becomes a question to the owner."
+      },
+      {
+        "id": "FR-002",
+        "description": "Questions are asked in batches; no gap is filled with a default without the owner's answer."
+      },
+      {
+        "id": "FR-003",
+        "description": "Every answer is recorded with its date in SPEC.md sections 1-6, and SPEC.md section 10 has no open item left."
+      }
+    ],
+    "non_functional": [],
+    "business_rules": []
+  },
+  "constraints": {
+    "scope": {
+      "in_scope": [
+        "SPEC.md",
+        "HANDOFF.md",
+        "docs/PROGRESSION.md"
+      ],
+      "out_of_scope": [
+        "code",
+        "any git command (owner: no git at all)"
+      ]
+    },
+    "technical": [
+      "Stack decided 2026-12-09: TypeScript, HTML, CSS; Capacitor for the Android and iOS apps (docs/ENGINE-DECISION.md). Versions, layout and commands are fixed in XH-REQ-02.",
+      "Do not add dependencies or run installs without asking."
+    ],
+    "dependencies": {
+      "allow_new_dependencies": false,
+      "allowed_packages": [],
+      "forbidden_packages": []
+    },
+    "file_operations": {
+      "allow_creation": true,
+      "allow_modification": true,
+      "allow_deletion": false,
+      "restricted_paths": [
+        ".env*",
+        "any secrets or credential files"
+      ]
+    },
+    "repository_rules": [
+      "Preserve existing functionality and public contracts unless explicitly instructed otherwise.",
+      "Preserve all pre-existing uncommitted changes.",
+      "Do not overwrite unrelated user changes.",
+      "Follow existing architecture and coding conventions.",
+      "Avoid unrelated refactoring and modifications.",
+      "Do not weaken, remove, or modify tests merely to make validation pass."
+    ],
+    "additional": [
+      "Nothing may be assumed: every requirement and design choice is agreed with the owner before any code.",
+      "Tasks, spec and resume point live only in C:\\Users\\GS\\Desktop\\handoffs\\Xhema; the repo holds code and reference docs.",
+      "No CI/CD of any kind (no GitHub Actions, pipelines or automated deploys); every check runs locally (owner's global rule ci=off).",
+      "Git (owner, 2026-12-10): the code lives in the HTML Games repo (C:\\Users\\GS\\Desktop\\Dev\\HTML Games, GitHub s070s/HTML-Games) in the folder Xhema/. Work on main, commit by path as s070s; messages 'Xhema: <plain words>' for code, 'Xhema docs: <plain words>' for documents only; no AI attribution; push only after the owner's go. Mark tasks done with tasks.mjs set ... --commit <sha>.",
+      "Test-first: for every feature, first list the edge cases and failure scenarios, then write the tests, then implement until they pass."
+    ]
+  },
+  "implementation": {
+    "guidance": [
+      "The owner answers the questionnaire artifact https://claude.ai/artifact/NTgGkd3tDCfXZWZuEieBZ1 (slug adc973ac-d0a1-4478-99b5-eda45000cd20, source docs/questionnaire.html, 125 questions A1-Q3). Answers arrive pasted in chat (Copy answers JSON) or in the artifact database document answers/current (db_get).",
+      "Turn the answers into SPEC.md sections 1-9 with the date, set every placeholder number in docs/PROGRESSION.md, and ask follow-up questions only for answers that conflict or leave a gap.",
+      "Engine, language, platform order and the no-git rule are already decided (SPEC.md section 6, docs/ENGINE-DECISION.md)."
+    ],
+    "rules": [
+      "Inspect the existing implementation before modifying files.",
+      "Prefer existing abstractions, components, and dependencies.",
+      "Implement the smallest complete change satisfying all requirements.",
+      "Follow existing error-handling, asynchronous programming, and dependency-injection conventions where applicable.",
+      "Avoid speculative functionality and unsupported assumptions.",
+      "Avoid unnecessary abstractions and complexity.",
+      "Keep changes directly related to the task objective."
+    ]
+  },
+  "acceptance_criteria": [
+    {
+      "id": "AC-001",
+      "requirement_ids": [
+        "FR-001",
+        "FR-002",
+        "FR-003"
+      ],
+      "description": "The owner confirms that every open item in SPEC.md section 10 is answered and nothing is assumed.",
+      "verification_method": "manual_verification"
+    }
+  ],
+  "validation": {
+    "commands": [
+      {
+        "command": "node tools/tasks.mjs check Xhema",
+        "purpose": "validate the task files",
+        "required": true
+      }
+    ],
+    "checks": [
+      "Verify every functional requirement.",
+      "Verify every applicable non-functional requirement.",
+      "Verify all applicable business rules.",
+      "Verify every acceptance criterion.",
+      "Run relevant existing and newly added tests.",
+      "Verify that existing behavior has not regressed.",
+      "Inspect the final Git diff for unrelated modifications."
+    ],
+    "existing_test_failures": "Identify pre-existing failures separately from failures introduced by the implementation. Never conceal, ignore, or weaken failing tests.",
+    "unavailable_checks": "Report every required check that cannot be executed and explain why.",
+    "expected_result": "all_required_checks_pass"
+  },
+  "execution": {
+    "workflow": [
+      {
+        "step": "inspect",
+        "action": "Inspect repository structure, Git status, relevant files, project configuration, existing implementation, and tests."
+      },
+      {
+        "step": "analyze",
+        "action": "Identify requirements, business rules, dependencies, constraints, and potential edge cases."
+      },
+      {
+        "step": "plan",
+        "action": "Determine the smallest implementation satisfying the objective and acceptance criteria."
+      },
+      {
+        "step": "implement",
+        "action": "Implement the required changes while respecting repository conventions and scope boundaries."
+      },
+      {
+        "step": "test",
+        "action": "Add or update relevant tests and execute required validation commands."
+      },
+      {
+        "step": "verify",
+        "action": "Verify acceptance criteria, inspect the final diff, and distinguish new failures from pre-existing failures."
+      },
+      {
+        "step": "report",
+        "action": "Produce the required structured execution report with verification evidence."
+      }
+    ],
+    "failure_handling": {
+      "ambiguity_policy": "Use explicit requirements and repository evidence. Do not invent requirements. Report unresolved material ambiguities that prevent correct implementation.",
+      "preserve_existing_changes": true,
+      "inspect_errors_before_retrying": true,
+      "do_not_silently_skip_failed_checks": true,
+      "stop_on_unrecoverable_errors": true,
+      "stop_on_unavoidable_scope_violations": true,
+      "report_blockers": true,
+      "retry_policy": {
+        "max_attempts": 3,
+        "require_error_analysis_before_retry": true,
+        "prevent_identical_retries": true,
+        "preserve_attempt_history": true
+      }
+    }
+  },
+  "output": {
+    "format": "json",
+    "required_fields": {
+      "status": "completed",
+      "summary": "{{implementation_summary}}",
+      "modified_files": [
+        {
+          "path": "{{modified_file_path}}",
+          "change": "{{file_change_description}}"
+        }
+      ],
+      "acceptance_criteria_results": [
+        {
+          "criterion_id": "AC-001",
+          "status": "not_verified",
+          "evidence": "{{verification_evidence}}"
+        }
+      ],
+      "validation_results": [
+        {
+          "command": "{{executed_command}}",
+          "status": "not_executed",
+          "exit_code": null,
+          "details": "{{execution_details}}"
+        }
+      ],
+      "unresolved_issues": [
+        "{{unresolved_issue}}"
+      ],
+      "human_intervention": {
+        "required": false,
+        "reason": null,
+        "action_required": null,
+        "resume_condition": null
+      },
+      "execution_metadata": {
+        "attempt_count": 0,
+        "started_at": null,
+        "completed_at": null,
+        "base_commit": null,
+        "completion_commit": null,
+        "branch": null
+      }
+    },
+    "reporting_rules": [
+      "Return valid JSON without additional Markdown formatting.",
+      "Report only changes and results supported by actual execution evidence.",
+      "Never claim that a command, build, or test succeeded unless it was executed successfully.",
+      "Distinguish completed, blocked, and failed execution.",
+      "Report every failed or unexecuted required validation.",
+      "Identify pre-existing failures separately from implementation failures.",
+      "Include evidence for every acceptance criterion.",
+      "Do not omit unresolved issues.",
+      "Do not claim completion when mandatory acceptance criteria remain unsatisfied.",
+      "Update execution tracking using actual execution events.",
+      "Preserve execution evidence across retries and resumptions.",
+      "Never fabricate Git commits, timestamps, test results, or modified files.",
+      "Identify human intervention requirements explicitly.",
+      "Return null for unavailable metadata rather than inventing values."
+    ],
+    "status_definitions": {
+      "completed": "All mandatory requirements and acceptance criteria are satisfied, and all required validation checks pass.",
+      "blocked": "Execution cannot be completed because of an unresolved essential ambiguity, unavailable dependency, external blocker, or required human intervention.",
+      "failed": "Implementation or required validation failed and the task cannot be considered complete."
+    }
+  }
+}

@@ -1,0 +1,12 @@
+| Variant | What the CPU does | CPU (KAI) win F0 / F1 | Press win F0 / F1 | Mash dps F0 / F1 |
+|---|---|---|---|---|
+| base | today | 54 / 8 | 56 / 32 | 4.11 / 2.19 |
+| w4 | the model with the CPU switched off from every new move (the noise floor of the model itself) | 53 / 10 | 56 / 34 | 4.11 / 2.2 |
+| p4 | the decided rule as it was screened (the probe still drew one unused random number, see the noise point below): the CPU keeps any delayed pick its own decision reaches (Normal and up), never charges, never pauses on purpose | 54 / 14 | 56 / 34 | 4.24 / 2.2 |
+| p2 | the same with the delayed pick kept by chance (0.3 / 0.6 / 0.8 by level, one `simRng` draw) | 54 / 14 | 55 / 34 | 4.24 / 2.2 |
+| p1 | decided, and the delayed rows buffed (damage x 1.3, +3 / +2 stun, 1 tick quicker, they break a block) | 53 / 13 | 55 / 32 | 4.24 / 2.2 |
+| w0 | the CPU charges (0.4 / 0.7 / 0.9 by level, the charged pick weighted 6 times in its chain draw, only against a guarding foe or one that has not struck for 20 ticks), no deliberate pause | 52 / 11 | 65 / 52 | 4.25 / 2.23 |
+| w2 | the CPU pauses on purpose (a plan that stands and waits for the window), never charges, a delayed-key pick weighted 3 times | 34 / 16 | 60 / 34 | 4.09 / 2.12 |
+| z2 | the CPU charges only against a foe that has guarded for 20 ticks, and pauses on purpose only against a blocking foe | 50 / 11 | 58 / 47 | 4.11 / 2.2 |
+| p3 | no charge; a deliberate pause only against a blocking foe; the delayed rows buffed | 53 / 10 | 58 / 43 | 4.12 / 2.21 |
+| m1 | the first full model: charges as w0 and deliberate pauses as w2 | 33 / 10 | 68 / 36 | 4.12 / 2.15 |

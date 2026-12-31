@@ -1,0 +1,418 @@
+{
+  "resume_task_id": "CTK-P8-04",
+  "resume_label": "next task",
+  "tasks": [
+    {
+      "task_id": "CTK-P0-01",
+      "execution_order": 10,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Record the baseline (commit, size, self-test, perf)"
+    },
+    {
+      "task_id": "CTK-P0-02",
+      "execution_order": 20,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Define the low-spec mobile test method"
+    },
+    {
+      "task_id": "CTK-P1-01",
+      "execution_order": 30,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Full functional audit of every mode, weapon, ability, menu and layout"
+    },
+    {
+      "task_id": "CTK-P1-02",
+      "execution_order": 40,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Weapon fire audit: primary and alt on three input devices"
+    },
+    {
+      "task_id": "CTK-P1-03",
+      "execution_order": 50,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Reproduce: no spectate after death with no respawn"
+    },
+    {
+      "task_id": "CTK-P1-04",
+      "execution_order": 60,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Reproduce: pickup pads never cleared after pickup"
+    },
+    {
+      "task_id": "CTK-P1-05",
+      "execution_order": 70,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Fix every Critical and High finding"
+    },
+    {
+      "task_id": "CTK-P2-01",
+      "execution_order": 80,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Spectate after death (follow cam and free cam)"
+    },
+    {
+      "task_id": "CTK-P2-02",
+      "execution_order": 90,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Pickup pads show the item only while available"
+    },
+    {
+      "task_id": "CTK-P2-03",
+      "execution_order": 100,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Shots leave the weapon muzzle and converge on the crosshair"
+    },
+    {
+      "task_id": "CTK-P2-04",
+      "execution_order": 110,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Rename alt fire from Aim to Alt"
+    },
+    {
+      "task_id": "CTK-P2-05",
+      "execution_order": 120,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Touch sprint sensitivity: decide the gesture and add a setting"
+    },
+    {
+      "task_id": "CTK-P3-01",
+      "execution_order": 130,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE weapon, equipment and ability access across rulesets"
+    },
+    {
+      "task_id": "CTK-P3-02",
+      "execution_order": 140,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Audit the 46 weapons for reskins"
+    },
+    {
+      "task_id": "CTK-P3-03",
+      "execution_order": 150,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE the final weapon roster"
+    },
+    {
+      "task_id": "CTK-P3-04",
+      "execution_order": 160,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement the weapon roster and migrate saves"
+    },
+    {
+      "task_id": "CTK-P3-05",
+      "execution_order": 170,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement loadout access from P3-01"
+    },
+    {
+      "task_id": "CTK-P3-06",
+      "execution_order": 180,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Distinctness audit and roster for gadgets, items and abilities"
+    },
+    {
+      "task_id": "CTK-P3-07",
+      "execution_order": 190,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Acquisition and unlocks: clear and fast"
+    },
+    {
+      "task_id": "CTK-P4-01",
+      "execution_order": 200,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Map overlaps between the 31 modes and 12 rulesets"
+    },
+    {
+      "task_id": "CTK-P4-02",
+      "execution_order": 210,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE merged mode list, curated cards and defaults"
+    },
+    {
+      "task_id": "CTK-P4-03",
+      "execution_order": 220,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE the menu flow"
+    },
+    {
+      "task_id": "CTK-P4-04",
+      "execution_order": 230,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement merged modes and the new menu flow"
+    },
+    {
+      "task_id": "CTK-P4-05",
+      "execution_order": 240,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Migrate saves that reference merged modes"
+    },
+    {
+      "task_id": "CTK-P5-01",
+      "execution_order": 250,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE the touch layout"
+    },
+    {
+      "task_id": "CTK-P5-02",
+      "execution_order": 260,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement the new touch layout and presets"
+    },
+    {
+      "task_id": "CTK-P5-03",
+      "execution_order": 270,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Review gamepad and keyboard / mouse layouts"
+    },
+    {
+      "task_id": "CTK-P5-04",
+      "execution_order": 280,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Onboarding controls card per input type"
+    },
+    {
+      "task_id": "CTK-P6-01",
+      "execution_order": 290,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE the reload animation set"
+    },
+    {
+      "task_id": "CTK-P6-02",
+      "execution_order": 300,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement reload animations"
+    },
+    {
+      "task_id": "CTK-P6-03",
+      "execution_order": 310,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Better melee animations"
+    },
+    {
+      "task_id": "CTK-P6-04",
+      "execution_order": 320,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Review swap, ADS, sprint and inspect motions against reload and melee"
+    },
+    {
+      "task_id": "CTK-P7-01",
+      "execution_order": 330,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "DECIDE the audiovisual feedback list"
+    },
+    {
+      "task_id": "CTK-P7-02",
+      "execution_order": 340,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Implement the accepted feedback within the performance budget"
+    },
+    {
+      "task_id": "CTK-P7-03",
+      "execution_order": 350,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Settings to reduce intense effects"
+    },
+    {
+      "task_id": "CTK-P8-01",
+      "execution_order": 360,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Define balance targets"
+    },
+    {
+      "task_id": "CTK-P8-02",
+      "execution_order": 370,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Write benefits, drawbacks and uses for every row"
+    },
+    {
+      "task_id": "CTK-P8-03",
+      "execution_order": 380,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Smart balance test plan (715 cases)"
+    },
+    {
+      "task_id": "CTK-P8-04",
+      "execution_order": 390,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "CTK-P8-03"
+      ],
+      "title": "Final balance sweep, target decisions, then tick P8-04"
+    },
+    {
+      "task_id": "CTK-FIX-01",
+      "execution_order": 400,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "CTK-P8-04"
+      ],
+      "title": "Review the accepted known limits before the final audit"
+    },
+    {
+      "task_id": "CTK-P9-01",
+      "execution_order": 410,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "CTK-P8-04",
+        "CTK-FIX-01"
+      ],
+      "title": "Repeat the full audit on the final build"
+    },
+    {
+      "task_id": "CTK-P9-02",
+      "execution_order": 420,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "CTK-P8-04"
+      ],
+      "title": "Save migration test from VERSION 0.1.0"
+    },
+    {
+      "task_id": "CTK-P9-04",
+      "execution_order": 430,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "CTK-P9-01",
+        "CTK-P9-02"
+      ],
+      "title": "Update README, docs and in-game help; bump VERSION; rebuild and commit"
+    },
+    {
+      "task_id": "CTK-OWN-01",
+      "execution_order": 440,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [],
+      "title": "Host the game over HTTPS for the iPhone test"
+    },
+    {
+      "task_id": "CTK-P9-03",
+      "execution_order": 450,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [
+        "CTK-P9-04",
+        "CTK-OWN-01"
+      ],
+      "title": "Owner device test on real devices"
+    },
+    {
+      "task_id": "CTK-AUD-01",
+      "execution_order": 460,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "CTK-P9-03"
+      ],
+      "title": "End audits: collisions / hitboxes and performance on any device"
+    },
+    {
+      "task_id": "CTK-OWN-02",
+      "execution_order": 470,
+      "status": "blocked_owner",
+      "owner_required": true,
+      "depends_on": [],
+      "title": "Owner supplies the MIDI files and a track count"
+    },
+    {
+      "task_id": "CTK-MIDI-01",
+      "execution_order": 480,
+      "status": "todo",
+      "owner_required": false,
+      "depends_on": [
+        "CTK-OWN-02",
+        "CTK-P9-04"
+      ],
+      "title": "MIDI soundtrack inside the game file"
+    },
+    {
+      "task_id": "CTK-ITCH-01",
+      "execution_order": 490,
+      "status": "done",
+      "owner_required": false,
+      "depends_on": [],
+      "title": "Upload Class Time Killer to itch.io with butler"
+    }
+  ]
+}

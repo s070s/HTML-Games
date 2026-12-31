@@ -1,0 +1,292 @@
+{
+  "schema_version": "2.0",
+  "task_id": "CTK-P7-02",
+  "tracking": {
+    "project_id": "ClassTimeKiller",
+    "execution_order": 340,
+    "status": "done",
+    "owner_required": false,
+    "depends_on": [],
+    "blocked_by": [],
+    "human_intervention": {
+      "required": false,
+      "reason": null,
+      "action_required": null,
+      "resume_condition": null
+    },
+    "execution_history": {
+      "attempt_count": 0,
+      "max_attempts": 3,
+      "last_attempt_at": null,
+      "last_error": null,
+      "resume_note": null
+    },
+    "git": {
+      "base_commit": null,
+      "completion_commit": "81a00f5b22806ccc30a8272003ac32e782825691",
+      "branch": null
+    },
+    "timestamps": {
+      "created_at": "2026-11-05T18:12:39Z",
+      "updated_at": "2026-11-05T18:12:39Z",
+      "completed_at": "2026-10-30"
+    },
+    "done_date": "2026-10-30",
+    "done_commit": "81a00f5b22806ccc30a8272003ac32e782825691"
+  },
+  "task": {
+    "title": "Implement the accepted feedback within the performance budget",
+    "objective": "Implement P7-01 within the performance budget. Result: every accepted P7-01 item works (hit marker, kill confirm, damage direction, per-surface impacts and water splash, own-gun flash about 40 px with light, brass casing streaks, reload sound cues and particles, low-health and low-ammo cues, ability-ready cues, rumble, roll-only damage shake), A-09 fixed; gameplay values unchanged; perf.mjs A/B medians inside the P0-02 gate (Low render 3.23 to 2.77 ms) and the storm worst case adds no draw call; coordinator checked the review sheet. Self-test 6791 / 6793 (2 timing...",
+    "source": {
+      "type": "specification",
+      "reference": "archive/TASKLIST-Class Time Killer.md line 165 (P7-02)"
+    }
+  },
+  "context": {
+    "repository_root": "C:\\Users\\GS\\Desktop\\Dev\\HTML Games",
+    "target_projects": [
+      "ClassTimeKiller"
+    ],
+    "target_frameworks": [
+      "Browser game: plain JavaScript and WebGL2, no libraries; source in ClassTimeKiller/src joined by tools/build.mjs (Node, no dependencies) into one shipped HTML file"
+    ],
+    "sdk_version": null,
+    "background": "Class Time Killer (CTK) is an offline first-person shooter against local bots: 31 modes (shown as 15), 12 rulesets, 38 weapons, 17 gadgets, 33 items, 45 abilities, PvE waves, a map generator and map editor, and touch, gamepad and keyboard / mouse controls. The source is 172 files in ClassTimeKiller/src, built by node tools/build.mjs into the shipped ClassTimeKiller.html (about 2.1 MB, no self-test blocks) and the git-ignored ClassTimeKiller.test.html (with them). Phases 0 to 7 and Phase 8 up to the third balance pass are done (6860 self-tests passed at the last full run); open work is the final balance sweep and decisions (P8-04), the final audit, save migration and release texts (P9-01, P9-02, P9-04) and the owner's device test (P9-03). Spec IDs look like MOV-001 and are in ClassTimeKiller/docs/SPECIFICATION.md; decisions and measurements are in Appendix C of ClassTimeKiller/REFERENCE-Class Time Killer.md and audit findings in its Appendix D.",
+    "relevant_files": [],
+    "existing_components": []
+  },
+  "requirements": {
+    "functional": [
+      {
+        "id": "FR-001",
+        "description": "Implement P7-01 within the performance budget."
+      }
+    ],
+    "non_functional": [],
+    "business_rules": []
+  },
+  "constraints": {
+    "scope": {
+      "in_scope": [
+        "Implement P7-01 within the performance budget. Result: every accepted P7-01 item works (hit marker, kill confirm, damage direction, per-surface impacts and water splash, own-gun flash about 40 px with light, brass casing streaks, reload sound cues and particles, low-health and low-ammo cues, ability-ready cues, rumble, roll-only damage shake), A-09 fixed; gameplay values unchanged; perf.mjs A/B medians inside the P0-02 gate (Low render 3.23 to 2.77 ms) and the storm worst case adds no draw call; coordinator checked the review sheet. Self-test 6791 / 6793 (2 timing..."
+      ],
+      "out_of_scope": []
+    },
+    "technical": [
+      "Edit ClassTimeKiller/src/*.js and src/shell.html, then build with node tools/build.mjs (run from ClassTimeKiller/). Never edit ClassTimeKiller.html or ClassTimeKiller.test.html by hand; helpers never commit the built HTML, the coordinator rebuilds and commits it after the gate.",
+      "Output stays ONE HTML file, no external requests, no libraries, no fetch / XHR / eval / import() (the build fails on them). The build fails above 3.5 MB (warns above 3.0 MB); owner size rule 2026-11-02: as small as possible, split into an itch.io zip only when optimizing is exhausted. Measure the size cost of anything big first.",
+      "Follow docs/ARCHITECTURE.md: sections S00 to S21 by file-name order, earlier sections call later ones only through the event bus or hooks, no typeof checks for other sections, zero steady-state allocation in sim and render loops (PERF-006), no Math.hypot outside the cold files, no wall clock or Math.random in the sim (use Sim.tick and Rng.<stream>), original names only (no real game names in src/).",
+      "Beginner-readable code: full-word names, early returns, max 2 nesting levels, short single-purpose functions, named constants, why-comments only. DRY: the build fails on an 8-line duplicated block or a top-level name declared in two files.",
+      "New files are UTF-8 with BOM (old tasklist rule); use plain ASCII in code, data and text where possible. Keep each existing file's own line endings (the tasklist and the working copies are CRLF); never sed -i on them.",
+      "Mobile first: every feature works on touch, gamepad and keyboard / mouse. Update the matching docs/api/*.md, docs/SPECIFICATION.md and docs/LIVE-TESTS.md in the same change as the code.",
+      "Changed behaviour needs a self-test (src/20b-test-*.js) that fails on the old code; never weaken a test to pass. Timing checks (nav big map, world ray query, map-generation GN5, audio) flake under machine load: rerun the group alone before treating a failure as a bug.",
+      "Phase gate: node tools/build.mjs succeeds, node tools/selftest.mjs passes (about 4 minutes), the shipped file logs 0 errors, node tools/perf.mjs is not worse than the baseline unless a decision accepts it (low-spec P0-02 method in Appendix C)."
+    ],
+    "dependencies": {
+      "allow_new_dependencies": false,
+      "allowed_packages": [],
+      "forbidden_packages": [
+        "any npm package, external script, font, image or library (the game and its tools have no dependencies)"
+      ]
+    },
+    "file_operations": {
+      "allow_creation": true,
+      "allow_modification": true,
+      "allow_deletion": false,
+      "restricted_paths": [
+        "Handoff.txt (owner's untracked file at the repo root: never stage or commit)",
+        "ClassTimeKiller/ClassTimeKiller.html (generated: only the coordinator rebuilds and commits it)",
+        "ClassTimeKiller/ClassTimeKiller.test.html (generated, git-ignored)",
+        "ClassTimeKiller/TASKLIST-Class Time Killer.md (retired: its tasks live in handoffs/ClassTimeKiller/TASKS.md; do not recreate it)",
+        "Beat Em Up/",
+        "Mech Flight Sim/",
+        "Finger Lickin Music/"
+      ]
+    },
+    "repository_rules": [
+      "Preserve existing functionality and public contracts unless explicitly instructed otherwise.",
+      "Preserve all pre-existing uncommitted changes.",
+      "Do not overwrite unrelated user changes.",
+      "Follow existing architecture and coding conventions.",
+      "Avoid unrelated refactoring and modifications.",
+      "Do not weaken, remove, or modify tests merely to make validation pass."
+    ],
+    "additional": [
+      "Owner device checks come last: a task finished in code with its self-tests is ticked, and what the owner must try on a real phone, gamepad or browser is added to CTK-P9-03; never keep a task open only for a device check.",
+      "Work on main, no extra branches. Push only after the owner's go (standing go after each checked batch for the four-game program: see HANDOFF.md). Push command: git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin main.",
+      "Never stage or commit the owner's untracked Handoff.txt at the repo root. No AI attribution in commits. Stage by path. Commit style: 'Class Time Killer: P8-04 ... ; N/N self-tests'.",
+      "Test browsers stay unmuted (game audio may play; say so in one line). Never kill processes by image name (taskkill /IM, pkill, Stop-Process -Name); stop only your own PIDs. tools/cdp.mjs gives at most 8 test Chromes at once (fixed profile folders ctk-chrome-slot-0..7 in Temp).",
+      "Heavy runs (full self-test, perf, the balance sweep) go through node ~/.claude/scripts/heavy.mjs; the balance sweep needs about 4 cores for about 1.5 hours, so run it when no other heavy job runs.",
+      "Keep things balanced (owner): every new weapon, ability, item or rule is measured against the existing ones (Appendix C P8-01 targets) before its task is ticked; the numbers go into Appendix C.",
+      "Owner weekly-usage stop (2026-11-04 16:18): stop cleanly before 75% of weekly usage; check usage between batches.",
+      "Batch routine: a Sonnet implementer (effort high), then an Opus reviewer (effort high); findings go back to the implementer; re-review until PASS; then your own self-test; then tick, commit by path. After a review, grep the added lines for code hidden behind a // on the same line.",
+      "Record every DECIDE result in Appendix C and every audit finding in Appendix D of ClassTimeKiller/REFERENCE-Class Time Killer.md."
+    ]
+  },
+  "implementation": {
+    "guidance": [],
+    "rules": [
+      "Inspect the existing implementation before modifying files.",
+      "Prefer existing abstractions, components, and dependencies.",
+      "Implement the smallest complete change satisfying all requirements.",
+      "Follow existing error-handling, asynchronous programming, and dependency-injection conventions where applicable.",
+      "Avoid speculative functionality and unsupported assumptions.",
+      "Avoid unnecessary abstractions and complexity.",
+      "Keep changes directly related to the task objective."
+    ]
+  },
+  "acceptance_criteria": [
+    {
+      "id": "AC-001",
+      "requirement_ids": [
+        "FR-001"
+      ],
+      "description": "each accepted item works and `node tools/perf.mjs` meets the P0-02 target.",
+      "verification_method": "source_inspection"
+    }
+  ],
+  "validation": {
+    "commands": [
+      {
+        "command": "node tools/build.mjs",
+        "purpose": "Run from ClassTimeKiller/. Joins src/ into ClassTimeKiller.html and ClassTimeKiller.test.html and runs the build checks (size under 3.5 MB, no duplicate names or 8-line blocks, no network or eval APIs); must succeed.",
+        "required": true
+      },
+      {
+        "command": "node ~/.claude/scripts/heavy.mjs -- node tools/selftest.mjs",
+        "purpose": "Run from ClassTimeKiller/. Full built-in self-test in headless Chrome on the test build (about 4 minutes, 6860 checks at the last full run); exit 0 = pass. Narrow a run with --group <name> (add --slow for the slow blocks).",
+        "required": true
+      },
+      {
+        "command": "node tools/selftest.mjs --file ClassTimeKiller.html --no-selftest --eval \"__CTK.log.errors().length\"",
+        "purpose": "Run from ClassTimeKiller/. The shipped file must log 0 errors; it must print 0.",
+        "required": true
+      }
+    ],
+    "checks": [
+      "Verify every functional requirement.",
+      "Verify every applicable non-functional requirement.",
+      "Verify all applicable business rules.",
+      "Verify every acceptance criterion.",
+      "Run relevant existing and newly added tests.",
+      "Verify that existing behavior has not regressed.",
+      "Inspect the final Git diff for unrelated modifications."
+    ],
+    "existing_test_failures": "Identify pre-existing failures separately from failures introduced by the implementation. Never conceal, ignore, or weaken failing tests.",
+    "unavailable_checks": "Report every required check that cannot be executed and explain why.",
+    "expected_result": "all_required_checks_pass"
+  },
+  "execution": {
+    "workflow": [
+      {
+        "step": "inspect",
+        "action": "Inspect repository structure, Git status, relevant files, project configuration, existing implementation, and tests."
+      },
+      {
+        "step": "analyze",
+        "action": "Identify requirements, business rules, dependencies, constraints, and potential edge cases."
+      },
+      {
+        "step": "plan",
+        "action": "Determine the smallest implementation satisfying the objective and acceptance criteria."
+      },
+      {
+        "step": "implement",
+        "action": "Implement the required changes while respecting repository conventions and scope boundaries."
+      },
+      {
+        "step": "test",
+        "action": "Add or update relevant tests and execute required validation commands."
+      },
+      {
+        "step": "verify",
+        "action": "Verify acceptance criteria, inspect the final diff, and distinguish new failures from pre-existing failures."
+      },
+      {
+        "step": "report",
+        "action": "Produce the required structured execution report with verification evidence."
+      }
+    ],
+    "failure_handling": {
+      "ambiguity_policy": "Use explicit requirements and repository evidence. Do not invent requirements. Report unresolved material ambiguities that prevent correct implementation.",
+      "preserve_existing_changes": true,
+      "inspect_errors_before_retrying": true,
+      "do_not_silently_skip_failed_checks": true,
+      "stop_on_unrecoverable_errors": true,
+      "stop_on_unavoidable_scope_violations": true,
+      "report_blockers": true,
+      "retry_policy": {
+        "max_attempts": 3,
+        "require_error_analysis_before_retry": true,
+        "prevent_identical_retries": true,
+        "preserve_attempt_history": true
+      }
+    }
+  },
+  "output": {
+    "format": "json",
+    "required_fields": {
+      "status": "completed",
+      "summary": "{{implementation_summary}}",
+      "modified_files": [
+        {
+          "path": "{{modified_file_path}}",
+          "change": "{{file_change_description}}"
+        }
+      ],
+      "acceptance_criteria_results": [
+        {
+          "criterion_id": "AC-001",
+          "status": "not_verified",
+          "evidence": "{{verification_evidence}}"
+        }
+      ],
+      "validation_results": [
+        {
+          "command": "{{executed_command}}",
+          "status": "not_executed",
+          "exit_code": null,
+          "details": "{{execution_details}}"
+        }
+      ],
+      "unresolved_issues": [
+        "{{unresolved_issue}}"
+      ],
+      "human_intervention": {
+        "required": false,
+        "reason": null,
+        "action_required": null,
+        "resume_condition": null
+      },
+      "execution_metadata": {
+        "attempt_count": 0,
+        "started_at": null,
+        "completed_at": null,
+        "base_commit": null,
+        "completion_commit": null,
+        "branch": null
+      }
+    },
+    "reporting_rules": [
+      "Return valid JSON without additional Markdown formatting.",
+      "Report only changes and results supported by actual execution evidence.",
+      "Never claim that a command, build, or test succeeded unless it was executed successfully.",
+      "Distinguish completed, blocked, and failed execution.",
+      "Report every failed or unexecuted required validation.",
+      "Identify pre-existing failures separately from implementation failures.",
+      "Include evidence for every acceptance criterion.",
+      "Do not omit unresolved issues.",
+      "Do not claim completion when mandatory acceptance criteria remain unsatisfied.",
+      "Update execution tracking using actual execution events.",
+      "Preserve execution evidence across retries and resumptions.",
+      "Never fabricate Git commits, timestamps, test results, or modified files.",
+      "Identify human intervention requirements explicitly.",
+      "Return null for unavailable metadata rather than inventing values."
+    ],
+    "status_definitions": {
+      "completed": "All mandatory requirements and acceptance criteria are satisfied, and all required validation checks pass.",
+      "blocked": "Execution cannot be completed because of an unresolved essential ambiguity, unavailable dependency, external blocker, or required human intervention.",
+      "failed": "Implementation or required validation failed and the task cannot be considered complete."
+    }
+  }
+}

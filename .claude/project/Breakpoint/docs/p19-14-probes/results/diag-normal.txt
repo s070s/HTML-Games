@@ -1,0 +1,10 @@
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: waiting (all 2 heavy slot(s) in use)
+heavy: exit 0 after 9.7 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-14-131021-12740-node.log
+{"difficulty":"normal","res":{"runs":192,"minutes":47.4,"diag":{"press":4685,"down":13,"chargePick":249,"chargeDown":0}}}

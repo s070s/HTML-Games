@@ -1,0 +1,130 @@
+((cfg) => {
+  // cfg: { style, key: 'punch' | 'kick' | <anim> (STYLE_TECH[style][key]) or spec: <ANIM_SPECS name>, rows: [rowIds checked for sway], params: [names] }
+  const PAD = cfg.pad || 0, NEED = { head: 0.32 + PAD, torso: 0.35 + PAD, foot: 0.30 + PAD };
+  const TIPS = { LA: 9, RA: 12, LL: 15, RL: 18 }, FOE_R = 0.34, BACKSTEP = 0.3;
+  const LIMIT = { short: 0.1, side: 0.45, band: 0.05, past: 0.15 };
+  const BAND = { H: [1.25, 1.75], M: [0.85, 1.5], L: [0, 0.65] }, KICK_BAND_H = [1.0, 1.75];
+  const JLIMITS = [[J.shLx, 2.02], [J.shRx, 2.0], [J.elL, 2.48], [J.elR, 2.63], [J.hipLx, 1.68], [J.hipRx, 1.78], [J.knL, 1.8], [J.knR, 1.8], [J.torsoLean, 1.05], [J.torsoTwist, 1.5], [J.torsoRoll, 0.9], [J.headX, 0.68]];
+  const clamp2 = (v, a, b) => Math.min(b, Math.max(a, v));
+  const scripted = (fn) => ({ think(f, opp, match, it) { clearIntent(it); fn(it, f, opp, match); return it; }, reset() {} });
+  const seg = (p, a, b) => {
+    const ab = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], ap = [p[0] - a[0], p[1] - a[1], p[2] - a[2]], len2 = ab[0] * ab[0] + ab[1] * ab[1] + ab[2] * ab[2];
+    const u = len2 > 0 ? clamp2((ap[0] * ab[0] + ap[1] * ab[1] + ap[2] * ab[2]) / len2, 0, 1) : 0;
+    return Math.hypot(a[0] + ab[0] * u - p[0], a[1] + ab[1] * u - p[1], a[2] + ab[2] * u - p[2]);
+  };
+  const style = cfg.style;
+  let spec;
+  if (cfg.spec) spec = ANIM_SPECS[cfg.spec][1];
+  else { const tech = STYLE_TECH[style]; if (!tech[cfg.key]) tech[cfg.key] = {}; spec = tech[cfg.key]; }
+  const ARR = ['arm', 'front', 'rear', 'leg', 'base', 'sw', 'off'];
+  const get = (name) => { const m = /^([a-z]+)(\d)?$/.exec(name); if (m[2] === undefined) return spec[m[1]] || 0; return (spec[m[1]] || [0, 0, 0])[+m[2]]; };
+  const set = (name, v) => { v = Math.round(v * 1000) / 1000; const m = /^([a-z]+)(\d)?$/.exec(name); if (m[2] === undefined) { if (v === 0) delete spec[m[1]]; else spec[m[1]] = v; return; } const arr = spec[m[1]] ? spec[m[1]].slice() : [0, 0, 0]; arr[+m[2]] = v; spec[m[1]] = arr.every((x) => x === 0) ? undefined : arr; if (spec[m[1]] === undefined) delete spec[m[1]]; };
+  const id = 'fit_' + style;
+  ROSTER_BY_ID[id] = Object.assign({}, ROSTER_BY_ID.kai, { id, name: 'POSE', moveStyle: style, defense: 'sway' });
+  const swayRun = (mv, gap, pressTick, dir) => {
+    const m = new MatchSim({ mode: 'free', playerId: id, opponentId: id, countdown: false, timer: 0, seed: 1, items: false, hazards: false, evenDamage: true, difficulty: 'normal' });
+    m.controllers[0] = scripted((it, f, o, mm) => { if (mm.tick === 40) f.startAttack(mv); });
+    m.controllers[1] = scripted((it, f, o, mm) => { if (mm.tick === pressTick) { it.defend = true; it.side = dir; } });
+    const a = m.fighters[0], d = m.fighters[1];
+    a.x = -gap / 2; d.x = gap / 2; a.z = d.z = 0; a.prevX = a.x; d.prevX = d.x;
+    const ox = a.x, fx = a.fwdX, fz = a.fwdZ, at = (pts, i) => [(pts[i] - ox) * fx + pts[i + 2] * fz, -(pts[i] - ox) * fz + pts[i + 2] * fx, pts[i + 1]];
+    const rows = [];
+    for (let t = 0; t < 80; t++) {
+      m.step();
+      rows.push({ tick: m.tick, live: a.state === S.ATTACK && a.moveTick > a.mStartup && a.moveTick <= a.mStartup + a.mActive, attacking: a.state === S.ATTACK, swaying: d.state === S.SWAY, st: d.stateTicks, tip: at(a.pts, TIPS[mv.limb]), head: at(d.pts, 6), torso: at(d.pts, 3), footL: at(d.pts, 15), footR: at(d.pts, 18) });
+    }
+    const unhurt = d.hp === d.maxHp, reach = a.stats.reach; m.dispose();
+    return { rows, unhurt, reach };
+  };
+  const swayMargin = (rowId) => {
+    const mv = moveFor(style, rowId);
+    let worst = 9;
+    const rr = swayRun(mv, 1.8, -1, 0), rest = rr.rows;
+    const peak = Math.max(...rest.filter((r) => r.attacking).map((r) => r.tip[0])), first = rest.find((r) => r.live);
+    if (!first) return -9;
+    const volumeGap = mv.reach * rr.reach + FOE_R + mv.step - BACKSTEP, gap = Math.min(1.8 + peak - rest[1].torso[0], volumeGap);
+    for (const dir of [0, 1, -1]) for (const lead of [0, SWAY_IFRAME_TICKS - 1]) {
+      const run = swayRun(mv, gap, first.tick - lead, dir), rows = run.rows;
+      let ticks = 0, firstSt = -1;
+      const clear = { head: 9, torso: 9, foot: 9 };
+      for (let i = 1; i < rows.length; i++) {
+        const r = rows[i], prev = rows[i - 1];
+        if (!r.live || !r.swaying || r.st >= SWAY_IFRAME_TICKS) continue;
+        if (!ticks++) firstSt = r.st;
+        clear.head = Math.min(clear.head, seg(r.head, prev.tip, r.tip)); clear.torso = Math.min(clear.torso, seg(r.torso, prev.tip, r.tip));
+        clear.foot = Math.min(clear.foot, seg(r.footL, prev.tip, r.tip), seg(r.footR, prev.tip, r.tip));
+      }
+      if (!run.unhurt || firstSt !== lead) { worst = Math.min(worst, -1); continue; }
+      if (cfg.verbose) out.push(rowId + ' dir ' + dir + ' lead ' + lead + ' head ' + clear.head.toFixed(2) + ' torso ' + clear.torso.toFixed(2) + ' foot ' + clear.foot.toFixed(2) + ' peak ' + peak.toFixed(2) + ' gap ' + gap.toFixed(2));
+      worst = Math.min(worst, clear.head - NEED.head, clear.torso - NEED.torso, mv.h === 'L' ? clear.foot - NEED.foot : 9);
+    }
+    return worst;
+  };
+  const hitPenalty = () => {
+    let pen = 0, worst = '';
+    const ids = new Set(['jump_kick', 'jump_punch', 'lunge', 'counter_strike', 'counter_kick']);
+    const table = stringsFor(style);
+    for (const side of ['stand', 'crouch']) for (const keys in table[side]) table[side][keys].forEach((rid) => ids.add(rid));
+    for (const r of ROSTER) {
+      if (moveStyleFor(r) !== style) continue;
+      const f = new Fighter(r, 0);
+      for (const rid of ids) {
+        const mv = moveFor(style, rid), tip = mv.anim === 'elbowH' ? 33 : TIPS[mv.limb], kick = mv.limb[1] === 'L', band = kick && mv.h === 'H' ? KICK_BAND_H : BAND[mv.h];
+        f.state = S.ATTACK; f.move = mv; f.mStartup = mv.startup; f.mActive = mv.active; f.mRecovery = mv.recovery; f.moveTick = mv.startup + 1; f.whiffExtra = 0; f.plantShift = 0;
+        const front = mv.reach * f.stats.reach;
+        f.x = f.z = 0; f.target = { x: front + FOE_R, z: 0 };
+        f.attackPose(); if (mv.plant) f.plantShift = -f.lowestPart(); f.skeleton(0, 0, 0, 0, false);
+        const y = f.pts[tip + 1], sc = f.scale;
+        const miss = { short: front - f.pts[tip + 2], side: Math.abs(f.pts[tip]), band: Math.max(band[0] * sc - y, y - band[1] * sc, 0), past: f.pts[tip + 2] - (front + FOE_R) };
+        for (const k in LIMIT) if (miss[k] > LIMIT[k] - 0.005) { const over = miss[k] - LIMIT[k] + 0.005; pen += over; if (over > 0.01) worst += r.id + ' ' + rid + ' ' + k + ' ' + miss[k].toFixed(2) + '; '; }
+        for (const [joint, limit] of JLIMITS) { const over = Math.abs(f.pose[joint]) - (limit + 0.005); if (over > 0) { pen += over; worst += r.id + ' ' + rid + ' joint ' + joint + '; '; } }
+      }
+    }
+    return { pen, worst: worst.slice(0, 300) };
+  };
+  const evaluate = () => {
+    let margin = 9;
+    for (const rowId of cfg.rows) margin = Math.min(margin, swayMargin(rowId));
+    const hp = hitPenalty();
+    let reg = 0; for (const name of cfg.params) reg += Math.abs(get(name));
+    return { margin, hp, cost: Math.max(0, 0.01 - margin) * 12 + hp.pen * (cfg.hitWeight || 12) + reg * 0.01 };
+  };
+  const out = [];
+  try {
+    for (const k in (cfg.preset || {})) set(k, cfg.preset[k]);
+    let best = evaluate();
+    out.push('start margin ' + best.margin.toFixed(3) + ' hit ' + best.hp.pen.toFixed(3) + ' ' + best.hp.worst);
+    for (const step of cfg.steps || [0.2, 0.1, 0.05]) {
+      let improved = true, rounds = 0;
+      while (improved && rounds++ < 6) {
+        improved = false;
+        for (const name of cfg.params) {
+          for (const sign of [1, -1]) {
+            const old = get(name);
+            set(name, old + sign * step);
+            const e = evaluate();
+            if (e.cost < best.cost - 1e-6) { best = e; improved = true; break; }
+            set(name, old);
+          }
+          if (best.cost === 0 || (best.margin >= 0.01 && best.hp.pen === 0 && cfg.stopAtOk)) break;
+        }
+        if (best.margin >= 0.01 && best.hp.pen === 0 && cfg.stopAtOk) break;
+      }
+      if (best.margin >= 0.01 && best.hp.pen === 0 && cfg.stopAtOk) break;
+    }
+    if (cfg.random) { // random perturbations of the parameters: keep what lowers the cost
+      let seed = cfg.seed || 12345;
+      const rnd = () => { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; };
+      const gauss = () => (rnd() + rnd() + rnd() + rnd() - 2) * 1.7;
+      for (let i = 0; i < cfg.random && !(best.margin >= 0.01 && best.hp.pen === 0); i++) {
+        const old = {};
+        for (const name of cfg.params) { old[name] = get(name); if (rnd() < 0.4) set(name, old[name] + gauss() * (cfg.sigma || 0.1)); }
+        const e = evaluate();
+        if (e.cost < best.cost - 1e-6) best = e; else for (const name of cfg.params) set(name, old[name]);
+      }
+    }
+    out.push('final margin ' + best.margin.toFixed(3) + ' hit ' + best.hp.pen.toFixed(3) + ' ' + best.hp.worst);
+    out.push('SPEC ' + JSON.stringify(spec));
+  } finally { delete ROSTER_BY_ID[id]; }
+  return out.join('\n');
+})(CFG)

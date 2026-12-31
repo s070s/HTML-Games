@@ -1,0 +1,2 @@
+heavy: exit 0 after 75.2 s | log C:\Users\GS\AppData\Local\Temp\claude\logs\2026-11-14-132841-25244-node.log
+grid rev6-duel done
