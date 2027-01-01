@@ -1,0 +1,5 @@
+{
+  "packs": ["core", "game", "web-game"],
+  "skills": ["dependency-upgrades"],
+  "setup": { "NODE_MAJOR": "24" }
+}

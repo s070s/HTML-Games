@@ -1,5 +1,18 @@
 # Project profile: HTML Games
 
+## For every helper
+
+- Browser games, one folder each: Breakpoint (`Beat Em Up/`), IRON HORIZON (`Mech Flight Sim/`), Class Time Killer (`ClassTimeKiller/`), Finger Lickin Music (`Finger Lickin Music/`), Xhema (`Xhema/`, TypeScript + Vite, its own npm project and `CLAUDE.md`). The others are plain HTML and JavaScript without a build.
+- Decisions of a game: the `REFERENCE-*.md` beside it. Keep each file's own line endings and BOM.
+- An upload to itch.io is a publish: only after the owner's go.
+
+## For tester
+
+- Breakpoint, from `Beat Em Up/`: `node tools/run-tests.js --affected`; only failures beyond its 17 known headless limits count.
+- Xhema, from `Xhema/`: Vitest on the files of the change; `npm run test:e2e` for the browser. The other games have a self-test in the page (see below).
+
+## Repo facts
+
 - Repo: `s070s/HTML-Games`, local `C:\Users\GS\Desktop\Dev\HTML Games`, branch `main`.
 - A push deploys nothing: no CI workflows, no GitHub Pages.
 - itch.io (user `s070s`): `node tools/itch-push.mjs <breakpoint|ironhorizon|classtimekiller|fingerlickinmusic|all> [--dry-run]` uploads each game's file from origin/main as `index.html` with butler to `s070s/<slug>:html5`, version = that game's last pushed commit. Slugs: `breakpoint`, `ironhorizon`, `class-time-killer`, `finger-licking-music`. butler comes from the itch desktop app (signed in). An upload is a publish: only after the owner's go.
