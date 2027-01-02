@@ -1,5 +1,14 @@
 {
-  "packs": ["core", "game", "web-game"],
-  "skills": ["dependency-upgrades"],
-  "setup": { "NODE_MAJOR": "24" }
+  "packs": [
+    "core",
+    "game",
+    "web-game",
+    "planning"
+  ],
+  "skills": [
+    "dependency-upgrades"
+  ],
+  "setup": {
+    "NODE_MAJOR": "24"
+  }
 }
